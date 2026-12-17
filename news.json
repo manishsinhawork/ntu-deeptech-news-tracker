@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-17T12:38:57.152314+00:00",
+  "updatedAt": "2026-12-17T12:51:37.963722+00:00",
   "articles": [
+    {
+      "id": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18?syn-25a6b1a6=1",
+      "title": "Wall Street builds an assembly line for injury lawsuits",
+      "summary": "Legal firms have no public-market listings to provide new capital, but AI start-up Atticor has found an intriguing workaround",
+      "source": "Financial Times Technology",
+      "published": "2026-12-17T12:37:30+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
     {
       "id": "https://www.bloomberg.com/news/videos/2026-12-17/what-will-it-take-to-revive-nvidia-shares-video",
       "url": "https://www.bloomberg.com/news/videos/2026-12-17/what-will-it-take-to-revive-nvidia-shares-video",
@@ -79,6 +89,26 @@
       "source": "Bloomberg Technology",
       "published": "2026-12-17T11:28:01+00:00",
       "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.ft.com/content/56f0dd0d-1fc4-4522-8d7d-39e2e2191bbb",
+      "url": "https://www.ft.com/content/56f0dd0d-1fc4-4522-8d7d-39e2e2191bbb",
+      "title": "Five gadgets that make great stocking fillers",
+      "summary": "Cool gifts come in small packages",
+      "source": "Financial Times Technology",
+      "published": "2026-12-17T11:00:07+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+      "title": "EU fines TikTok almost €2bn for being too addictive",
+      "summary": "Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions",
+      "source": "Financial Times Technology",
+      "published": "2026-12-17T11:00:07+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -959,36 +989,6 @@
       "source": "Financial Times Technology",
       "published": "2026-12-16T05:00:06+00:00",
       "domain": "Energy & Climate",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
-      "url": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
-      "title": "Bootleggers sell access to Anthropic’s Claude in China",
-      "summary": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
-      "source": "Financial Times Technology",
-      "published": "2026-12-16T05:00:06+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.ft.com/content/7c30c266-6731-471b-8f3c-a4ddbff83126?syn-25a6b1a6=1",
-      "url": "https://www.ft.com/content/7c30c266-6731-471b-8f3c-a4ddbff83126?syn-25a6b1a6=1",
-      "title": "2026: AI’s year of chaos",
-      "summary": "From record IPOs to spying scandals: Did 2026 make or break AI?",
-      "source": "Financial Times Technology",
-      "published": "2026-12-16T05:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-      "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-      "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-      "summary": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
-      "source": "Financial Times Technology",
-      "published": "2026-12-16T01:34:12+00:00",
-      "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
     {
