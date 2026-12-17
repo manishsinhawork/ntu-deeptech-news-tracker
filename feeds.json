@@ -1,0 +1,15 @@
+{
+  "TechCrunch": "https://techcrunch.com/feed/",
+  "MIT Technology Review": "https://www.technologyreview.com/feed",
+  "Financial Times Technology": "https://www.ft.com/technology?format=rss",
+  "The Robot Report": "https://www.therobotreport.com/feed/",
+  "The Quantum Insider": "https://thequantuminsider.com/feed/",
+  "3D Printing Industry": "https://3dprintingindustry.com/feed/",
+  "MedTech Dive": "https://www.medtechdive.com/feeds/news/",
+  "Fierce Biotech": "https://www.fiercebiotech.com/rss/xml",
+  "a16z": "https://www.a16z.news/feed",
+  "Nature": "https://www.nature.com/nature.rss",
+  "Science": "https://feeds.science.org/rss/science.xml",
+  "IEEE Spectrum": "https://www.spectrum.ieee.org/customfeeds/feed/all-topics/rss",
+  "Bloomberg Technology": "https://www.bloomberg.com/feeds/technology/news.rss"
+}
