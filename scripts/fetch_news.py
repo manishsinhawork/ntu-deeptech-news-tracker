@@ -58,19 +58,32 @@ def parse_rss(blob,source):
   geo='Singapore & SEA' if any(w in body for w in ['singapore','malaysia','indonesia','vietnam','thailand','southeast asia']) else 'Global'
   rows.append(dict(id=link,url=link,title=title,summary=summary,source=source,published=pub,domain=classify(title,summary),geography=geo))
  return rows
-now=datetime.datetime.now(datetime.timezone.utc);by_source={};errors=[]
+now=datetime.datetime.now(datetime.timezone.utc)
+by_source={};errors=[];diagnostics={}
 for source,url in FEEDS.items():
+ stats={'retrieved':0,'dated':0,'recent':0,'relevant':0,'eligible':0,'published':0,'status':'OK'}
+ diagnostics[source]=stats
  try:
   req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; NTU-IE-NewsTracker/1.0)'})
   with urllib.request.urlopen(req,timeout=18) as resp:blob=resp.read(3_000_000)
+  parsed=parse_rss(blob,source)
+  stats['retrieved']=len(parsed)
   items={}
-  for x in parse_rss(blob,source):
-   if source in ST_SOURCES and not relevant_st_article(x):continue
+  for x in parsed:
    if not x['published']:continue
+   stats['dated']+=1
    pub=datetime.datetime.fromisoformat(x['published'])
-   if pub<=now and (now-pub).total_seconds()<=8*86400:items[x['url']]=x
+   if not (pub<=now and (now-pub).total_seconds()<=8*86400):continue
+   stats['recent']+=1
+   if source in ST_SOURCES and not relevant_st_article(x):continue
+   stats['relevant']+=1
+   items[x['url']]=x
+  stats['eligible']=len(items)
   by_source[source]=sorted(items.values(),key=lambda x:x['published'],reverse=True)
- except Exception as ex:by_source[source]=[];errors.append(f'{source}: {str(ex)[:130]}')
+ except Exception as ex:
+  by_source[source]=[]
+  stats['status']='ERROR: '+str(ex)[:130]
+  errors.append(f"{source}: {str(ex)[:130]}")
 selected=[];seen=set();counts={s:0 for s in by_source}
 def take(x):
  if x['url'] in seen or len(selected)>=MAX_ARTICLES:return
@@ -88,6 +101,11 @@ for x in remaining:
 for x in remaining:
  if len(selected)>=MAX_ARTICLES:break
  take(x)
+for source,count in counts.items():
+ diagnostics[source]['published']=count
+print('SOURCE DIAGNOSTICS (retrieved=parsed entries; dated=valid dates; recent=last 8 days; relevant=after source filter; eligible=unique URLs; published=selected):')
+for source,stats in diagnostics.items():
+ print(f"  {source}: retrieved={stats['retrieved']}, dated={stats['dated']}, recent={stats['recent']}, relevant={stats['relevant']}, eligible={stats['eligible']}, published={stats['published']}, status={stats['status']}")
 selected.sort(key=lambda x:x['published'],reverse=True)
 if not selected:raise RuntimeError('No recent stories retrieved; keeping previous news.json. '+str(errors))
 Path('news.json').write_text(json.dumps({'updatedAt':now.isoformat(),'articles':selected},ensure_ascii=False,indent=2),encoding='utf-8')
