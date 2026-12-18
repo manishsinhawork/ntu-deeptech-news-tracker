@@ -1,5 +1,5 @@
 {
- "TechCrunch": "https://techcrunch.com/feed/",
+"TechCrunch": "https://techcrunch.com/feed/",
   "MIT Technology Review": "https://www.technologyreview.com/feed",
   "The Robot Report": "https://www.therobotreport.com/feed/",
   "The Quantum Insider": "https://thequantuminsider.com/feed/",
@@ -22,5 +22,7 @@
   "e27 Southeast Asia Startups": "https://e27.co/index_wp.php/feed/",
   "NTU Research Breakthroughs (Google News)": "https://news.google.com/rss/search?q=%22Nanyang+Technological+University%22+%28breakthrough+OR+scientists+OR+researchers+OR+invention+OR+technology+OR+quantum+OR+semiconductor+OR+robotics%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
   "NTU Spin-offs & Venture Funding (Google News)": "https://news.google.com/rss/search?q=%28NTU+OR+%22Nanyang+Technological+University%22+OR+NTUitive%29+%28%22deep+tech%22+OR+spin-off+OR+startup+OR+venture+OR+funding+OR+investment+OR+commercialisation%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
-  "NTU Industry Partnerships (Google News)": "https://news.google.com/rss/search?q=%22Nanyang+Technological+University%22+%28partnership+OR+collaboration+OR+industry+OR+licensing+OR+joint+lab+OR+innovation%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen"
+  "NTU Industry Partnerships (Google News)": "https://news.google.com/rss/search?q=%22Nanyang+Technological+University%22+%28partnership+OR+collaboration+OR+industry+OR+licensing+OR+joint+lab+OR+innovation%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+  "Straits Times Singapore": "https://www.straitstimes.com/news/singapore/rss.xml",
+  "Straits Times NTU": "https://news.google.com/rss/search?q=site%3Astraitstimes.com+%22NTU%22+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen"
 }
