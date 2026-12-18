@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:09:59.823583+00:00",
+  "updatedAt": "2026-12-18T08:15:35.386510+00:00",
   "articles": [
     {
       "id": "https://www.bloomberg.com/news/videos/2026-12-18/horizons-middle-east-africa-12-18-2026-video",
@@ -169,16 +169,6 @@
       "source": "Singapore DeepTech (Google News)",
       "published": "2026-12-18T03:25:30+00:00",
       "domain": "Physical AI & Robotics",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pMWNDaVdmS2NyUlkxRjM2WFE2cUh5S3BUX2FKYUF5TGlrYzRSdFRCWVBLbWtBUVVBbHJva0xWYXRpcWZTX1lFOXFxcUpMNldiQU9wa1ctTENBY1FVa24zbw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pMWNDaVdmS2NyUlkxRjM2WFE2cUh5S3BUX2FKYUF5TGlrYzRSdFRCWVBLbWtBUVVBbHJva0xWYXRpcWZTX1lFOXFxcUpMNldiQU9wa1ctTENBY1FVa24zbw?oc=5",
-      "title": "2nd ICAO AAM Symposium, Bangkok - Association of Aerospace Industries Singapore (AAIS)",
-      "summary": "2nd ICAO AAM Symposium, Bangkok    Association of Aerospace Industries Singapore (AAIS)",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-18T03:24:11+00:00",
-      "domain": "Other Deep Tech",
       "geography": "Singapore & SEA"
     },
     {
@@ -992,6 +982,56 @@
       "geography": "Global"
     },
     {
+      "id": "https://www.science.org/doi/10.1126/science.aeb4028",
+      "url": "https://www.science.org/doi/10.1126/science.aeb4028",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders | Science",
+      "summary": "Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. We investigated this question in the spider genus Stegodyphus, in which sociality evolved independently three times within the past million years and ...",
+      "source": "Science",
+      "published": "2026-12-17T14:01:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.science.org/doi/10.1126/science.aeo8920",
+      "url": "https://www.science.org/doi/10.1126/science.aeo8920",
+      "title": "Editor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase” | Science",
+      "summary": "On 27 February 2004, Science published the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase” by I. E. Wertz et al. (1). In 2026, comments on PubPeer (2) identified an anomaly in Fig. 2B. The authors provided Science with original images that confirmed that this anomaly was the result of a splice between lanes B and C. The authors also acknowledged that in fig. S11 the β-tubulin loading controls for DDB1 and CUL4",
+      "source": "Science",
+      "published": "2026-12-17T14:01:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.science.org/doi/10.1126/science.aen8496",
+      "url": "https://www.science.org/doi/10.1126/science.aen8496",
+      "title": "AI chatbots are surprisingly good at fighting misinformation. Will it last? | Science",
+      "summary": "In May 2026, the ChatGPT app reached 1 billion monthly users, making it the fastest growing app in history. In the same month, Google’s AI Overviews feature surpassed 2.5 billion monthly users. Given their exploding popularity, large language models (LLMs) might soon become the single biggest channel through which humans access and interpret information. This raises a critical question: How reliable is that information?",
+      "source": "Science",
+      "published": "2026-12-17T14:01:00+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.science.org/doi/10.1126/science.aep0513",
+      "url": "https://www.science.org/doi/10.1126/science.aep0513",
+      "title": "In Other Journals | Science",
+      "summary": "Editors’ selections from the current scientific literature",
+      "source": "Science",
+      "published": "2026-12-17T14:01:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.science.org/doi/10.1126/science.aep0512",
+      "url": "https://www.science.org/doi/10.1126/science.aep0512",
+      "title": "In Science Journals | Science",
+      "summary": "Highlights from the Science family of journals",
+      "source": "Science",
+      "published": "2026-12-17T14:01:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
       "id": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -1039,16 +1079,6 @@
       "source": "Nanowerk",
       "published": "2026-12-17T11:38:50+00:00",
       "domain": "Energy & Climate",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3RELUEzajJqSzF1VmZiWE5kc3ZBc3lhUlV2QmtTRVpNQTBRZ2ZBNUtGaWpiVmRUTzdKSkQtWkV2ZE5KN1dpWUxCNVltTVFSd0tYdlVITFpsNk94VFRLRGVmSHdQUWhhSC0wTjI4WmVnUFU3SEw3a1NFM3dKT3BNbG5XNURWUHV4RjNaVFNYTkotZmxzbmtZ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3RELUEzajJqSzF1VmZiWE5kc3ZBc3lhUlV2QmtTRVpNQTBRZ2ZBNUtGaWpiVmRUTzdKSkQtWkV2ZE5KN1dpWUxCNVltTVFSd0tYdlVITFpsNk94VFRLRGVmSHdQUWhhSC0wTjI4WmVnUFU3SEw3a1NFM3dKT3BNbG5XNURWUHV4RjNaVFNYTkotZmxzbmtZ?oc=5",
-      "title": "From Ocean Depths to the Moon: Lakshmi’s Art Knows No Boundaries - https://www.tabla.com.sg/",
-      "summary": "From Ocean Depths to the Moon: Lakshmi’s Art Knows No Boundaries    https://www.tabla.com.sg/",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-17T11:23:55+00:00",
-      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -1162,26 +1192,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTTA0MC1kY3hVMlJQWC1FbUtpR2tjdXN4NnlvSU4yQXRUMzBwLUNYdmdHcmJ6OGxMNUJMMTh4N2RtSGlQbTB4ZDlPYzNtVUFwT1E4VUFkTHZsRjlVLVhHSDdWdGtpckxOOFQ2dFR2TWI1UnIyaVIwXzFfNHAwZjBGR3dDNlh4MFA2WUpDaVVYcnVxRUhtaUE0bVN1TUxQZ0FIblpZRWJYNjFmX0JqRDUwSmJCRVJOU054U0RyNkIzN1BxTlM0bkNyb0VXUXdlRmxBRzdISi01bXowZXRTZHpjQXZjenhMbUtaTm9QZExEaXBKb1cwUlc4YnpXX1BjLTRIdzBnUNIBhAJBVV95cUxPTTA0MC1kY3hVMlJQWC1FbUtpR2tjdXN4NnlvSU4yQXRUMzBwLUNYdmdHcmJ6OGxMNUJMMTh4N2RtSGlQbTB4ZDlPYzNtVUFwT1E4VUFkTHZsRjlVLVhHSDdWdGtpckxOOFQ2dFR2TWI1UnIyaVIwXzFfNHAwZjBGR3dDNlh4MFA2WUpDaVVYcnVxRUhtaUE0bVN1TUxQZ0FIblpZRWJYNjFmX0JqRDUwSmJCRVJOU054U0RyNkIzN1BxTlM0bkNyb0VXUXdlRmxBRzdISi01bXowZXRTZHpjQXZjenhMbUtaTm9QZExEaXBKb1cwUlc4YnpXX1BjLTRIdzBnUA?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTTA0MC1kY3hVMlJQWC1FbUtpR2tjdXN4NnlvSU4yQXRUMzBwLUNYdmdHcmJ6OGxMNUJMMTh4N2RtSGlQbTB4ZDlPYzNtVUFwT1E4VUFkTHZsRjlVLVhHSDdWdGtpckxOOFQ2dFR2TWI1UnIyaVIwXzFfNHAwZjBGR3dDNlh4MFA2WUpDaVVYcnVxRUhtaUE0bVN1TUxQZ0FIblpZRWJYNjFmX0JqRDUwSmJCRVJOU054U0RyNkIzN1BxTlM0bkNyb0VXUXdlRmxBRzdISi01bXowZXRTZHpjQXZjenhMbUtaTm9QZExEaXBKb1cwUlc4YnpXX1BjLTRIdzBnUNIBhAJBVV95cUxPTTA0MC1kY3hVMlJQWC1FbUtpR2tjdXN4NnlvSU4yQXRUMzBwLUNYdmdHcmJ6OGxMNUJMMTh4N2RtSGlQbTB4ZDlPYzNtVUFwT1E4VUFkTHZsRjlVLVhHSDdWdGtpckxOOFQ2dFR2TWI1UnIyaVIwXzFfNHAwZjBGR3dDNlh4MFA2WUpDaVVYcnVxRUhtaUE0bVN1TUxQZ0FIblpZRWJYNjFmX0JqRDUwSmJCRVJOU054U0RyNkIzN1BxTlM0bkNyb0VXUXdlRmxBRzdISi01bXowZXRTZHpjQXZjenhMbUtaTm9QZExEaXBKb1cwUlc4YnpXX1BjLTRIdzBnUA?oc=5",
-      "title": "The CEO's toughest decisions rarely come with clear answers. Are you prepared to make them? - The Economic Times",
-      "summary": "The CEO's toughest decisions rarely come with clear answers. Are you prepared to make them?    The Economic Times",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-17T05:35:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXRXUmlNRmVkTjRSd1ozYTBEZGdSb1pZSTJOTTVKdkJTOFZOMHhOZlNaUGh3X2V0TGZOeVYxVGt6eVk1aXdGakUtOU1oZ2RycWxzRXlOejZMbFJDR1ZtVDVPcmlKOXluQ3F3LTJ6Vi1xdUVZaFVfN2FzSldPV1k1QzF0Nmtqazd6b3FqQm1MTVJFZlU3VFJvNFdTbDZ0WlZsRjhseQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXRXUmlNRmVkTjRSd1ozYTBEZGdSb1pZSTJOTTVKdkJTOFZOMHhOZlNaUGh3X2V0TGZOeVYxVGt6eVk1aXdGakUtOU1oZ2RycWxzRXlOejZMbFJDR1ZtVDVPcmlKOXluQ3F3LTJ6Vi1xdUVZaFVfN2FzSldPV1k1QzF0Nmtqazd6b3FqQm1MTVJFZlU3VFJvNFdTbDZ0WlZsRjhseQ?oc=5",
-      "title": "Cryptographic debt is biggest obstacle to quantum-safe security - Computer Weekly",
-      "summary": "Cryptographic debt is biggest obstacle to quantum-safe security    Computer Weekly",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-17T04:58:30+00:00",
-      "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
       "id": "https://www.nature.com/articles/d41586-026-04072-1",
       "url": "https://www.nature.com/articles/d41586-026-04072-1",
       "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
@@ -1292,16 +1302,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkpTaXR3V2RHZl9RcWRmakk1S0V1UXZwYnA0V05Kcy1Eb0RheHQtdTRXY0RuRU0yMDhnTmpia3FjNG0xZlRrd05PajVBemYzQnlISXRMZjU3cU13ODR6X01GSjlqWVkzcHVTVVR4QmhTdUJVM3VtRGdNcXJiT0RVS0FnZDhsZkduc2dNTDZaOGZEX0FMMkZIV0F3Nk5veWZwTkE?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkpTaXR3V2RHZl9RcWRmakk1S0V1UXZwYnA0V05Kcy1Eb0RheHQtdTRXY0RuRU0yMDhnTmpia3FjNG0xZlRrd05PajVBemYzQnlISXRMZjU3cU13ODR6X01GSjlqWVkzcHVTVVR4QmhTdUJVM3VtRGdNcXJiT0RVS0FnZDhsZkduc2dNTDZaOGZEX0FMMkZIV0F3Nk5veWZwTkE?oc=5",
-      "title": "100 applications, few replies: How a career coach and AI got her hired - NTUC UPortal",
-      "summary": "100 applications, few replies: How a career coach and AI got her hired    NTUC UPortal",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-16T12:40:24+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2UxSVJnNkdMWWtCMlZXdzN2OHJlQnU4Y2U5azB4WkpWUTZQeXpVNGdPNHlpRjRiOUxDZWdmcXl4V3NfRUpfZmwtN2RnQ1o0Q2o0WnFNWnpyNnIzMHFVanZPNWpxd1NqS0R5d29BcE5BR2QyT2h5cEZTYlk0TlVJYkJJQlhVcTVxQ2w1WVpR?oc=5",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2UxSVJnNkdMWWtCMlZXdzN2OHJlQnU4Y2U5azB4WkpWUTZQeXpVNGdPNHlpRjRiOUxDZWdmcXl4V3NfRUpfZmwtN2RnQ1o0Q2o0WnFNWnpyNnIzMHFVanZPNWpxd1NqS0R5d29BcE5BR2QyT2h5cEZTYlk0TlVJYkJJQlhVcTVxQ2w1WVpR?oc=5",
       "title": "NTU and SJTU open new pathways for global learning - Nanyang Technological University - NTU Singapore",
@@ -1312,26 +1312,6 @@
       "geography": "Singapore & SEA"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNExZR0s1cGhSZkxwMVdXekhYUWRhdm9NZ01kZkV2VVFaSnZTQ01kY0dVNXBNVXhKdlNSV2hzdFJpTl9LOVltd1JXMUh1RUR4RF9jdkpuNmNJdnBTeHB6LXhfUE43MTlmdEdBdE40c3ZJZDA4Qm1pZk9zZ25Qa25vY2JrcFBlTGpKdlhodE1kcDJycFlUZDZSX3NrTF9HQ3RLdFN6M19SWEFndGVndTV30gG0AUFVX3lxTE9pWUNFYkI0WFd5bTlDQTRWd1M0VFpNdEJCQlJwUlJTS0FjNWpuVzBocWNILVpCSUx2cDBWMXU4RFExNnN1bmpMc3NhdzZSMFRtX2lrZ0tGZnMxUl85cjFJNjUxN21Cd1NRN0tNLUkzUnhJZ2hKR2YyMlQxbFJ4ZUZlYlFGUDZHeEh6Sk4zU2x0MXRwRnE2c2xPYV9hc3BaOURWeDF6UGF4S1I0Wk1fUFlCNDl0eQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNExZR0s1cGhSZkxwMVdXekhYUWRhdm9NZ01kZkV2VVFaSnZTQ01kY0dVNXBNVXhKdlNSV2hzdFJpTl9LOVltd1JXMUh1RUR4RF9jdkpuNmNJdnBTeHB6LXhfUE43MTlmdEdBdE40c3ZJZDA4Qm1pZk9zZ25Qa25vY2JrcFBlTGpKdlhodE1kcDJycFlUZDZSX3NrTF9HQ3RLdFN6M19SWEFndGVndTV30gG0AUFVX3lxTE9pWUNFYkI0WFd5bTlDQTRWd1M0VFpNdEJCQlJwUlJTS0FjNWpuVzBocWNILVpCSUx2cDBWMXU4RFExNnN1bmpMc3NhdzZSMFRtX2lrZ0tGZnMxUl85cjFJNjUxN21Cd1NRN0tNLUkzUnhJZ2hKR2YyMlQxbFJ4ZUZlYlFGUDZHeEh6Sk4zU2x0MXRwRnE2c2xPYV9hc3BaOURWeDF6UGF4S1I0Wk1fUFlCNDl0eQ?oc=5",
-      "title": "Call for Applications: SP Group–NTU Postdoctoral Research Fellowship - fundsforNGOs",
-      "summary": "Call for Applications: SP Group–NTU Postdoctoral Research Fellowship    fundsforNGOs",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-16T06:00:41+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0EzRjhhd2VOUldzbXJpWGYxWC1RSVZBZE1rN05UMDZXdllVS2NjRTNQYng2NWZ4bE8wUUhqTTZxbkxRT2phSGY5YW9aVjFrUnd2b2Y4YWhpZW9GTXVXWEh5UklRQ0lXdnJ5OGQ2TEZtMDZ3STliLWlKMXBqVjk4WWxKbFhfcjNZOWl2SjNkWTNuUkFkN2fSAZsBQVVfeXFMTnVwX0pwdC04LXdxSG5laE9zckxsR2oxbkhZYWs0blExVlh6X29pMHZxQTU5VlFhR3B3SkpfMmh0b05tNmZVNl91MkxHblhXN0QxTHl6UF9QWm9SZHdBZ0o0T0d2cDRtY2hfOVA2elZ1blVSTmNDbmoySC1WaC1oTU0wNFJBaTRVUzdIMFZTZUFzOUFDZ0owbjMtZnM?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0EzRjhhd2VOUldzbXJpWGYxWC1RSVZBZE1rN05UMDZXdllVS2NjRTNQYng2NWZ4bE8wUUhqTTZxbkxRT2phSGY5YW9aVjFrUnd2b2Y4YWhpZW9GTXVXWEh5UklRQ0lXdnJ5OGQ2TEZtMDZ3STliLWlKMXBqVjk4WWxKbFhfcjNZOWl2SjNkWTNuUkFkN2fSAZsBQVVfeXFMTnVwX0pwdC04LXdxSG5laE9zckxsR2oxbkhZYWs0blExVlh6X29pMHZxQTU5VlFhR3B3SkpfMmh0b05tNmZVNl91MkxHblhXN0QxTHl6UF9QWm9SZHdBZ0o0T0d2cDRtY2hfOVA2elZ1blVSTmNDbmoySC1WaC1oTU0wNFJBaTRVUzdIMFZTZUFzOUFDZ0owbjMtZnM?oc=5",
-      "title": "CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship - fundsforNGOs",
-      "summary": "CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship    fundsforNGOs",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-16T06:00:39+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
       "id": "https://newatlas.com/military/military-version-hypersonic-quarterhorse-contract-ceiling-tops-one-billion/",
       "url": "https://newatlas.com/military/military-version-hypersonic-quarterhorse-contract-ceiling-tops-one-billion/",
       "title": "Hypersonic Quarterhorse military contract ceiling tops $1 billion",
@@ -1339,16 +1319,6 @@
       "source": "New Atlas Engineering",
       "published": "2026-12-16T05:26:33+00:00",
       "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4YjlsMGVRbnVhRGdWb1NUX2dDZ3ByZldOTm5EdDlYazIwU19fd1NVbXlZZGU3b0FYTVdHN0JqUmVUb05WcFVlTnU0b2pOd2RxOTFLcUxUck5INjlvekEyLW91VkUybHQxTkE?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4YjlsMGVRbnVhRGdWb1NUX2dDZ3ByZldOTm5EdDlYazIwU19fd1NVbXlZZGU3b0FYTVdHN0JqUmVUb05WcFVlTnU0b2pOd2RxOTFLcUxUck5INjlvekEyLW91VkUybHQxTkE?oc=5",
-      "title": "Robot cockroach to the rescue - Manila Bulletin",
-      "summary": "Robot cockroach to the rescue    Manila Bulletin",
-      "source": "NTU Research Breakthroughs (Google News)",
-      "published": "2026-12-16T05:22:38+00:00",
-      "domain": "Physical AI & Robotics",
       "geography": "Global"
     },
     {
@@ -1442,6 +1412,16 @@
       "geography": "Singapore & SEA"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tYXdyOTFNYXZwNWlnRnF5bTN2ajZmQjFUVkZMcEFjaVRwUW15VjVWSmJKUng4ZHZLbF9XS0FjcUNpeUtzdGFBRzloY2xwc2gwTTNiMHQzaW0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tYXdyOTFNYXZwNWlnRnF5bTN2ajZmQjFUVkZMcEFjaVRwUW15VjVWSmJKUng4ZHZLbF9XS0FjcUNpeUtzdGFBRzloY2xwc2gwTTNiMHQzaW0?oc=5",
+      "title": "Insignia Ventures and NTU launch $50 million deep tech fund - Cryptonews.net",
+      "summary": "Insignia Ventures and NTU launch $50 million deep tech fund    Cryptonews.net",
+      "source": "NTU Venture Funding Watch",
+      "published": "2026-12-14T21:53:22+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
       "id": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
       "url": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
       "title": "Tech Giants Want Your AI Context to Follow You Between Tools",
@@ -1449,6 +1429,26 @@
       "source": "Singularity Hub",
       "published": "2026-12-14T15:00:00+00:00",
       "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM3FDTnFCRmJidU1zVGd2cEYtc05ONzZQM3Q3UWYzYkppUkR6ZDB0M04wY25XcGtSUW9rX1E5c1ZBams1a0x6WEU5S08tWmpkNTBIUHFuam5zTXBBWGJOWEZkd0dXRDlsWFhYTVBlemdLeUx0aGEwR054UEVHWVFzWERwQy1qd28wVEdIazlVc1dxU3J4Q3dOWjJQRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM3FDTnFCRmJidU1zVGd2cEYtc05ONzZQM3Q3UWYzYkppUkR6ZDB0M04wY25XcGtSUW9rX1E5c1ZBams1a0x6WEU5S08tWmpkNTBIUHFuam5zTXBBWGJOWEZkd0dXRDlsWFhYTVBlemdLeUx0aGEwR054UEVHWVFzWERwQy1qd28wVEdIazlVc1dxU3J4Q3dOWjJQRQ?oc=5",
+      "title": "Insignia, NTU launch $50M fund for Singapore deep-tech startups - Dealroom",
+      "summary": "Insignia, NTU launch $50M fund for Singapore deep-tech startups    Dealroom",
+      "source": "NTU Venture Funding Watch",
+      "published": "2026-12-14T13:40:25+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1lWbWE4emQ1RkFpa1U4ZFk3cjVoRlpnZ2FvYzJfc1dUZWVKTkd5ZlRGZGFmLXJIc2FIZ2p3bzBRRUhpRmlNQXR1MHRHdE1MVFZjNTZYTVNRMEFBQzlrc3QwVmRWRWpfRWgwbTR6cG14aklucEJoR2tHZ3FvVHpISU9tMjE3dVNBbUJLaDNmODBvVUljdEZLYUFtd2tBZk04Vk8zYjUxRmRTXzBGalVRWG9iZnRJOHhtb19EdEc0M0xLQUhYTzV5akVYWUZDZ0lHb0ZRWjF4NXJNUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1lWbWE4emQ1RkFpa1U4ZFk3cjVoRlpnZ2FvYzJfc1dUZWVKTkd5ZlRGZGFmLXJIc2FIZ2p3bzBRRUhpRmlNQXR1MHRHdE1MVFZjNTZYTVNRMEFBQzlrc3QwVmRWRWpfRWgwbTR6cG14aklucEJoR2tHZ3FvVHpISU9tMjE3dVNBbUJLaDNmODBvVUljdEZLYUFtd2tBZk04Vk8zYjUxRmRTXzBGalVRWG9iZnRJOHhtb19EdEc0M0xLQUhYTzV5akVYWUZDZ0lHb0ZRWjF4NXJNUQ?oc=5",
+      "title": "NTU and Insignia Ventures Partners launch US$50 million venture fund, with DenseLight as first investment - 联合早报",
+      "summary": "NTU and Insignia Ventures Partners launch US$50 million venture fund, with DenseLight as first investment    联合早报",
+      "source": "NTU Venture Funding Watch",
+      "published": "2026-12-14T11:02:56+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
