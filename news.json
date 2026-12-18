@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-18T06:28:50.470704+00:00",
+  "updatedAt": "2026-12-18T06:58:26.041268+00:00",
   "articles": [
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
+      "title": "Micron’s Outlook Falls Short of Expectations",
+      "summary": "Micron slipped in postmarket trading after the largest US memory-chip maker delivered an underwhelming sales forecast. Bloomberg's Neil Campling has the details. (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-18T06:48:55+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTE1COVNXWUlyY2QzZU1zc2M0Q2EyZUZwQkd1VTlRLXRUWllQWnlSX1dyR19wcEtnVDlmeGc1T2lZVi1sekNpVDNLTkJCX0s1bFZYekZrZzg4RWxYb1dBUzhscERaZUpqSTk3SkJVNzhiT1BKUG5EZlB6bUxIcThRdE1TbXlqQQ?oc=5",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTE1COVNXWUlyY2QzZU1zc2M0Q2EyZUZwQkd1VTlRLXRUWllQWnlSX1dyR19wcEtnVDlmeGc1T2lZVi1sekNpVDNLTkJCX0s1bFZYekZrZzg4RWxYb1dBUzhscERaZUpqSTk3SkJVNzhiT1BKUG5EZlB6bUxIcThRdE1TbXlqQQ?oc=5",
@@ -19,6 +29,16 @@
       "source": "3D Printing Industry",
       "published": "2026-12-18T06:01:18+00:00",
       "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-18/india-plans-drone-manufacturing-hub-to-reduce-china-reliance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-plans-drone-manufacturing-hub-to-reduce-china-reliance",
+      "title": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
+      "summary": "India plans to develop a manufacturing hub for military drone components in the northern city of Kanpur over the next five years, seeking to reduce its dependence on China, a key supplier of critical parts and a longstanding military rival.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-18T05:55:31+00:00",
+      "domain": "Advanced Materials & Manufacturing",
       "geography": "Global"
     },
     {
@@ -125,10 +145,10 @@
       "id": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion",
       "title": "Japan’s Renesas to Buy Software Maker Aras for $2.25 Billion",
-      "summary": "Renesas Electronics Corp. is buying US software company Aras Corp. for $2.25 billion in a bid to accelerate efforts to better integrate hardware and software.",
+      "summary": "Renesas Electronics Corp. is buying US software company Aras Corp. for $2.25 billion, the Japanese chipmaker’s latest attempt to expand into more lucrative software segments.",
       "source": "Bloomberg Technology",
       "published": "2026-12-18T03:28:14+00:00",
-      "domain": "Other Deep Tech",
+      "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
     {
@@ -432,6 +452,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://techxplore.com/news/2026-12-ai-trends-year.html",
+      "url": "https://techxplore.com/news/2026-12-ai-trends-year.html",
+      "title": "Where's AI heading in 2027? The trends that may shape the year ahead",
+      "summary": "Artificial intelligence (AI) is moving beyond just answering questions. Increasingly, it is being designed to carry out tasks, make decisions and take action on people's behalf. That could transform how we work and live, but it also raises difficult questions about cost, responsibility and what happens when things go wrong.",
+      "source": "Tech Xplore",
+      "published": "2026-12-18T00:20:08+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
       "id": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
       "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
       "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
@@ -542,6 +572,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://techxplore.com/news/2026-12-ai-citations-real.html",
+      "url": "https://techxplore.com/news/2026-12-ai-citations-real.html",
+      "title": "In an experiment, an AI model produced 52 citations. Only 2 were real",
+      "summary": "Earlier this year, consulting firm KPMG was forced to retract a report on artificial intelligence (AI) that contained false citations and fake case studies.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T22:20:01+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
       "id": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -549,26 +589,6 @@
       "source": "TechCrunch",
       "published": "2026-12-17T22:16:36+00:00",
       "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video",
-      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
-      "summary": "Micron Technology Inc., the largest US maker of memory chips, delivered a sales forecast that failed to impress investors, underscoring the high expectations surrounding a company whose stock has tripled this year. Revenue will be about $68 billion in the fiscal second quarter, which runs through February, Micron said in a statement Thursday. Analysts estimated $67.3 billion on average, though some projections eclipsed $70 billion. We get reactio",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-17T21:55:20+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
-      "title": "‘Acquihire’ Deals Must Face Antitrust Scrutiny, US Agencies Say",
-      "summary": "US regulators said companies that acquire only the employees and technology of another firm must still notify the federal government and submit to mandatory antitrust review — a policy change likely to impact the ability of artificial intelligence companies to harvest talent and technology from promising startups.",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-17T21:45:29+00:00",
-      "domain": "AI & Computing",
       "geography": "Global"
     },
     {
@@ -609,6 +629,16 @@
       "source": "TechCrunch",
       "published": "2026-12-17T20:52:29+00:00",
       "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-laser-pulses-reveal-electrons-energy.html",
+      "url": "https://techxplore.com/news/2026-12-laser-pulses-reveal-electrons-energy.html",
+      "title": "Laser pulses reveal how electrons shed energy in working solar cells",
+      "summary": "What happens when sunlight is converted into electricity? Using ultrashort laser pulses and the solar cell's own electrical current, researchers in Lund have tracked what happens during the first trillionths of a second after a solar cell absorbs light.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T20:20:08+00:00",
+      "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
     {
@@ -692,6 +722,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://techxplore.com/news/2026-12-possibilities-3d-metal-architectured-materials.html",
+      "url": "https://techxplore.com/news/2026-12-possibilities-3d-metal-architectured-materials.html",
+      "title": "New possibilities in 3D metal printing of architectured materials",
+      "summary": "A perspective, published in Nature, explores how new possibilities in metal 3D printing are being unlocked by exploiting a capability of powder bed fusion, one of the most popular forms of metal 3D printing.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T18:20:04+00:00",
+      "domain": "Advanced Materials & Manufacturing",
+      "geography": "Global"
+    },
+    {
       "id": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -709,6 +749,16 @@
       "source": "TechCrunch",
       "published": "2026-12-17T18:00:31+00:00",
       "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-ghz-acoustic-device-key-benchmark.html",
+      "url": "https://techxplore.com/news/2026-12-ghz-acoustic-device-key-benchmark.html",
+      "title": "50 GHz acoustic device nearly doubles a key benchmark for next-generation mobile communication",
+      "summary": "The demands on future mobile and wireless communication systems continue to grow. Higher data rates and the use of increasingly high-frequency bands require advanced filter technologies that minimize signal losses and interference.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T18:00:10+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -732,6 +782,46 @@
       "geography": "Global"
     },
     {
+      "id": "https://techxplore.com/news/2026-12-dynamic-technique-textures-aligned.html",
+      "url": "https://techxplore.com/news/2026-12-dynamic-technique-textures-aligned.html",
+      "title": "Dynamic projection technique keeps colors and textures aligned as objects move",
+      "summary": "Imagine if you could hold a museum artifact replica and see its original colors and textures projected onto it as you move it. Dynamic projection mapping (DPM) can make this possible by adjusting projected images to follow a moving object. One promising approach for DPM is 3D Gaussian splatting (3DGS), which reconstructs an object's appearance from photographs taken from multiple viewpoints without requiring prior measurements of its surface prop",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T17:40:06+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-crystalline-energy-efficient.html",
+      "url": "https://techxplore.com/news/2026-12-crystalline-energy-efficient.html",
+      "title": "Crystalline film may help improve energy-efficient computing",
+      "summary": "As artificial intelligence data centers and advanced computing demand more electricity, some of that power drives data conversion: capturing electrical signals that run computers, routers and servers, and turning the signals into pulses of light by using crystals that possess a property called the electro-optic effect. The pulses channel information through the internet's fiber-optic cables, linking high-capacity data networks around the world.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T17:20:04+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-cookstove-farm-fuel-rural-african.html",
+      "url": "https://techxplore.com/news/2026-12-cookstove-farm-fuel-rural-african.html",
+      "title": "New cookstove turns farm waste into low-smoke fuel for rural African households",
+      "summary": "Worldwide, more than 2 billion people still live without access to modern cooking appliances. In rural areas south of the Sahara, over 45% of the population cooks over open fires or on simple clay and charcoal stoves. This has massive consequences for people and the environment. According to the World Health Organization, the toxic smoke produced in this way leads to millions of premature deaths every year—a silent epidemic that affects women and",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T17:00:06+00:00",
+      "domain": "Healthcare & Biotech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-ai-generated-content-defense-disinformation.html",
+      "url": "https://techxplore.com/news/2026-12-ai-generated-content-defense-disinformation.html",
+      "title": "Labeling AI-generated content is our best defense against disinformation. Here's why",
+      "summary": "Every day, millions of people read news online, scroll through social media feeds and ask AI chatbots a myriad of questions, from health to electoral advice. Yet they are increasingly left guessing about a fundamental question: Was what I am seeing created by a human or a machine? A 2025 social media survey found that over 66% of Europeans believe they were exposed to disinformation or deepfakes in the seven days before completing the survey. I i",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T16:50:01+00:00",
+      "domain": "Healthcare & Biotech",
+      "geography": "Global"
+    },
+    {
       "id": "https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
       "url": "https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
       "title": "Edwards recalls Ecliptis left atrial appendage device",
@@ -739,6 +829,16 @@
       "source": "MedTech Dive",
       "published": "2026-12-17T16:40:56+00:00",
       "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-ultrathin-transistors-power-chip.html",
+      "url": "https://techxplore.com/news/2026-12-ultrathin-transistors-power-chip.html",
+      "title": "New way to connect ultrathin transistors could fit more computing power on a chip",
+      "summary": "Fitting more computing power into a phone or laptop depends in part on how many tiny switches, called transistors, chipmakers can fit on a chip. A team led by Penn State researchers has developed a new way to make more space for those switches by growing electrical connections along the edges of ultrathin semiconductor sheets. The approach could help chipmakers reduce the space used by transistor connection points, called contacts, and connect mu",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T16:40:02+00:00",
+      "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
     {
@@ -770,6 +870,16 @@
       "published": "2026-12-17T15:02:24+00:00",
       "domain": "Other Deep Tech",
       "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWZqUGxXNWwwaFljTkhSNlo3VmFvQm1lYUJTbVV5QTA2eGV1dXhHTWZyYVVpTXA0NHB6ZVRrT0Y0R3VMV1YzdnNxWWItUWxsZ3RzeXBRRmU3ejNCVzFWX1hXa05tdkVsOXVIVm55bUUwYjVVNHV3UC1ZTE5xR2thaFdDNmVQeWc1clJIczV5ZEhaTWkyalRKTTR0bndrcjZKNDRydzRLRjFpam1mUk1YVkxad09Ddw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWZqUGxXNWwwaFljTkhSNlo3VmFvQm1lYUJTbVV5QTA2eGV1dXhHTWZyYVVpTXA0NHB6ZVRrT0Y0R3VMV1YzdnNxWWItUWxsZ3RzeXBRRmU3ejNCVzFWX1hXa05tdkVsOXVIVm55bUUwYjVVNHV3UC1ZTE5xR2thaFdDNmVQeWc1clJIczV5ZEhaTWkyalRKTTR0bndrcjZKNDRydzRLRjFpam1mUk1YVkxad09Ddw?oc=5",
+      "title": "Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security - www.pm.gc.ca",
+      "summary": "Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security    www.pm.gc.ca",
+      "source": "NTU Spin-offs & Venture Funding (Google News)",
+      "published": "2026-12-17T15:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
     },
     {
       "id": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
@@ -852,106 +962,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://www.science.org/doi/10.1126/science.aec8672",
-      "url": "https://www.science.org/doi/10.1126/science.aec8672",
-      "title": "Eating battery noodles for in-body power | Science",
-      "summary": "Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks. In this study, we ...",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aeb4028",
-      "url": "https://www.science.org/doi/10.1126/science.aeb4028",
-      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders | Science",
-      "summary": "Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. We investigated this question in the spider genus Stegodyphus, in which sociality evolved independently three times within the past million years and ...",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aeo8920",
-      "url": "https://www.science.org/doi/10.1126/science.aeo8920",
-      "title": "Editor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase” | Science",
-      "summary": "On 27 February 2004, Science published the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase” by I. E. Wertz et al. (1). In 2026, comments on PubPeer (2) identified an anomaly in Fig. 2B. The authors provided Science with original images that confirmed that this anomaly was the result of a splice between lanes B and C. The authors also acknowledged that in fig. S11 the β-tubulin loading controls for DDB1 and CUL4",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aen8496",
-      "url": "https://www.science.org/doi/10.1126/science.aen8496",
-      "title": "AI chatbots are surprisingly good at fighting misinformation. Will it last? | Science",
-      "summary": "In May 2026, the ChatGPT app reached 1 billion monthly users, making it the fastest growing app in history. In the same month, Google’s AI Overviews feature surpassed 2.5 billion monthly users. Given their exploding popularity, large language models (LLMs) might soon become the single biggest channel through which humans access and interpret information. This raises a critical question: How reliable is that information?",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aep0513",
-      "url": "https://www.science.org/doi/10.1126/science.aep0513",
-      "title": "In Other Journals | Science",
-      "summary": "Editors’ selections from the current scientific literature",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aep0512",
-      "url": "https://www.science.org/doi/10.1126/science.aep0512",
-      "title": "In Science Journals | Science",
-      "summary": "Highlights from the Science family of journals",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aen1621",
-      "url": "https://www.science.org/doi/10.1126/science.aen1621",
-      "title": "Integrate water safety into fire response | Science",
-      "summary": "During the January 2025 Palisades Fire in Southern California, water use by firefighters, combined with leaks from damaged buildings, exceeded the water flow that local pipes and pumps could deliver (1). More than 6800 structures were damaged or destroyed, and water leaking from the system caused some pipes to become chemically contaminated and unsafe, posing threats to drinking water that outlasted the fire itself (2). In September 2026, Califor",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aem9341",
-      "url": "https://www.science.org/doi/10.1126/science.aem9341",
-      "title": "Cutting curators undermines herbaria | Science",
-      "summary": "In his ScienceInsider piece, “Massive herbarium merger rescues century-old plant collection” (4 September 2026, https://scim.ag/herbarium_merger), E. Stokstad reports that the University of North Carolina at Chapel Hill will absorb Duke University’s century-old herbarium. The rescue masks a troubling pattern: Institutions are shedding the people who make such collections useful.",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.ael7441",
-      "url": "https://www.science.org/doi/10.1126/science.ael7441",
-      "title": "Include sleep in global change assessments | Science",
-      "summary": "HomeScienceVol. 394, No. 6830Include sleep in global change assessmentsBack To Vol. 394, No. 6830 Full accessLetter Share on Include sleep in global change assessmentsNitya Prakash MohantyAuthors Info & AffiliationsScience17 Dec 2026Vol 394, Issue 6830pp. 1313-1314DOI: 10.1126/science.ael7441 PREVIOUS ARTICLEEditor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A …",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aem6133",
-      "url": "https://www.science.org/doi/10.1126/science.aem6133",
-      "title": "Rise of the AI zombies | Science",
-      "summary": "Artificial intelligence agents may be smart, but that does not mean they are conscious",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -979,16 +989,6 @@
       "source": "The Quantum Insider",
       "published": "2026-12-17T12:42:04+00:00",
       "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdDNIX2RnMkg4MWJ1eUZ3RUVnbTNzX2d0NUZsdjJtSjNCM1h2T3hjTXJTZ3pwbnFDQUEwVThLdGl0ano2ZFhMcDB1Q3dJTFlhcTRnRVdtSHlCQU5wS1NSOWxFb1J5d1ItUjREX2kyeEpOanNzNGhnMUpiUjhXRzVLa2d2UWo3MHZhaVpjTU1lcDg5bUptS0pUMTEwbnVESWQ1ckk5TzV6VnM2NWZfNTdZZlJtOGtCaTFtaG1rQ2tkMkg1RFZOTVNDS0ZYamNOYXJWWFNiMGRnRmdyRGtuVFhWTHFRaw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdDNIX2RnMkg4MWJ1eUZ3RUVnbTNzX2d0NUZsdjJtSjNCM1h2T3hjTXJTZ3pwbnFDQUEwVThLdGl0ano2ZFhMcDB1Q3dJTFlhcTRnRVdtSHlCQU5wS1NSOWxFb1J5d1ItUjREX2kyeEpOanNzNGhnMUpiUjhXRzVLa2d2UWo3MHZhaVpjTU1lcDg5bUptS0pUMTEwbnVESWQ1ckk5TzV6VnM2NWZfNTdZZlJtOGtCaTFtaG1rQ2tkMkg1RFZOTVNDS0ZYamNOYXJWWFNiMGRnRmdyRGtuVFhWTHFRaw?oc=5",
-      "title": "Beyond Data Scaling: A Probabilistic Robotics Perspective on AI-Powered Robots - Superpower Daily",
-      "summary": "Beyond Data Scaling: A Probabilistic Robotics Perspective on AI-Powered Robots    Superpower Daily",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-17T12:13:33+00:00",
-      "domain": "Physical AI & Robotics",
       "geography": "Global"
     },
     {
