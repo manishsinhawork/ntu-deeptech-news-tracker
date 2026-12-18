@@ -22,6 +22,27 @@ def dateval(raw):
 def classify(title,summary=''):
  body=(title+' '+summary).lower()
  return next((label for label,words in RULES if any(w in body for w in words)),'Other Deep Tech')
+# Apply strict relevance checks only to the two Straits Times feeds.
+ST_SOURCES = {'Straits Times Singapore', 'Straits Times NTU'}
+NTU_PATTERN = re.compile(r'\bNTU\b|Nanyang Technological University|NTUitive', re.I)
+ST_TECH_PATTERN = re.compile(
+    r'deep[ -]?tech|spin[ -]?off|start[ -]?up|venture|funding|invest(?:ment|or|s)?|'
+    r'commercialis|commercializ|licens(?:e|ing)|patent|research|scientist|'
+    r'innovation|technology|robotic|autonom|artificial intelligence|\bAI\b|'
+    r'quantum|semiconductor|photon|biotech|biomedical|medical device|'
+    r'drug discovery|advanced material|manufactur|engineering|'
+    r'climate tech|energy storage|battery|cybersecurity|laboratory|lab', re.I)
+ST_EXCLUDE_PATTERN = re.compile(
+    r'voyeurism|cheat(?:ing|ed)? victims|student housing|dormitor|'
+    r'campus fire|university ranking|admissions|tuition fee|pickleball', re.I)
+
+def relevant_st_article(article):
+    headline = article['title']
+    content = headline + ' ' + article['summary']
+    return (bool(NTU_PATTERN.search(content))
+            and bool(ST_TECH_PATTERN.search(content))
+            and not bool(ST_EXCLUDE_PATTERN.search(headline)))
+
 def parse_rss(blob,source):
  root=ET.fromstring(blob);rows=[]
  for e in root.iter():
@@ -44,6 +65,7 @@ for source,url in FEEDS.items():
   with urllib.request.urlopen(req,timeout=18) as resp:blob=resp.read(3_000_000)
   items={}
   for x in parse_rss(blob,source):
+   if source in ST_SOURCES and not relevant_st_article(x):continue
    if not x['published']:continue
    pub=datetime.datetime.fromisoformat(x['published'])
    if pub<=now and (now-pub).total_seconds()<=8*86400:items[x['url']]=x
