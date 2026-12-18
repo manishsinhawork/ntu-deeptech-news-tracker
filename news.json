@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-18T06:58:26.041268+00:00",
+  "updatedAt": "2026-12-18T08:09:59.823583+00:00",
   "articles": [
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-18/horizons-middle-east-africa-12-18-2026-video",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/horizons-middle-east-africa-12-18-2026-video",
+      "title": "Israel’s New FM Visits UAE, Eisenkot to Meet Trump in Florida, BOJ Hikes to 31-Year High",
+      "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in the Gulf, pause for lunch in Hong Kong, or start your day in London or Johannesburg.  (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-18T07:36:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UmxrZ2FxMjJ0akZFZkVBaHhiVkg0ci1JWGhmUkpMbEFMbFNBcU9PSFdyYlNMQ2NIT1lMcEJiRUs3SkJwbDc5ck1PdEpSQXpyOFRPYg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UmxrZ2FxMjJ0akZFZkVBaHhiVkg0ci1JWGhmUkpMbEFMbFNBcU9PSFdyYlNMQ2NIT1lMcEJiRUs3SkJwbDc5ck1PdEpSQXpyOFRPYg?oc=5",
+      "title": "Samsung C&T Wins $1.35 Billion Singapore Power Plant Contract as Semiconductor Boom Spreads to Energy Infrastructure - bloomingbit",
+      "summary": "Samsung C&T Wins $1.35 Billion Singapore Power Plant Contract as Semiconductor Boom Spreads to Energy Infrastructure    bloomingbit",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-18T07:10:41+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
     {
       "id": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
       "url": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
@@ -10,16 +30,6 @@
       "published": "2026-12-18T06:48:55+00:00",
       "domain": "Semiconductors & Photonics",
       "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTE1COVNXWUlyY2QzZU1zc2M0Q2EyZUZwQkd1VTlRLXRUWllQWnlSX1dyR19wcEtnVDlmeGc1T2lZVi1sekNpVDNLTkJCX0s1bFZYekZrZzg4RWxYb1dBUzhscERaZUpqSTk3SkJVNzhiT1BKUG5EZlB6bUxIcThRdE1TbXlqQQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTE1COVNXWUlyY2QzZU1zc2M0Q2EyZUZwQkd1VTlRLXRUWllQWnlSX1dyR19wcEtnVDlmeGc1T2lZVi1sekNpVDNLTkJCX0s1bFZYekZrZzg4RWxYb1dBUzhscERaZUpqSTk3SkJVNzhiT1BKUG5EZlB6bUxIcThRdE1TbXlqQQ?oc=5",
-      "title": "Mixue’s Malaysia chief takes the reins at Lucky Cup in China - KrASIA",
-      "summary": "Mixue’s Malaysia chief takes the reins at Lucky Cup in China    KrASIA",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-18T06:07:46+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Singapore & SEA"
     },
     {
       "id": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464/",
@@ -199,16 +209,6 @@
       "source": "e27 Southeast Asia Startups",
       "published": "2026-12-18T03:04:09+00:00",
       "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mOGp0ZjVySVMwSGgtTkJOVlBiWkhZeXNoa19wQVZSVnRfYUN6bkx5dHk4ZHVMR0VTdHZubXZVNGhIRlYxeHplZV9paGREdTI3TDBtSDVVRmQ3VVU?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mOGp0ZjVySVMwSGgtTkJOVlBiWkhZeXNoa19wQVZSVnRfYUN6bkx5dHk4ZHVMR0VTdHZubXZVNGhIRlYxeHplZV9paGREdTI3TDBtSDVVRmQ3VVU?oc=5",
-      "title": "The Uptake | Pending approval - KrASIA",
-      "summary": "The Uptake | Pending approval    KrASIA",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-18T03:02:46+00:00",
-      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -552,16 +552,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
-      "title": "Kroll CEO on Preparing for AI Cyberattack Risks",
-      "summary": "Kroll CEO Jake Silverman says that cyber threats are increasing in frequency and scale, with AI making attacks easier to execute. Silverman says the problem reflects both companies’ underinvestment and lack of preparation, and unprecedented threat activity. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-17T22:37:26+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://interestingengineering.com/military/lockheed-martin-pac-3-edge-missile-seeker-test",
       "url": "https://interestingengineering.com/military/lockheed-martin-pac-3-edge-missile-seeker-test",
       "title": "New seeker test advances PAC-3 Edge missile for high-altitude hypersonic defense",
@@ -852,13 +842,53 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkUDRlYlhqODVOOVkxSmFFVEtzWmJjd2thbnBzUXVFaFQ0czdldmxfa3k2dy1GbnNUV0ladTU2dUNhbDN4UFRNNkticlFMY01ZZ1p3anlRRTZ0aExDcVVWTVpNdWt0azFsa2Z2ZHRfWjhacGp3QlFWUlFB?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkUDRlYlhqODVOOVkxSmFFVEtzWmJjd2thbnBzUXVFaFQ0czdldmxfa3k2dy1GbnNUV0ladTU2dUNhbDN4UFRNNkticlFMY01ZZ1p3anlRRTZ0aExDcVVWTVpNdWt0azFsa2Z2ZHRfWjhacGp3QlFWUlFB?oc=5",
-      "title": "NTU, Academia Sinica plan blood-analysis center - Taipei Times",
-      "summary": "NTU, Academia Sinica plan blood-analysis center    Taipei Times",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T16:00:00+00:00",
+      "id": "https://techxplore.com/news/2026-12-brazilian-palm-nut-shells-supercapacitors.html",
+      "url": "https://techxplore.com/news/2026-12-brazilian-palm-nut-shells-supercapacitors.html",
+      "title": "Brazilian palm nut shells could help supercapacitors store more energy in less space",
+      "summary": "The hard shells that are left over when Brazil's babassu nuts are processed for oil could help make supercapacitors that store more energy in less space, according to researchers from the University of Surrey and the Federal University of Rio Grande do Sul (UFRGS). Babassu palms are native to Brazil. Their kernels are pressed for oil, leaving the hard shell as an underused by-product. The palm also supports traditional communities, including the ",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T16:20:09+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-tech-failures-inevitable-disruptions-dont.html",
+      "url": "https://techxplore.com/news/2026-12-tech-failures-inevitable-disruptions-dont.html",
+      "title": "Tech failures are inevitable—the disruptions they cause don't have to be",
+      "summary": "Massive tech disruptions have now become almost routine. On Dec. 13, 2026, a failure in Microsoft's Azure cloud infrastructure upended services around the world. Among the businesses affected was India's largest airline, IndiGo. The following day, the airline canceled 287 flights, affecting more than 51,000 passengers.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T16:20:02+00:00",
       "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-mars-turbine-aims-power-disaster.html",
+      "url": "https://techxplore.com/news/2026-12-mars-turbine-aims-power-disaster.html",
+      "title": "Mars wind turbine aims to power disaster zones",
+      "summary": "A wind turbine that fits inside a box and can be set up quickly wherever it is needed. The idea took shape following an inquiry from the space sector. Now Uppsala researchers Victor Mendoza and Hans Bernhoff are developing the technology to meet needs here on Earth, from restoring power in disaster zones to supplying places beyond the reach of the grid.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T16:00:13+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-ai-humans-safety.html",
+      "url": "https://techxplore.com/news/2026-12-ai-humans-safety.html",
+      "title": "Can AI trust humans? How we treat it may matter for our safety",
+      "summary": "As artificial intelligence (AI) systems become more capable, questions arise about whether humans can continue to trust and rely on their digital counterparts. But researchers at the University of California San Diego believe safety efforts have overlooked a crucial component—whether the AI agents undergoing rigorous training regimens have reason to trust humans.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T16:00:10+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-ai-social-impact-declined.html",
+      "url": "https://techxplore.com/news/2026-12-ai-social-impact-declined.html",
+      "title": "Reporting of AI's social impact by developers has declined",
+      "summary": "AI developers have reported less on their models' social impact in recent years, including assessments of bias and environmental costs, according to a new study posted to the arXiv preprint server. The findings show that AI developers' reporting on social impact is sparse and superficial. Their reports provide little information about the data used to train models or the privacy risks to users.",
+      "source": "Tech Xplore",
+      "published": "2026-12-17T15:40:06+00:00",
+      "domain": "AI & Computing",
       "geography": "Global"
     },
     {
@@ -870,16 +900,6 @@
       "published": "2026-12-17T15:02:24+00:00",
       "domain": "Other Deep Tech",
       "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWZqUGxXNWwwaFljTkhSNlo3VmFvQm1lYUJTbVV5QTA2eGV1dXhHTWZyYVVpTXA0NHB6ZVRrT0Y0R3VMV1YzdnNxWWItUWxsZ3RzeXBRRmU3ejNCVzFWX1hXa05tdkVsOXVIVm55bUUwYjVVNHV3UC1ZTE5xR2thaFdDNmVQeWc1clJIczV5ZEhaTWkyalRKTTR0bndrcjZKNDRydzRLRjFpam1mUk1YVkxad09Ddw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWZqUGxXNWwwaFljTkhSNlo3VmFvQm1lYUJTbVV5QTA2eGV1dXhHTWZyYVVpTXA0NHB6ZVRrT0Y0R3VMV1YzdnNxWWItUWxsZ3RzeXBRRmU3ejNCVzFWX1hXa05tdkVsOXVIVm55bUUwYjVVNHV3UC1ZTE5xR2thaFdDNmVQeWc1clJIczV5ZEhaTWkyalRKTTR0bndrcjZKNDRydzRLRjFpam1mUk1YVkxad09Ddw?oc=5",
-      "title": "Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security - www.pm.gc.ca",
-      "summary": "Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security    www.pm.gc.ca",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T15:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Singapore & SEA"
     },
     {
       "id": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
@@ -962,6 +982,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://www.science.org/doi/10.1126/science.aec8672",
+      "url": "https://www.science.org/doi/10.1126/science.aec8672",
+      "title": "Eating battery noodles for in-body power | Science",
+      "summary": "Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks. In this study, we ...",
+      "source": "Science",
+      "published": "2026-12-17T14:01:00+00:00",
+      "domain": "Healthcare & Biotech",
+      "geography": "Global"
+    },
+    {
       "id": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -990,16 +1020,6 @@
       "published": "2026-12-17T12:42:04+00:00",
       "domain": "Quantum",
       "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UY2NLcnRUa0ZIdmdGRVNGdHQyWlRfNWI5TWdUbmg2VmFOQ3dDUlMxdDdQTEhwUHZCMEJXZ3IwNGxtOFlkTjBYVzJWN1hpU1JMQkt4V0NvQ0FYX3FJVC1fQU5LUUV5WGxpY3FVZF92SjVSYWJjVE5KZGdR?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UY2NLcnRUa0ZIdmdGRVNGdHQyWlRfNWI5TWdUbmg2VmFOQ3dDUlMxdDdQTEhwUHZCMEJXZ3IwNGxtOFlkTjBYVzJWN1hpU1JMQkt4V0NvQ0FYX3FJVC1fQU5LUUV5WGxpY3FVZF92SjVSYWJjVE5KZGdR?oc=5",
-      "title": "Mira Natasha Binte Mohd Emran, MSc TIP Alumna, Class of 2026 | NTU Entrepreneurship Academy | NTU Singapore - Nanyang Technological University - NTU Singapore",
-      "summary": "Mira Natasha Binte Mohd Emran, MSc TIP Alumna, Class of 2026 | NTU Entrepreneurship Academy | NTU Singapore    Nanyang Technological University - NTU Singapore",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T12:05:39+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Singapore & SEA"
     },
     {
       "id": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
@@ -1138,56 +1158,6 @@
       "summary": "The appointment puts the veteran of 3M and Solventum in charge of a region that BD sees as a significant growth opportunity.",
       "source": "MedTech Dive",
       "published": "2026-12-17T07:45:59+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTQtQnY5eWFkdDI3SElQT0xDM2wtMVhEY290cVpYWHpvU0ZZdDlnYzFvMFFiT3AtcHhkeTNHMVc1Rmd2a2pqem5fRElrQWVzWl95R2EwOUdJMXpVYUhKdGNxakUtVTN3QzdZNGNaREkzR1pGd2NrZ0tuYkRTcGdUclpLMTFDb2ZvbHFxWEZjLWZZa0tTZXhj?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTQtQnY5eWFkdDI3SElQT0xDM2wtMVhEY290cVpYWHpvU0ZZdDlnYzFvMFFiT3AtcHhkeTNHMVc1Rmd2a2pqem5fRElrQWVzWl95R2EwOUdJMXpVYUhKdGNxakUtVTN3QzdZNGNaREkzR1pGd2NrZ0tuYkRTcGdUclpLMTFDb2ZvbHFxWEZjLWZZa0tTZXhj?oc=5",
-      "title": "Tencent turns to consoles for growth as its games business helps fund AI - KrASIA",
-      "summary": "Tencent turns to consoles for growth as its games business helps fund AI    KrASIA",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T06:33:01+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWR1Qm4xd0JUdUtWd0REUHVsV2Q4MTZDTGU1T3hMU0kzS1A5QUYtcE9OVl9aOG9ReEVSMEt6OUN6QUV0YTgyOU9yNUNVTGlGQlNPeEJOVHVrbmk2SFllVHoyWmNfMktxbU9vM3lZN3k2TUc0dXIxZmdLUTJyZVBlRTVXdUZCM296NU9N?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWR1Qm4xd0JUdUtWd0REUHVsV2Q4MTZDTGU1T3hMU0kzS1A5QUYtcE9OVl9aOG9ReEVSMEt6OUN6QUV0YTgyOU9yNUNVTGlGQlNPeEJOVHVrbmk2SFllVHoyWmNfMktxbU9vM3lZN3k2TUc0dXIxZmdLUTJyZVBlRTVXdUZCM296NU9N?oc=5",
-      "title": "ByteDance chip executive Shi Yunfeng plans AI inference startup - KrASIA",
-      "summary": "ByteDance chip executive Shi Yunfeng plans AI inference startup    KrASIA",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T06:22:53+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWRXM3dNa3F2emFnb0FDZTd0RVlLQnhfWGdHZlY5WGtHZkd3ZUR1d0ZxdGtJQVNQRGFaRlVmZ2l3dHlWQnpSbUFvUmZjLUluMm82QUlIZ0V2NlZYS1UyWjlpZFk1UHczN1UzcUc3YUw5MU9XQUhYWW4yMnlrMDF6VGlSVlJZWXlpY3RKZ3pkRGw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWRXM3dNa3F2emFnb0FDZTd0RVlLQnhfWGdHZlY5WGtHZkd3ZUR1d0ZxdGtJQVNQRGFaRlVmZ2l3dHlWQnpSbUFvUmZjLUluMm82QUlIZ0V2NlZYS1UyWjlpZFk1UHczN1UzcUc3YUw5MU9XQUhYWW4yMnlrMDF6VGlSVlJZWXlpY3RKZ3pkRGw?oc=5",
-      "title": "What stood out across more than 100 booths at China’s Zhuhai airshow - KrASIA",
-      "summary": "What stood out across more than 100 booths at China’s Zhuhai airshow    KrASIA",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T06:17:52+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEdzVjNjODJVcTlQWHZ6b293TGdfNHIxVjJLM3VZWVBqS0lJUGp5SXRxTWV3QllzOEoyRll2ci1jTFJLSm5nTDEyRW5DbEFtd1J1bUgxZ2p5T180Q3dFN1F1V0N4eDRXSEFIc2lZYVlCdmxOOWw2QU1uSzVkYjZvR3RZb1YtNm9sNUNlTGhETWtrSDNrMVJUdw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEdzVjNjODJVcTlQWHZ6b293TGdfNHIxVjJLM3VZWVBqS0lJUGp5SXRxTWV3QllzOEoyRll2ci1jTFJLSm5nTDEyRW5DbEFtd1J1bUgxZ2p5T180Q3dFN1F1V0N4eDRXSEFIc2lZYVlCdmxOOWw2QU1uSzVkYjZvR3RZb1YtNm9sNUNlTGhETWtrSDNrMVJUdw?oc=5",
-      "title": "Galbot founder: “2027 will be a year of reckoning for embodied intelligence” - KrASIA",
-      "summary": "Galbot founder: “2027 will be a year of reckoning for embodied intelligence”    KrASIA",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T05:52:51+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2RPOF9WWEdtQkE5MmgwS3lIaWtRRFM5UzlQWVJjek9fOUVrSFd5TER6NlhXOFNCMjV3dkp4Z1JkUzlLWmZ2c1FFcTFmQTFTcDhyVkRMWGtVQmk0RnZoWmNLWWlFLVRoQlFIWENqU3laYjc1UEtLeDdMYU05X3hjbGM0WUtJakFpeVlvcg?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2RPOF9WWEdtQkE5MmgwS3lIaWtRRFM5UzlQWVJjek9fOUVrSFd5TER6NlhXOFNCMjV3dkp4Z1JkUzlLWmZ2c1FFcTFmQTFTcDhyVkRMWGtVQmk0RnZoWmNLWWlFLVRoQlFIWENqU3laYjc1UEtLeDdMYU05X3hjbGM0WUtJakFpeVlvcg?oc=5",
-      "title": "Why LumiWorld is taking embodied intelligence to the supermarket - KrASIA",
-      "summary": "Why LumiWorld is taking embodied intelligence to the supermarket    KrASIA",
-      "source": "NTU Spin-offs & Venture Funding (Google News)",
-      "published": "2026-12-17T05:47:59+00:00",
       "domain": "Other Deep Tech",
       "geography": "Global"
     },
@@ -1342,6 +1312,26 @@
       "geography": "Singapore & SEA"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNExZR0s1cGhSZkxwMVdXekhYUWRhdm9NZ01kZkV2VVFaSnZTQ01kY0dVNXBNVXhKdlNSV2hzdFJpTl9LOVltd1JXMUh1RUR4RF9jdkpuNmNJdnBTeHB6LXhfUE43MTlmdEdBdE40c3ZJZDA4Qm1pZk9zZ25Qa25vY2JrcFBlTGpKdlhodE1kcDJycFlUZDZSX3NrTF9HQ3RLdFN6M19SWEFndGVndTV30gG0AUFVX3lxTE9pWUNFYkI0WFd5bTlDQTRWd1M0VFpNdEJCQlJwUlJTS0FjNWpuVzBocWNILVpCSUx2cDBWMXU4RFExNnN1bmpMc3NhdzZSMFRtX2lrZ0tGZnMxUl85cjFJNjUxN21Cd1NRN0tNLUkzUnhJZ2hKR2YyMlQxbFJ4ZUZlYlFGUDZHeEh6Sk4zU2x0MXRwRnE2c2xPYV9hc3BaOURWeDF6UGF4S1I0Wk1fUFlCNDl0eQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNExZR0s1cGhSZkxwMVdXekhYUWRhdm9NZ01kZkV2VVFaSnZTQ01kY0dVNXBNVXhKdlNSV2hzdFJpTl9LOVltd1JXMUh1RUR4RF9jdkpuNmNJdnBTeHB6LXhfUE43MTlmdEdBdE40c3ZJZDA4Qm1pZk9zZ25Qa25vY2JrcFBlTGpKdlhodE1kcDJycFlUZDZSX3NrTF9HQ3RLdFN6M19SWEFndGVndTV30gG0AUFVX3lxTE9pWUNFYkI0WFd5bTlDQTRWd1M0VFpNdEJCQlJwUlJTS0FjNWpuVzBocWNILVpCSUx2cDBWMXU4RFExNnN1bmpMc3NhdzZSMFRtX2lrZ0tGZnMxUl85cjFJNjUxN21Cd1NRN0tNLUkzUnhJZ2hKR2YyMlQxbFJ4ZUZlYlFGUDZHeEh6Sk4zU2x0MXRwRnE2c2xPYV9hc3BaOURWeDF6UGF4S1I0Wk1fUFlCNDl0eQ?oc=5",
+      "title": "Call for Applications: SP Group–NTU Postdoctoral Research Fellowship - fundsforNGOs",
+      "summary": "Call for Applications: SP Group–NTU Postdoctoral Research Fellowship    fundsforNGOs",
+      "source": "NTU Research Breakthroughs (Google News)",
+      "published": "2026-12-16T06:00:41+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0EzRjhhd2VOUldzbXJpWGYxWC1RSVZBZE1rN05UMDZXdllVS2NjRTNQYng2NWZ4bE8wUUhqTTZxbkxRT2phSGY5YW9aVjFrUnd2b2Y4YWhpZW9GTXVXWEh5UklRQ0lXdnJ5OGQ2TEZtMDZ3STliLWlKMXBqVjk4WWxKbFhfcjNZOWl2SjNkWTNuUkFkN2fSAZsBQVVfeXFMTnVwX0pwdC04LXdxSG5laE9zckxsR2oxbkhZYWs0blExVlh6X29pMHZxQTU5VlFhR3B3SkpfMmh0b05tNmZVNl91MkxHblhXN0QxTHl6UF9QWm9SZHdBZ0o0T0d2cDRtY2hfOVA2elZ1blVSTmNDbmoySC1WaC1oTU0wNFJBaTRVUzdIMFZTZUFzOUFDZ0owbjMtZnM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0EzRjhhd2VOUldzbXJpWGYxWC1RSVZBZE1rN05UMDZXdllVS2NjRTNQYng2NWZ4bE8wUUhqTTZxbkxRT2phSGY5YW9aVjFrUnd2b2Y4YWhpZW9GTXVXWEh5UklRQ0lXdnJ5OGQ2TEZtMDZ3STliLWlKMXBqVjk4WWxKbFhfcjNZOWl2SjNkWTNuUkFkN2fSAZsBQVVfeXFMTnVwX0pwdC04LXdxSG5laE9zckxsR2oxbkhZYWs0blExVlh6X29pMHZxQTU5VlFhR3B3SkpfMmh0b05tNmZVNl91MkxHblhXN0QxTHl6UF9QWm9SZHdBZ0o0T0d2cDRtY2hfOVA2elZ1blVSTmNDbmoySC1WaC1oTU0wNFJBaTRVUzdIMFZTZUFzOUFDZ0owbjMtZnM?oc=5",
+      "title": "CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship - fundsforNGOs",
+      "summary": "CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship    fundsforNGOs",
+      "source": "NTU Research Breakthroughs (Google News)",
+      "published": "2026-12-16T06:00:39+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
       "id": "https://newatlas.com/military/military-version-hypersonic-quarterhorse-contract-ceiling-tops-one-billion/",
       "url": "https://newatlas.com/military/military-version-hypersonic-quarterhorse-contract-ceiling-tops-one-billion/",
       "title": "Hypersonic Quarterhorse military contract ceiling tops $1 billion",
@@ -1349,6 +1339,16 @@
       "source": "New Atlas Engineering",
       "published": "2026-12-16T05:26:33+00:00",
       "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4YjlsMGVRbnVhRGdWb1NUX2dDZ3ByZldOTm5EdDlYazIwU19fd1NVbXlZZGU3b0FYTVdHN0JqUmVUb05WcFVlTnU0b2pOd2RxOTFLcUxUck5INjlvekEyLW91VkUybHQxTkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4YjlsMGVRbnVhRGdWb1NUX2dDZ3ByZldOTm5EdDlYazIwU19fd1NVbXlZZGU3b0FYTVdHN0JqUmVUb05WcFVlTnU0b2pOd2RxOTFLcUxUck5INjlvekEyLW91VkUybHQxTkE?oc=5",
+      "title": "Robot cockroach to the rescue - Manila Bulletin",
+      "summary": "Robot cockroach to the rescue    Manila Bulletin",
+      "source": "NTU Research Breakthroughs (Google News)",
+      "published": "2026-12-16T05:22:38+00:00",
+      "domain": "Physical AI & Robotics",
       "geography": "Global"
     },
     {
