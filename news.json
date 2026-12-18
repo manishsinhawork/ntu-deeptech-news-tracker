@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:20:03.764983+00:00",
+  "updatedAt": "2026-12-18T06:28:50.470704+00:00",
   "articles": [
     {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTE1COVNXWUlyY2QzZU1zc2M0Q2EyZUZwQkd1VTlRLXRUWllQWnlSX1dyR19wcEtnVDlmeGc1T2lZVi1sekNpVDNLTkJCX0s1bFZYekZrZzg4RWxYb1dBUzhscERaZUpqSTk3SkJVNzhiT1BKUG5EZlB6bUxIcThRdE1TbXlqQQ?oc=5",
@@ -10,6 +10,16 @@
       "published": "2026-12-18T06:07:46+00:00",
       "domain": "Other Deep Tech",
       "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464/",
+      "url": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464/",
+      "title": "Ring-Shaped Laser Lets Metal 3D Printer Change Direction Without Turning the Wire Feeder",
+      "summary": "Researchers at University West and Cailabs have demonstrated a metal additive manufacturing (AM) setup that feeds wire through the center of a ring-shaped laser beam. Complex parts require a printer to change direction continuously, and in wire-based systems those turns can affect how the material is deposited. Keeping conditions consistent along the whole path matters […]",
+      "source": "3D Printing Industry",
+      "published": "2026-12-18T06:01:18+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
     },
     {
       "id": "https://3dprintingindustry.com/news/nebraska-innovation-studio-receives-3-8m-nasa-grant-for-tactile-solar-system-models-290470/",
@@ -1079,16 +1089,6 @@
       "source": "New Atlas Engineering",
       "published": "2026-12-17T10:04:34+00:00",
       "domain": "Physical AI & Robotics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/farsoon-delivers-three-10-laser-3d-printers-to-jiuhe-290452/",
-      "url": "https://3dprintingindustry.com/news/farsoon-delivers-three-10-laser-3d-printers-to-jiuhe-290452/",
-      "title": "Farsoon delivers three 10-laser 3D printers to Jiuhe",
-      "summary": "Chinese 3D printer manufacturer Farsoon Technologies has delivered three FS812M-U metal 3D printers based on laser powder bed fusion (LPBF) to Jiuhe Advanced Science and Technology (Zhuzhou) Co., Ltd., which is establishing an additive manufacturing facility focused on commercial space applications. Announced this month, the delivery comprises systems equipped with ten lasers each and build […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-17T09:52:45+00:00",
-      "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
     {
