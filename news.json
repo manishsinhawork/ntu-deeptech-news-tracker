@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-18T05:59:19.358304+00:00",
+  "updatedAt": "2026-12-18T06:07:17.259364+00:00",
   "articles": [
+    {
+      "id": "https://www.straitstimes.com/singapore/16-sporeans-arrested-in-malaysia-cambodia-for-drug-trafficking-after-being-lured-by-online-job",
+      "url": "https://www.straitstimes.com/singapore/16-sporeans-arrested-in-malaysia-cambodia-for-drug-trafficking-after-being-lured-by-online-job",
+      "title": "16 Singaporeans arrested in Malaysia, Cambodia for drug trafficking after being lured by job offers",
+      "summary": "They were arrested between February and November, the Central Narcotics Bureau said.",
+      "source": "Straits Times Singapore",
+      "published": "2026-12-18T05:55:00+00:00",
+      "domain": "Healthcare & Biotech",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://3dprintingindustry.com/news/nebraska-innovation-studio-receives-3-8m-nasa-grant-for-tactile-solar-system-models-290470/",
+      "url": "https://3dprintingindustry.com/news/nebraska-innovation-studio-receives-3-8m-nasa-grant-for-tactile-solar-system-models-290470/",
+      "title": "Nebraska Innovation Studio Receives $3.8M NASA Grant for Tactile Solar System Models",
+      "summary": "Nebraska Innovation Studio, the makerspace at the University of Nebraska–Lincoln, has received a five-year, $3.8 million grant from the NASA Science Activation program to develop tactile models of the solar system and other astronomy subjects. The files will be free to access, printable on a range of 3D printers, and designed with an emphasis on […]",
+      "source": "3D Printing Industry",
+      "published": "2026-12-18T05:52:21+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
     {
       "id": "https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order",
@@ -20,6 +40,16 @@
       "published": "2026-12-18T05:22:20+00:00",
       "domain": "Semiconductors & Photonics",
       "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://www.straitstimes.com/singapore/courts-crime/anti-crime-blitz-in-spore-sees-2037-investigated-over-various-offences-641-arrests-made",
+      "url": "https://www.straitstimes.com/singapore/courts-crime/anti-crime-blitz-in-spore-sees-2037-investigated-over-various-offences-641-arrests-made",
+      "title": "Anti-crime blitz in S’pore sees 2,037 investigated over various offences; 641 arrests made",
+      "summary": "Island-wide, multi-agency operations took place over a month for various offences like gambling, vaping and traffic violations.",
+      "source": "Straits Times Singapore",
+      "published": "2026-12-18T05:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXAtOXVSdWY0bE5UT1R0SVpWRDI4Z0hmOVdSa1ltZWpIZEhJbkpwaXNWXzJKRkVxaTNjUmNudXB1WjJuN1hYT1ZLQnhfaFNoWUp0NFNIQTQ5MXFucmx3TUtYUGNFWW1jdHZIU0JiZnNyNi1xQThNRkpKZy1XMUc1TFQxdFZNR1JUWklHV0JESFktWl9iTVNIQ0ZtOFdtVkdrdnBuNWNjQ0VwQQ?oc=5",
@@ -52,6 +82,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://www.straitstimes.com/singapore/politics/diplomacy-not-a-luxury-for-spore-2027-to-be-busier-year-to-strengthen-ties-with-others-pm-wong",
+      "url": "https://www.straitstimes.com/singapore/politics/diplomacy-not-a-luxury-for-spore-2027-to-be-busier-year-to-strengthen-ties-with-others-pm-wong",
+      "title": "Diplomacy ‘not a luxury’ for S’pore; 2027 to be busier year to strengthen ties with others: PM Wong",
+      "summary": "Singapore’s ASEAN chairmanship will give it the opportunity to do more, he said.",
+      "source": "Straits Times Singapore",
+      "published": "2026-12-18T04:01:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
+    {
       "id": "https://e27.co/what-we-learned-when-we-gave-our-ai-agent-a-second-opinion-20261216/",
       "url": "https://e27.co/what-we-learned-when-we-gave-our-ai-agent-a-second-opinion-20261216/",
       "title": "What we learned when we gave our AI agent a second opinion",
@@ -72,6 +112,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://www.straitstimes.com/singapore/politics/spore-takes-its-reputation-as-a-trusted-place-for-doing-business-seriously-pm-wong-says-amid",
+      "url": "https://www.straitstimes.com/singapore/politics/spore-takes-its-reputation-as-a-trusted-place-for-doing-business-seriously-pm-wong-says-amid",
+      "title": "S’pore takes reputation as trusted place for doing business seriously, PM Wong says amid Megaspeed probe",
+      "summary": "World leaders continue to have considerable goodwill and trust in Singapore, he said.",
+      "source": "Straits Times Singapore",
+      "published": "2026-12-18T04:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
+    {
       "id": "https://interestingengineering.com/ai-robotics/3d-printed-liquid-filled-artificial-muscles-soft-robots",
       "url": "https://interestingengineering.com/ai-robotics/3d-printed-liquid-filled-artificial-muscles-soft-robots",
       "title": "3D-printed artificial muscles let soft robots bend and move like living creatures",
@@ -79,6 +129,16 @@
       "source": "Interesting Engineering",
       "published": "2026-12-18T03:58:01+00:00",
       "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.straitstimes.com/singapore/personal-data-of-about-38000-drinkies-sg-customers-possibly-exposed-after-data-breach",
+      "url": "https://www.straitstimes.com/singapore/personal-data-of-about-38000-drinkies-sg-customers-possibly-exposed-after-data-breach",
+      "title": "Personal data of about 38,000 Drinkies.sg customers possibly exposed after data breach",
+      "summary": "It joins a growing list of organisations that have reported data breaches in the last two weeks.",
+      "source": "Straits Times Singapore",
+      "published": "2026-12-18T03:50:00+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -182,6 +242,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://www.straitstimes.com/singapore/transport/new-signs-on-back-of-buses-to-alert-motorists-when-bus-is-stopping-doors-opening-ramp-in-use",
+      "url": "https://www.straitstimes.com/singapore/transport/new-signs-on-back-of-buses-to-alert-motorists-when-bus-is-stopping-doors-opening-ramp-in-use",
+      "title": "New signs on back of electric buses to alert motorists when stopping, doors opening, ramp in use",
+      "summary": "These signs will be on 660 new buses that will start plying the roads in the coming weeks.",
+      "source": "Straits Times Singapore",
+      "published": "2026-12-18T03:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
       "id": "https://e27.co/ai-stocks-lifted-bitcoin-can-they-keep-it-up-20261218/",
       "url": "https://e27.co/ai-stocks-lifted-bitcoin-can-they-keep-it-up-20261218/",
       "title": "AI stocks lifted Bitcoin. Can they keep it up?",
@@ -248,6 +318,16 @@
       "summary": "On the west coast of the Australian island of Tasmania, the King River carries the legacy of a copper boom that began in the 1890s. For more than a century, the Mount Lyell mine discharged millions of tons of toxic tailings into the river system. Acid drainage still seeps into the river from the now-closed mine, and Tasmania's Environment Protection Authority describes stretches of the lower King as \"biologically dead.\"",
       "source": "Phys.org",
       "published": "2026-12-18T02:00:02+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.straitstimes.com/singapore/politics/spore-canada-keen-to-use-tech-and-ai-to-improve-public-services-will-share-lessons",
+      "url": "https://www.straitstimes.com/singapore/politics/spore-canada-keen-to-use-tech-and-ai-to-improve-public-services-will-share-lessons",
+      "title": "S’pore, Canada keen to use tech and AI to improve public services, will share lessons",
+      "summary": "The two PMs said service delivery is a priority for their governments' digital transformation.",
+      "source": "Straits Times Singapore",
+      "published": "2026-12-18T01:41:54+00:00",
       "domain": "AI & Computing",
       "geography": "Global"
     },
@@ -402,16 +482,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://techxplore.com/news/2026-12-ai-trends-year.html",
-      "url": "https://techxplore.com/news/2026-12-ai-trends-year.html",
-      "title": "Where's AI heading in 2027? The trends that may shape the year ahead",
-      "summary": "Artificial intelligence (AI) is moving beyond just answering questions. Increasingly, it is being designed to carry out tasks, make decisions and take action on people's behalf. That could transform how we work and live, but it also raises difficult questions about cost, responsibility and what happens when things go wrong.",
-      "source": "Tech Xplore",
-      "published": "2026-12-18T00:20:08+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
       "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
       "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
@@ -522,16 +592,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://techxplore.com/news/2026-12-ai-citations-real.html",
-      "url": "https://techxplore.com/news/2026-12-ai-citations-real.html",
-      "title": "In an experiment, an AI model produced 52 citations. Only 2 were real",
-      "summary": "Earlier this year, consulting firm KPMG was forced to retract a report on artificial intelligence (AI) that contained false citations and fake case studies.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T22:20:01+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -599,16 +659,6 @@
       "source": "TechCrunch",
       "published": "2026-12-17T20:52:29+00:00",
       "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-laser-pulses-reveal-electrons-energy.html",
-      "url": "https://techxplore.com/news/2026-12-laser-pulses-reveal-electrons-energy.html",
-      "title": "Laser pulses reveal how electrons shed energy in working solar cells",
-      "summary": "What happens when sunlight is converted into electricity? Using ultrashort laser pulses and the solar cell's own electrical current, researchers in Lund have tracked what happens during the first trillionths of a second after a solar cell absorbs light.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T20:20:08+00:00",
-      "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
     {
@@ -692,16 +742,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://techxplore.com/news/2026-12-possibilities-3d-metal-architectured-materials.html",
-      "url": "https://techxplore.com/news/2026-12-possibilities-3d-metal-architectured-materials.html",
-      "title": "New possibilities in 3D metal printing of architectured materials",
-      "summary": "A perspective, published in Nature, explores how new possibilities in metal 3D printing are being unlocked by exploiting a capability of powder bed fusion, one of the most popular forms of metal 3D printing.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T18:20:04+00:00",
-      "domain": "Advanced Materials & Manufacturing",
-      "geography": "Global"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -719,16 +759,6 @@
       "source": "TechCrunch",
       "published": "2026-12-17T18:00:31+00:00",
       "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-ghz-acoustic-device-key-benchmark.html",
-      "url": "https://techxplore.com/news/2026-12-ghz-acoustic-device-key-benchmark.html",
-      "title": "50 GHz acoustic device nearly doubles a key benchmark for next-generation mobile communication",
-      "summary": "The demands on future mobile and wireless communication systems continue to grow. Higher data rates and the use of increasingly high-frequency bands require advanced filter technologies that minimize signal losses and interference.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T18:00:10+00:00",
-      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -752,46 +782,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://techxplore.com/news/2026-12-dynamic-technique-textures-aligned.html",
-      "url": "https://techxplore.com/news/2026-12-dynamic-technique-textures-aligned.html",
-      "title": "Dynamic projection technique keeps colors and textures aligned as objects move",
-      "summary": "Imagine if you could hold a museum artifact replica and see its original colors and textures projected onto it as you move it. Dynamic projection mapping (DPM) can make this possible by adjusting projected images to follow a moving object. One promising approach for DPM is 3D Gaussian splatting (3DGS), which reconstructs an object's appearance from photographs taken from multiple viewpoints without requiring prior measurements of its surface prop",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T17:40:06+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-crystalline-energy-efficient.html",
-      "url": "https://techxplore.com/news/2026-12-crystalline-energy-efficient.html",
-      "title": "Crystalline film may help improve energy-efficient computing",
-      "summary": "As artificial intelligence data centers and advanced computing demand more electricity, some of that power drives data conversion: capturing electrical signals that run computers, routers and servers, and turning the signals into pulses of light by using crystals that possess a property called the electro-optic effect. The pulses channel information through the internet's fiber-optic cables, linking high-capacity data networks around the world.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T17:20:04+00:00",
-      "domain": "Energy & Climate",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-cookstove-farm-fuel-rural-african.html",
-      "url": "https://techxplore.com/news/2026-12-cookstove-farm-fuel-rural-african.html",
-      "title": "New cookstove turns farm waste into low-smoke fuel for rural African households",
-      "summary": "Worldwide, more than 2 billion people still live without access to modern cooking appliances. In rural areas south of the Sahara, over 45% of the population cooks over open fires or on simple clay and charcoal stoves. This has massive consequences for people and the environment. According to the World Health Organization, the toxic smoke produced in this way leads to millions of premature deaths every year—a silent epidemic that affects women and",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T17:00:06+00:00",
-      "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-ai-generated-content-defense-disinformation.html",
-      "url": "https://techxplore.com/news/2026-12-ai-generated-content-defense-disinformation.html",
-      "title": "Labeling AI-generated content is our best defense against disinformation. Here's why",
-      "summary": "Every day, millions of people read news online, scroll through social media feeds and ask AI chatbots a myriad of questions, from health to electoral advice. Yet they are increasingly left guessing about a fundamental question: Was what I am seeing created by a human or a machine? A 2025 social media survey found that over 66% of Europeans believe they were exposed to disinformation or deepfakes in the seven days before completing the survey. I i",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T16:50:01+00:00",
-      "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
       "id": "https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
       "url": "https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
       "title": "Edwards recalls Ecliptis left atrial appendage device",
@@ -799,16 +789,6 @@
       "source": "MedTech Dive",
       "published": "2026-12-17T16:40:56+00:00",
       "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-ultrathin-transistors-power-chip.html",
-      "url": "https://techxplore.com/news/2026-12-ultrathin-transistors-power-chip.html",
-      "title": "New way to connect ultrathin transistors could fit more computing power on a chip",
-      "summary": "Fitting more computing power into a phone or laptop depends in part on how many tiny switches, called transistors, chipmakers can fit on a chip. A team led by Penn State researchers has developed a new way to make more space for those switches by growing electrical connections along the edges of ultrathin semiconductor sheets. The approach could help chipmakers reduce the space used by transistor connection points, called contacts, and connect mu",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T16:40:02+00:00",
-      "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
     {
@@ -822,46 +802,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://techxplore.com/news/2026-12-brazilian-palm-nut-shells-supercapacitors.html",
-      "url": "https://techxplore.com/news/2026-12-brazilian-palm-nut-shells-supercapacitors.html",
-      "title": "Brazilian palm nut shells could help supercapacitors store more energy in less space",
-      "summary": "The hard shells that are left over when Brazil's babassu nuts are processed for oil could help make supercapacitors that store more energy in less space, according to researchers from the University of Surrey and the Federal University of Rio Grande do Sul (UFRGS). Babassu palms are native to Brazil. Their kernels are pressed for oil, leaving the hard shell as an underused by-product. The palm also supports traditional communities, including the ",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T16:20:09+00:00",
-      "domain": "Energy & Climate",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-tech-failures-inevitable-disruptions-dont.html",
-      "url": "https://techxplore.com/news/2026-12-tech-failures-inevitable-disruptions-dont.html",
-      "title": "Tech failures are inevitable—the disruptions they cause don't have to be",
-      "summary": "Massive tech disruptions have now become almost routine. On Dec. 13, 2026, a failure in Microsoft's Azure cloud infrastructure upended services around the world. Among the businesses affected was India's largest airline, IndiGo. The following day, the airline canceled 287 flights, affecting more than 51,000 passengers.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T16:20:02+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-mars-turbine-aims-power-disaster.html",
-      "url": "https://techxplore.com/news/2026-12-mars-turbine-aims-power-disaster.html",
-      "title": "Mars wind turbine aims to power disaster zones",
-      "summary": "A wind turbine that fits inside a box and can be set up quickly wherever it is needed. The idea took shape following an inquiry from the space sector. Now Uppsala researchers Victor Mendoza and Hans Bernhoff are developing the technology to meet needs here on Earth, from restoring power in disaster zones to supplying places beyond the reach of the grid.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T16:00:13+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-ai-humans-safety.html",
-      "url": "https://techxplore.com/news/2026-12-ai-humans-safety.html",
-      "title": "Can AI trust humans? How we treat it may matter for our safety",
-      "summary": "As artificial intelligence (AI) systems become more capable, questions arise about whether humans can continue to trust and rely on their digital counterparts. But researchers at the University of California San Diego believe safety efforts have overlooked a crucial component—whether the AI agents undergoing rigorous training regimens have reason to trust humans.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T16:00:10+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkUDRlYlhqODVOOVkxSmFFVEtzWmJjd2thbnBzUXVFaFQ0czdldmxfa3k2dy1GbnNUV0ladTU2dUNhbDN4UFRNNkticlFMY01ZZ1p3anlRRTZ0aExDcVVWTVpNdWt0azFsa2Z2ZHRfWjhacGp3QlFWUlFB?oc=5",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkUDRlYlhqODVOOVkxSmFFVEtzWmJjd2thbnBzUXVFaFQ0czdldmxfa3k2dy1GbnNUV0ladTU2dUNhbDN4UFRNNkticlFMY01ZZ1p3anlRRTZ0aExDcVVWTVpNdWt0azFsa2Z2ZHRfWjhacGp3QlFWUlFB?oc=5",
       "title": "NTU, Academia Sinica plan blood-analysis center - Taipei Times",
@@ -872,22 +812,22 @@
       "geography": "Global"
     },
     {
-      "id": "https://techxplore.com/news/2026-12-ai-social-impact-declined.html",
-      "url": "https://techxplore.com/news/2026-12-ai-social-impact-declined.html",
-      "title": "Reporting of AI's social impact by developers has declined",
-      "summary": "AI developers have reported less on their models' social impact in recent years, including assessments of bias and environmental costs, according to a new study posted to the arXiv preprint server. The findings show that AI developers' reporting on social impact is sparse and superficial. Their reports provide little information about the data used to train models or the privacy risks to users.",
-      "source": "Tech Xplore",
-      "published": "2026-12-17T15:40:06+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
       "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
       "title": "Stripe & the APIs of the Future",
       "summary": "What people still misunderstand about Stripe",
       "source": "a16z",
       "published": "2026-12-17T15:02:24+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
+      "url": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
+      "title": "The Brain May Be Running Algorithms Mathematicians Invented Decades Ago",
+      "summary": "Learning how the brain tracks competing choices could help us understand what happens when decision-making breaks down. \n The post  The Brain May Be Running Algorithms Mathematicians Invented Decades Ago  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-17T15:00:00+00:00",
       "domain": "Other Deep Tech",
       "geography": "Global"
     },
@@ -1032,6 +972,16 @@
       "geography": "Global"
     },
     {
+      "id": "https://www.science.org/doi/10.1126/science.aem9341",
+      "url": "https://www.science.org/doi/10.1126/science.aem9341",
+      "title": "Cutting curators undermines herbaria | Science",
+      "summary": "In his ScienceInsider piece, “Massive herbarium merger rescues century-old plant collection” (4 September 2026, https://scim.ag/herbarium_merger), E. Stokstad reports that the University of North Carolina at Chapel Hill will absorb Duke University’s century-old herbarium. The rescue masks a troubling pattern: Institutions are shedding the people who make such collections useful.",
+      "source": "Science",
+      "published": "2026-12-17T14:01:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
       "id": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -1168,16 +1118,6 @@
       "summary": "Chinese 3D printer manufacturer Farsoon Technologies has delivered three FS812M-U metal 3D printers based on laser powder bed fusion (LPBF) to Jiuhe Advanced Science and Technology (Zhuzhou) Co., Ltd., which is establishing an additive manufacturing facility focused on commercial space applications. Announced this month, the delivery comprises systems equipped with ten lasers each and build […]",
       "source": "3D Printing Industry",
       "published": "2026-12-17T09:52:45+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/blt-and-vitvast-showcase-103-g-3d-printed-rover-wheel-290449/",
-      "url": "https://3dprintingindustry.com/news/blt-and-vitvast-showcase-103-g-3d-printed-rover-wheel-290449/",
-      "title": "BLT and VITVAST showcase 103 g 3D printed rover wheel",
-      "summary": "Chinese metal additive manufacturing company Bright Laser Technologies (BLT) and VITVAST Technology Company Limited have showcased a 103 g 3D printed titanium alloy wheel designed for potential lunar and planetary exploration applications at the 16th China International Aviation and Aerospace Exhibition (Airshow China 2026). Developed by VITVAST, the flexible wheel features a programmable lattice architecture […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-17T09:50:38+00:00",
       "domain": "Semiconductors & Photonics",
       "geography": "Global"
     },
@@ -1462,12 +1402,32 @@
       "geography": "Global"
     },
     {
+      "id": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/",
+      "url": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/",
+      "title": "These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice",
+      "summary": "Giving CAR T cells staying power in the brain could open new avenues for treating Alzheimer’s and other neurological diseases. \n The post  These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-15T15:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HdkVhY1daeHZvS0tjM1NJYUxOSVZzcVdtUC1NM0dvUVVUbHM3TmtONG83LU02R2d2Q09QeGtIMEoxenYxX0VlRTZXR29Od2M2a0dKcTFwZG1kOTRrOG0tVTdqck9UcXJsQl84bWVUN29lYXc?oc=5",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HdkVhY1daeHZvS0tjM1NJYUxOSVZzcVdtUC1NM0dvUVVUbHM3TmtONG83LU02R2d2Q09QeGtIMEoxenYxX0VlRTZXR29Od2M2a0dKcTFwZG1kOTRrOG0tVTdqck9UcXJsQl84bWVUN29lYXc?oc=5",
       "title": "IIT Madras Launches Rs 30 Crore Leadership Centre to Shape Future Leaders - LiveChennai",
       "summary": "IIT Madras Launches Rs 30 Crore Leadership Centre to Shape Future Leaders    LiveChennai",
       "source": "NTU Industry Partnerships (Google News)",
       "published": "2026-12-15T05:51:58+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
+      "url": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/",
+      "title": "Tech Giants Want Your AI Context to Follow You Between Tools",
+      "summary": "Choosing an AI agent could soon be less about committing to a platform and more about picking the best tool for the job.  \n The post  Tech Giants Want Your AI Context to Follow You Between Tools  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-14T15:00:00+00:00",
       "domain": "AI & Computing",
       "geography": "Global"
     },
@@ -1492,6 +1452,26 @@
       "geography": "Singapore & SEA"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUF0SGdMYWlhQmpoWXBrU25uRTlQVXdiZjVIdnpBRW5NUTVlNTMzZDZ3TU5aT2txM3J2NkNBWnAzdVBtS3M4Q0ZJcWhhZ05JUjFPamUxYkdVdjN6eUE4RUxxOWEyYUU0dEVNUXVnZFp6UmxxLTU4YVdNSFd0cXNzdHdubmtDcWhUNkhvU2xTeTRJRExzZjR4NDFJcmdGUmZMUldTc2dNZzBma3RfUlotZkc2eEJOcG5iaW12LQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUF0SGdMYWlhQmpoWXBrU25uRTlQVXdiZjVIdnpBRW5NUTVlNTMzZDZ3TU5aT2txM3J2NkNBWnAzdVBtS3M4Q0ZJcWhhZ05JUjFPamUxYkdVdjN6eUE4RUxxOWEyYUU0dEVNUXVnZFp6UmxxLTU4YVdNSFd0cXNzdHdubmtDcWhUNkhvU2xTeTRJRExzZjR4NDFJcmdGUmZMUldTc2dNZzBma3RfUlotZkc2eEJOcG5iaW12LQ?oc=5",
+      "title": "0G.AI Singapore Junior International Series showcases how AI can be used in badminton - The Straits Times",
+      "summary": "0G.AI Singapore Junior International Series showcases how AI can be used in badminton    The Straits Times",
+      "source": "Straits Times NTU",
+      "published": "2026-12-13T13:54:00+00:00",
+      "domain": "AI & Computing",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://singularityhub.com/2026/12/12/this-weeks-awesome-tech-stories-from-around-the-web-through-december-12-2/",
+      "url": "https://singularityhub.com/2026/12/12/this-weeks-awesome-tech-stories-from-around-the-web-through-december-12-2/",
+      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 12)",
+      "summary": "Every week, we scour the web for important, insightful, and fascinating stories in science and technology. \n The post  This Week’s Awesome Tech Stories From Around the Web (Through December 12)  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-12T15:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
       "id": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
       "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
       "title": "Charts of the Week: Agents Pay In Cache",
@@ -1499,6 +1479,26 @@
       "source": "a16z",
       "published": "2026-12-11T15:08:04+00:00",
       "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://singularityhub.com/2026/12/11/ai-might-be-skewing-intelligence-analysts-thinking/",
+      "url": "https://singularityhub.com/2026/12/11/ai-might-be-skewing-intelligence-analysts-thinking/",
+      "title": "AI Might Be Skewing Intelligence Analysts’ Thinking",
+      "summary": "The rise of AI requires that people not only reflect on their own thinking but also on how AI shapes their reasoning. \n The post  AI Might Be Skewing Intelligence Analysts’ Thinking  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-11T15:00:05+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHBhOXNMc3d0dG5TRWVRakFkWGNiQmNXcTB3MXZ0ZUV5YTc1QlRqSVBYOHplRVJpbTBmcVZ4MmVzN19uRlQybXFOUkFWcjRTdkNEbFNVdTYzeEZlc25UZUNpNjcxRC00QVdQWnJRNjlUZnYwX09CdDU5a3hiVS04eV9GQl9Ra1Q1NF9pRXVhQTVfS3VLbnBuRS1Cbld4RWM2Yi1wNFlkck1VRE9aamZqX3ZEMzNKNmR5bmkweF9BSFRPNDZxd3ktOEdpTUpZdDFXZVo1ZlFaNWo1NVBmZnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHBhOXNMc3d0dG5TRWVRakFkWGNiQmNXcTB3MXZ0ZUV5YTc1QlRqSVBYOHplRVJpbTBmcVZ4MmVzN19uRlQybXFOUkFWcjRTdkNEbFNVdTYzeEZlc25UZUNpNjcxRC00QVdQWnJRNjlUZnYwX09CdDU5a3hiVS04eV9GQl9Ra1Q1NF9pRXVhQTVfS3VLbnBuRS1Cbld4RWM2Yi1wNFlkck1VRE9aamZqX3ZEMzNKNmR5bmkweF9BSFRPNDZxd3ktOEdpTUpZdDFXZVo1ZlFaNWo1NVBmZnc?oc=5",
+      "title": "Jail for man who used his positions at NTU to cheat victims, including university, of over $200k - The Straits Times",
+      "summary": "Jail for man who used his positions at NTU to cheat victims, including university, of over $200k    The Straits Times",
+      "source": "Straits Times NTU",
+      "published": "2026-12-11T12:25:00+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     }
   ]
