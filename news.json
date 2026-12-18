@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:54:47.278376+00:00",
+  "updatedAt": "2026-12-18T05:59:19.358304+00:00",
   "articles": [
     {
       "id": "https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order",
@@ -1032,36 +1032,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://www.science.org/doi/10.1126/science.aem9341",
-      "url": "https://www.science.org/doi/10.1126/science.aem9341",
-      "title": "Cutting curators undermines herbaria | Science",
-      "summary": "In his ScienceInsider piece, “Massive herbarium merger rescues century-old plant collection” (4 September 2026, https://scim.ag/herbarium_merger), E. Stokstad reports that the University of North Carolina at Chapel Hill will absorb Duke University’s century-old herbarium. The rescue masks a troubling pattern: Institutions are shedding the people who make such collections useful.",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.ael7441",
-      "url": "https://www.science.org/doi/10.1126/science.ael7441",
-      "title": "Include sleep in global change assessments | Science",
-      "summary": "HomeScienceVol. 394, No. 6830Include sleep in global change assessmentsBack To Vol. 394, No. 6830 Full accessLetter Share on Include sleep in global change assessmentsNitya Prakash MohantyAuthors Info & AffiliationsScience17 Dec 2026Vol 394, Issue 6830pp. 1313-1314DOI: 10.1126/science.ael7441 PREVIOUS ARTICLEEditor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A …",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aem6133",
-      "url": "https://www.science.org/doi/10.1126/science.aem6133",
-      "title": "Rise of the AI zombies | Science",
-      "summary": "Artificial intelligence agents may be smart, but that does not mean they are conscious",
-      "source": "Science",
-      "published": "2026-12-17T14:01:00+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -1279,6 +1249,36 @@
       "source": "NTU Spin-offs & Venture Funding (Google News)",
       "published": "2026-12-17T06:22:53+00:00",
       "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWRXM3dNa3F2emFnb0FDZTd0RVlLQnhfWGdHZlY5WGtHZkd3ZUR1d0ZxdGtJQVNQRGFaRlVmZ2l3dHlWQnpSbUFvUmZjLUluMm82QUlIZ0V2NlZYS1UyWjlpZFk1UHczN1UzcUc3YUw5MU9XQUhYWW4yMnlrMDF6VGlSVlJZWXlpY3RKZ3pkRGw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWRXM3dNa3F2emFnb0FDZTd0RVlLQnhfWGdHZlY5WGtHZkd3ZUR1d0ZxdGtJQVNQRGFaRlVmZ2l3dHlWQnpSbUFvUmZjLUluMm82QUlIZ0V2NlZYS1UyWjlpZFk1UHczN1UzcUc3YUw5MU9XQUhYWW4yMnlrMDF6VGlSVlJZWXlpY3RKZ3pkRGw?oc=5",
+      "title": "What stood out across more than 100 booths at China’s Zhuhai airshow - KrASIA",
+      "summary": "What stood out across more than 100 booths at China’s Zhuhai airshow    KrASIA",
+      "source": "NTU Spin-offs & Venture Funding (Google News)",
+      "published": "2026-12-17T06:17:52+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEdzVjNjODJVcTlQWHZ6b293TGdfNHIxVjJLM3VZWVBqS0lJUGp5SXRxTWV3QllzOEoyRll2ci1jTFJLSm5nTDEyRW5DbEFtd1J1bUgxZ2p5T180Q3dFN1F1V0N4eDRXSEFIc2lZYVlCdmxOOWw2QU1uSzVkYjZvR3RZb1YtNm9sNUNlTGhETWtrSDNrMVJUdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEdzVjNjODJVcTlQWHZ6b293TGdfNHIxVjJLM3VZWVBqS0lJUGp5SXRxTWV3QllzOEoyRll2ci1jTFJLSm5nTDEyRW5DbEFtd1J1bUgxZ2p5T180Q3dFN1F1V0N4eDRXSEFIc2lZYVlCdmxOOWw2QU1uSzVkYjZvR3RZb1YtNm9sNUNlTGhETWtrSDNrMVJUdw?oc=5",
+      "title": "Galbot founder: “2027 will be a year of reckoning for embodied intelligence” - KrASIA",
+      "summary": "Galbot founder: “2027 will be a year of reckoning for embodied intelligence”    KrASIA",
+      "source": "NTU Spin-offs & Venture Funding (Google News)",
+      "published": "2026-12-17T05:52:51+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2RPOF9WWEdtQkE5MmgwS3lIaWtRRFM5UzlQWVJjek9fOUVrSFd5TER6NlhXOFNCMjV3dkp4Z1JkUzlLWmZ2c1FFcTFmQTFTcDhyVkRMWGtVQmk0RnZoWmNLWWlFLVRoQlFIWENqU3laYjc1UEtLeDdMYU05X3hjbGM0WUtJakFpeVlvcg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2RPOF9WWEdtQkE5MmgwS3lIaWtRRFM5UzlQWVJjek9fOUVrSFd5TER6NlhXOFNCMjV3dkp4Z1JkUzlLWmZ2c1FFcTFmQTFTcDhyVkRMWGtVQmk0RnZoWmNLWWlFLVRoQlFIWENqU3laYjc1UEtLeDdMYU05X3hjbGM0WUtJakFpeVlvcg?oc=5",
+      "title": "Why LumiWorld is taking embodied intelligence to the supermarket - KrASIA",
+      "summary": "Why LumiWorld is taking embodied intelligence to the supermarket    KrASIA",
+      "source": "NTU Spin-offs & Venture Funding (Google News)",
+      "published": "2026-12-17T05:47:59+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
