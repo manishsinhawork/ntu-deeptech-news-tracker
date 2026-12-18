@@ -24,5 +24,6 @@
   "NTU Spin-offs & Venture Funding (Google News)": "https://news.google.com/rss/search?q=%28NTU+OR+%22Nanyang+Technological+University%22+OR+NTUitive%29+%28%22deep+tech%22+OR+spin-off+OR+startup+OR+venture+OR+funding+OR+investment+OR+commercialisation%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
   "NTU Industry Partnerships (Google News)": "https://news.google.com/rss/search?q=%22Nanyang+Technological+University%22+%28partnership+OR+collaboration+OR+industry+OR+licensing+OR+joint+lab+OR+innovation%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
   "Straits Times Singapore": "https://www.straitstimes.com/news/singapore/rss.xml",
-  "Straits Times NTU": "https://news.google.com/rss/search?q=site%3Astraitstimes.com+%22NTU%22+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen"
+  "Straits Times NTU": "https://news.google.com/rss/search?q=site%3Astraitstimes.com+%22NTU%22+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+  "NTU Venture Funding Watch": "https://news.google.com/rss/search?q=%28%22NTU%22+OR+%22Nanyang+Technological+University%22%29+%28%22Insignia%22+OR+%22deep+tech+fund%22+OR+%22venture+fund%22%29&hl=en-SG&gl=SG&ceid=SG%3Aen"
 }
