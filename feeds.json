@@ -17,5 +17,8 @@
   "Singularity Hub": "https://singularityhub.com/feed/",
   "Interesting Engineering": "https://interestingengineering.com/feed",
   "ScienceDaily Engineering": "https://rss.sciencedaily.com/matter_energy/engineering.xml",
-  "Phys.org": "https://phys.org/rss-feed/"
+  "Phys.org": "https://phys.org/rss-feed/",
+  "NTU Technology & Innovation (Google News)": "https://news.google.com/rss/search?q=%22Nanyang+Technological+University%22+%28research+OR+technology+OR+innovation+OR+startup+OR+spin-off%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+  "Singapore DeepTech (Google News)": "https://news.google.com/rss/search?q=Singapore+%28%22deep+tech%22+OR+deeptech+OR+quantum+OR+robotics+OR+semiconductor+OR+biotech+OR+spin-off%29+when%3A7d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+  "e27 Southeast Asia Startups": "https://e27.co/index_wp.php/feed/"
 }
