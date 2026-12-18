@@ -1,7 +1,6 @@
 {
-  "TechCrunch": "https://techcrunch.com/feed/",
+ "TechCrunch": "https://techcrunch.com/feed/",
   "MIT Technology Review": "https://www.technologyreview.com/feed",
-  "Financial Times Technology": "https://www.ft.com/technology?format=rss",
   "The Robot Report": "https://www.therobotreport.com/feed/",
   "The Quantum Insider": "https://thequantuminsider.com/feed/",
   "3D Printing Industry": "https://3dprintingindustry.com/feed/",
@@ -11,5 +10,12 @@
   "Nature": "https://www.nature.com/nature.rss",
   "Science": "https://feeds.science.org/rss/science.xml",
   "IEEE Spectrum": "https://www.spectrum.ieee.org/customfeeds/feed/all-topics/rss",
-  "Bloomberg Technology": "https://www.bloomberg.com/feeds/technology/news.rss"
+  "Bloomberg Technology": "https://www.bloomberg.com/feeds/technology/news.rss",
+  "New Atlas Engineering": "https://newatlas.com/engineering/index.rss",
+  "Tech Xplore": "https://techxplore.com/rss-feed/",
+  "Nanowerk": "https://www.nanowerk.com/nwfeedcomplete.xml",
+  "Singularity Hub": "https://singularityhub.com/feed/",
+  "Interesting Engineering": "https://interestingengineering.com/feed",
+  "ScienceDaily Engineering": "https://rss.sciencedaily.com/matter_energy/engineering.xml",
+  "Phys.org": "https://phys.org/rss-feed/"
 }
