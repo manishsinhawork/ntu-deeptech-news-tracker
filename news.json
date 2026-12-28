@@ -1,6 +1,906 @@
 {
-  "updatedAt": "2026-12-27T23:21:56.631497+00:00",
+  "updatedAt": "2026-12-28T23:30:00.518400+00:00",
   "articles": [
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+      "title": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+      "summary": "Japanese stock investors are increasingly turning to smaller technology companies in their hunt for winners in the AI trade, betting that growing adoption of the technology will boost earnings at cybersecurity and software firms.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T23:11:42+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+      "title": "The Double Cluster in Perseus isn't a true binary after all",
+      "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and astronomers.",
+      "source": "Phys.org",
+      "published": "2026-12-28T22:40:01+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-28/bloomingdale-s-ceo-on-holiday-shopping-outlook-video",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/bloomingdale-s-ceo-on-holiday-shopping-outlook-video",
+      "title": "Bloomingdale’s CEO on Holiday Shopping Outlook",
+      "summary": "Bloomingdale’s is re-inventing the meaning of the department store, as it looks to forge a path forward and adapt to a changing consumer. Bloomberg’s Romaine Bostick sat down with CEO Olivier Bron at the NYC flagship to discuss the outlook for this holiday shopping season, and what the future holds for the retailer. (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T22:23:18+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats",
+      "title": "Nextdc Rejects Goodman, Digital Realty Bid to Take Board Seats",
+      "summary": "Australian data center operator Nextdc Ltd. rejected a proposal from Goodman Group and Digital Realty Trust Inc. to reshape its board and business, accusing the two rivals of attempting to seize control of the company without paying shareholders a premium.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T22:09:22+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/space/china-kuaizhou-12-first-stage-engine-test",
+      "url": "https://interestingengineering.com/space/china-kuaizhou-12-first-stage-engine-test",
+      "title": "China tests newest solid-methane hybrid rocket engine ahead of 2027 orbital debut",
+      "summary": "Wuhan-based commercial launch vehicle manufacturer Kuaizhou Aerospace has successfully tested the first-stage engine for its...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T21:56:42+00:00",
+      "domain": "Advanced Materials & Manufacturing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-28/nordstrom-forges-path-forward-as-a-private-company-video",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/nordstrom-forges-path-forward-as-a-private-company-video",
+      "title": "Nordstrom Forges Path Forward as a Private Company",
+      "summary": "Nordstrom is marking its 125th anniversary after returning to private ownership in 2025. Romaine Bostick sits down with Nordstrom Co-CEO Pete Nordstrom, Chief Merchandising Officer Jamie Nordstrom, and Nordstrom Stores President Fanya Chandler to discuss the company’s legacy, strategy and what comes next. (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T21:43:35+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:27:00+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:24:37+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+      "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+      "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+      "summary": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 2023 monsoon season caused 47 deaths.",
+      "source": "Phys.org",
+      "published": "2026-12-28T21:20:01+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNakd2VXFld0ktUEFoYTRPRGhoQUs3SlBzNnRSVXdhUkc4WDJyUXZjcnlKMVJTYS1rb3ZWaFh5QkY3ay1KRmhjM2lIb3RqY01fWFJmd0dEZFQ3QnRFcV8wbkxxYURNVVQyQk4zRHdGUnhLUFVqbWVDY05RaEFqcDQ5REx0MEpBQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNakd2VXFld0ktUEFoYTRPRGhoQUs3SlBzNnRSVXdhUkc4WDJyUXZjcnlKMVJTYS1rb3ZWaFh5QkY3ay1KRmhjM2lIb3RqY01fWFJmd0dEZFQ3QnRFcV8wbkxxYURNVVQyQk4zRHdGUnhLUFVqbWVDY05RaEFqcDQ5REx0MEpBQQ?oc=5",
+      "title": "AI demand drives Singapore’s manufacturing growth - Borneo Bulletin",
+      "summary": "AI demand drives Singapore’s manufacturing growth    Borneo Bulletin",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T21:07:46+00:00",
+      "domain": "Advanced Materials & Manufacturing",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+      "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a me",
+      "source": "Phys.org",
+      "published": "2026-12-28T21:00:01+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+      "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+      "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
+      "source": "Phys.org",
+      "published": "2026-12-28T20:40:01+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T20:33:01+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-starlink-hacked-students-full-satellite.html",
+      "url": "https://techxplore.com/news/2026-12-starlink-hacked-students-full-satellite.html",
+      "title": "Starlink hacked: Students take full control of the satellite dish",
+      "summary": "Satellite internet has become critical infrastructure. Households, businesses, aid organizations and armed forces depend on it. Because of recent conflicts, Starlink, the network operated by SpaceX, has become a major target for nation-state actors trying to disrupt, disable or hijack it.",
+      "source": "Tech Xplore",
+      "published": "2026-12-28T20:29:01+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
+      "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
+      "title": "Surveillance cameras more focused on diverse communities, study reveals",
+      "summary": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a database accessible to police.",
+      "source": "Phys.org",
+      "published": "2026-12-28T20:28:43+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
+      "url": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
+      "title": "New framework guides responsible use of generative AI in online higher education",
+      "summary": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The article, \"Harnessing ChatGPT in online higher education: Implications and teaching strategies through the lens of the diffusion of innovations theory,\" published in Artificial Intelligence in Education, offers research-informed ",
+      "source": "Phys.org",
+      "published": "2026-12-28T20:20:01+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "title": "10 most popular robotics stories of 2026",
+      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. \n The post  10 most popular robotics stories of 2026  appeared first on  The Robot Report .",
+      "source": "The Robot Report",
+      "published": "2026-12-28T20:03:10+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html",
+      "url": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html",
+      "title": "Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative",
+      "summary": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a sustainable food alternative in Spain.",
+      "source": "Phys.org",
+      "published": "2026-12-28T20:00:04+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+      "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+      "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+      "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp diffraction peak (FSDP) becomes weaker. The findings support the proposal of a new structure, termed a host-gues",
+      "source": "Phys.org",
+      "published": "2026-12-28T20:00:01+00:00",
+      "domain": "Advanced Materials & Manufacturing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/energy/chinas-water-battery-powers-million-homes",
+      "url": "https://interestingengineering.com/energy/chinas-water-battery-powers-million-homes",
+      "title": "China’s ‘water battery’ to anchor 1.57 GW wind-solar boost to power 1.2 million homes",
+      "summary": "China has fired up two massive clean energy plants simultaneously in Sichuan’s mountains. The simultaneous...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T19:51:11+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/energy/massive-solar-farm-250000-homes",
+      "url": "https://interestingengineering.com/energy/massive-solar-farm-250000-homes",
+      "title": "Massive 168 MW solar farm with 1.34 GWh battery storage set to power 250,000 homes",
+      "summary": "A Spanish renewable energy company has just acquired a massive 168-megawatt (MW) solar plant with...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T19:47:47+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T19:41:10+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
+      "url": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
+      "title": "New study reveals masses of both stars in HD 70510",
+      "summary": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination often prevents astronomers from determining the individual masses of stars in non-eclipsing systems. Stellar pulsations offer an independent way to constrain stellar properties and help overcome this limitation.",
+      "source": "Phys.org",
+      "published": "2026-12-28T19:40:01+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+      "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+      "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+      "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab tests, the sodium-containing sample let protons, or positively charged hydrogen ions, pass through it more easily than through any previously reported PBA. Such materials are promising for use as solid electrolytes in fuel cells and ot",
+      "source": "Phys.org",
+      "published": "2026-12-28T19:30:01+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/transportation/china-124-mph-railway-bayanhot-yinchuans",
+      "url": "https://interestingengineering.com/transportation/china-124-mph-railway-bayanhot-yinchuans",
+      "title": "China launches first single-track passenger railway designed for 124-mph trains",
+      "summary": "China has started operating a new railway linking Yinchuan in the Ningxia Hui autonomous region...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T19:28:21+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+      "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+      "title": "New bioink balances printing stability and cellular dynamics",
+      "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level to accommodate cell spreading and proliferation.",
+      "source": "Phys.org",
+      "published": "2026-12-28T19:20:01+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/military/nocturn-no-02-long-range-strikes-932-mile-range",
+      "url": "https://interestingengineering.com/military/nocturn-no-02-long-range-strikes-932-mile-range",
+      "title": "Shahed-style Nocturn NO-02 drone claims 110-pound payload and 932-mile range",
+      "summary": "A Lithuanian defense firm has conducted the first flight test of a strike drone based...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T19:10:38+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+      "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+      "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+      "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led by Professor Li Xiao from the Department of Physics at City University of Hong Kong (CityUHK) and his research team reveals that collective electron rearrangement can reverse the sign of orbital magnetic susceptibility under specif",
+      "source": "Phys.org",
+      "published": "2026-12-28T19:10:01+00:00",
+      "domain": "Quantum",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T19:08:14+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+      "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+      "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+      "summary": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's human-induced warming, these new results from research led by CNRS scientists suggest that natural carbon reservoirs kept responding to the initial warming for several centuries. The results are the subject of two studies published o",
+      "source": "Phys.org",
+      "published": "2026-12-28T19:00:06+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+      "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined the ion in a Penning trap, cooled it using lasers and collected the photons it emitted. This fluorescence makes it possible to measure the ion's motional frequencies and use them to track variations in the magne",
+      "source": "Phys.org",
+      "published": "2026-12-28T19:00:04+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-current-gallium-arsenide-safety-limits.html",
+      "url": "https://techxplore.com/news/2026-12-current-gallium-arsenide-safety-limits.html",
+      "title": "Current gallium arsenide safety limits fail to protect semiconductor workers",
+      "summary": "Gallium arsenide (GaAs) is a vital material powering modern electronics, 5G networks, solar cells and artificial intelligence technologies. Because it outperforms silicon in several key ways, global demand is growing rapidly. However, during chip manufacturing processes such as slicing, grinding and polishing, workers can breathe in tiny airborne GaAs dust particles. Once inhaled, these particles dissolve in lung fluid, releasing both gallium and",
+      "source": "Tech Xplore",
+      "published": "2026-12-28T19:00:01+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+      "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+      "title": "Color by numbers: A simple formula predicts how dyes absorb light",
+      "summary": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a simple formula that predicts how a family of dyes absorbs light, which could make the search for useful new dyes much faster.",
+      "source": "Phys.org",
+      "published": "2026-12-28T18:40:03+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/energy/sweden-148-mw-solar-battery-ox2",
+      "url": "https://interestingengineering.com/energy/sweden-148-mw-solar-battery-ox2",
+      "title": "148-MW hybrid energy project combines solar generation with 240-MWh battery storage",
+      "summary": "Swedish renewable energy firm OX2 has begun work on its first hybrid solar and battery...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T18:36:26+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM1R5dGVMQlVzenJTR05XZ0Q1N2JrRzQtQVg4dVVWaGJTM1lyYTJDcFozS2dvVk96emZFdlJzZjlseFE4V3ZKR1BESnBOT2k0WXU2dHBtcjlfdVFoVTF6aUEwZXRpNXJvUkV0Q05HOU5nWTVMSmhLMUZxMDEtcnQ4M0ktamFDUTRzRURoRHAzbGx0WUY1RTFNcm8yRkJiaTBoUG9vQmZORXpsX2RzMHB0S1haQkJ0dmpCZDl6eTR6ODlkR3BPUUdZbThfa1NJRkdBcGN2UGdObXZFcVdHWEptNQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM1R5dGVMQlVzenJTR05XZ0Q1N2JrRzQtQVg4dVVWaGJTM1lyYTJDcFozS2dvVk96emZFdlJzZjlseFE4V3ZKR1BESnBOT2k0WXU2dHBtcjlfdVFoVTF6aUEwZXRpNXJvUkV0Q05HOU5nWTVMSmhLMUZxMDEtcnQ4M0ktamFDUTRzRURoRHAzbGx0WUY1RTFNcm8yRkJiaTBoUG9vQmZORXpsX2RzMHB0S1haQkJ0dmpCZDl6eTR6ODlkR3BPUUdZbThfa1NJRkdBcGN2UGdObXZFcVdHWEptNQ?oc=5",
+      "title": "IDF Establishes Robotics Branch With Goal of Acquiring One Million Drones: 9 outlets compared - NewsCord",
+      "summary": "IDF Establishes Robotics Branch With Goal of Acquiring One Million Drones: 9 outlets compared    NewsCord",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T18:23:13+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html",
+      "url": "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html",
+      "title": "Color-coded hologram brings two-factor authentication to anti-counterfeiting",
+      "summary": "A research team led by Professor Junsuk Rho of the Department of Mechanical Engineering, the Department of Chemical Engineering, the Department of Electrical Engineering, and the Graduate School of Convergence at POSTECH has developed a \"dual-credential\" optical security element. A single device holds both a public key visible to the naked eye and a password that appears only under specific colors of light. The team made the device by 3D nanoprin",
+      "source": "Tech Xplore",
+      "published": "2026-12-28T17:40:02+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html",
+      "url": "https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html",
+      "title": "Open-source tool helps AI pipelines skip unnecessary processing",
+      "summary": "Data pipelines involve much more than running AI models. Before data can be used, it often passes through a series of processing steps. Videos may be broken down into individual frames, audio transcribed, images analyzed, and machine learning models used to extract information from different types of data.",
+      "source": "Tech Xplore",
+      "published": "2026-12-28T17:20:01+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+      "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+      "summary": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. \n The post  Robotics Summit 2027 call for speakers ends Dec. 30  appeared first on  The Robot Report .",
+      "source": "The Robot Report",
+      "published": "2026-12-28T17:04:21+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+      "url": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+      "title": "World's first fully loaded C+L-band hollow-core fiber field transmission using fully commercial equipment",
+      "summary": "A research team from the Department of Electrical and Electronic Engineering at The Hong Kong Polytechnic University (PolyU), in collaboration with Alibaba Cloud, China Mobile Research Institute and Accelink Technologies, has achieved the world's first fully loaded C+L-band transmission over a deployed hollow-core fiber link using entirely commercial equipment, reaching a data transmission rate of 77.6 terabits per second (Tb/s). The field trial ",
+      "source": "Tech Xplore",
+      "published": "2026-12-28T17:00:01+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
+      "url": "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
+      "title": "Two students hack Elon Musk’s Starlink dish without touching it, prompt SpaceX to fix flaw",
+      "summary": "A pair of Austrian undergrads have reportedly uncovered a major security flaw in Elon Musk’s...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T16:56:22+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1gyd2syOGRta0x0OFJGWTRrdl8xczNqbFMyZEJyZmI4UjFORkI3X2VlaTA2WUxFNjlFbTdRaXpXTWNuYkZHNkVCdHZJRGdtNzlnMnpuYzVQb0N0RS1TVWl6WmhVT2hkTk9wSUllWUwybkNwY0gyOGVNdUlYZ1FiNnRlWklrS1daaWg4aGhBT3VRVmxfa3pCanRUNm5tazY4dXpfWHBvaG02cS1Sc3VkWUhONTNKS25XUFFQWW81MUJaRnpaUUE1elR3SHlFa3JrXzFVN2Z3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1gyd2syOGRta0x0OFJGWTRrdl8xczNqbFMyZEJyZmI4UjFORkI3X2VlaTA2WUxFNjlFbTdRaXpXTWNuYkZHNkVCdHZJRGdtNzlnMnpuYzVQb0N0RS1TVWl6WmhVT2hkTk9wSUllWUwybkNwY0gyOGVNdUlYZ1FiNnRlWklrS1daaWg4aGhBT3VRVmxfa3pCanRUNm5tazY4dXpfWHBvaG02cS1Sc3VkWUhONTNKS25XUFFQWW81MUJaRnpaUUE1elR3SHlFa3JrXzFVN2Z3?oc=5",
+      "title": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers - ET CIO SEA",
+      "summary": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers    ET CIO SEA",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T16:34:50+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://interestingengineering.com/science/water-reshaped-electrified-surface",
+      "url": "https://interestingengineering.com/science/water-reshaped-electrified-surface",
+      "title": "New tool shows how water molecules are rearranged at the atomic level with voltage",
+      "summary": "TRECI, a new tool developed by researchers at the Politecnico di Torino and the Italian...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T16:30:14+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791/",
+      "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791/",
+      "title": "3D Printing Industry review of the year: June 2026",
+      "summary": "Beehive Industries committed US$50 million to buy 30 EOS M4 ONYX metal printers in June, before its Frenzy 8 jet engine had completed qualification. Installation in Colorado and Tennessee was to take place over the following 12 months, bringing Beehive’s EOS fleet to 50 machines. The order put a price on Beehive’s decision to expand […]",
+      "source": "3D Printing Industry",
+      "published": "2026-12-28T16:30:00+00:00",
+      "domain": "Advanced Materials & Manufacturing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/science/china-lens-10000-photon-quantum-states",
+      "url": "https://interestingengineering.com/science/china-lens-10000-photon-quantum-states",
+      "title": "China’s quantum lens models 10,000 photons with 73% fidelity in computer simulations",
+      "summary": "Chinese physicists have developed a lens-like method that could be used to prepare quantum states...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T16:18:11+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://interestingengineering.com/space/astronstone-rocket-catching-technology-weight-costs",
+      "url": "https://interestingengineering.com/space/astronstone-rocket-catching-technology-weight-costs",
+      "title": "Chinese firm tests rocket-catching arms for 100-metric-ton rockets in 100-day trial",
+      "summary": "Chinese commercial space company Astronstone, also known as Beijing Uishi Space Technology Co Ltd, has...",
+      "source": "Interesting Engineering",
+      "published": "2026-12-28T16:15:28+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWV4MUlBMjY2ZHVMV0pORXRIaUUzbUtfRmpxSzVlcDB5YVBXcklZd2NReFNsdksxanZCSDFfLXc0ZEVmbHF6WlMyUmxrMUZoSmR5b1ZQX3BhZ0xRQ2FQMG5GYjE5TFl4cjlFQzFGalBqV0ZYdkh0RjVDZDhaSVpiUXFJT3VjcWd6bWJOa0tTam03UFZJZHhmQkh4WnljSngyRlM0Q0tIX29CdTZ5ODBEd25RU0lyVmpRaFB2TVpfcDQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWV4MUlBMjY2ZHVMV0pORXRIaUUzbUtfRmpxSzVlcDB5YVBXcklZd2NReFNsdksxanZCSDFfLXc0ZEVmbHF6WlMyUmxrMUZoSmR5b1ZQX3BhZ0xRQ2FQMG5GYjE5TFl4cjlFQzFGalBqV0ZYdkh0RjVDZDhaSVpiUXFJT3VjcWd6bWJOa0tTam03UFZJZHhmQkh4WnljSngyRlM0Q0tIX29CdTZ5ODBEd25RU0lyVmpRaFB2TVpfcDQ?oc=5",
+      "title": "DrJaguar8 | BREAKING NEWS: The Price of Escalation: Cuban Tensions and the Semiconductor Crackdown Put Wall Street's Year-End Optimism to the Test 12/28/26 - Moomoo",
+      "summary": "DrJaguar8 | BREAKING NEWS: The Price of Escalation: Cuban Tensions and the Semiconductor Crackdown Put Wall Street's Year-End Optimism to the Test 12/28/26    Moomoo",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T16:08:04+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T16:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://e27.co/singapore-charges-megaspeed-but-not-with-smuggling-chips-20261228/",
+      "url": "https://e27.co/singapore-charges-megaspeed-but-not-with-smuggling-chips-20261228/",
+      "title": "Singapore charges Megaspeed, but not with smuggling chips",
+      "summary": "Megaspeed is finally facing criminal charges in Singapore. Yet the accusation is not that it smuggled chips to China, broke US export controls or spied for anyone. It is that the company helped move servers that prosecutors say were the proceeds of somebody else’s fraud. The cloud computing firm was charged on Monday with two […] \n The post  Singapore charges Megaspeed, but not with smuggling chips  appeared first on  e27 .",
+      "source": "e27 Southeast Asia Startups",
+      "published": "2026-12-28T15:51:50+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+      "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+      "summary": "Jessica Noviskis, OCIO portfolio strategist at Marquette Associates, says markets underestimate AI financing risks, warning that higher borrowing costs and weaker capital spending could hurt economic growth and consumption. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T15:14:10+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+      "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
+      "summary": "Michael Saylor’s Strategy Inc. paused its Bitcoin buying after eight consecutive weeks of purchases and bought back $243 million more of its preferred shares as unrealized losses at the largest corporate holder of the cryptocurrency swelled to around $23 billion.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T15:11:42+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://singularityhub.com/2026/12/28/your-robot-butler-arrives-in-2027/",
+      "url": "https://singularityhub.com/2026/12/28/your-robot-butler-arrives-in-2027/",
+      "title": "2027 Could Be the Year the Robot Butler Finally Arrives",
+      "summary": "The technology is still rough around the edges, but having a robot do your laundry will no longer be pure fantasy. \n The post  2027 Could Be the Year the Robot Butler Finally Arrives  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-28T15:00:00+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T15:00:00+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFBlNjFhdTBmT3dxMjQ1U2dKTWxJcHhYUzBnRkFURklpREE2SWp2R2pQSmRRN0tZSndJd3JqWHpTdm4yU3ZHNGJKeDlGOEp4dTRPWEJWNkpzWENLd3ExNHFDYXNmbmQySmRCbUlaX3JRbm1relpVYzdNQUp2Rk1oRjdYSTN4UE0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFBlNjFhdTBmT3dxMjQ1U2dKTWxJcHhYUzBnRkFURklpREE2SWp2R2pQSmRRN0tZSndJd3JqWHpTdm4yU3ZHNGJKeDlGOEp4dTRPWEJWNkpzWENLd3ExNHFDYXNmbmQySmRCbUlaX3JRbm1relpVYzdNQUp2Rk1oRjdYSTN4UE0?oc=5",
+      "title": "Singapore manufacturing output rose 10.8% year on year in November, supported by AI and semiconductor demand. - Pluang",
+      "summary": "Singapore manufacturing output rose 10.8% year on year in November, supported by AI and semiconductor demand.    Pluang",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T14:52:52+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video",
+      "title": "Trades That Defined 2026",
+      "summary": "War upended the economics of global commerce. Artificial intelligence engulfed the capital markets. Resurgent inflation drove borrowing costs higher. Even by the febrile standards of recent years, 2026 offered extraordinary ways to make and lose money. Beth Williams reports. (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T14:39:26+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data",
+      "title": "Electrolux Cyberattack May Have Exposed Australian Customer Data",
+      "summary": "Swedish appliance maker Electrolux AB said hackers may have collected customers’ credit card details for nearly four months in a cyberattack targeting its Australian online stores.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T14:13:25+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "source": "TechCrunch",
+      "published": "2026-12-28T14:04:00+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFhEMXh0WlRMS3haVWgwMDBOclhnOVNKREJUc1RiZ3cwWHY4cDlnNGF5YWNvWWJaaFpCQzdYVmNFU2VBVHFwaFBqcm5QLTdpY2xCdzEtaTlNWmk5T2FZRUZDVFZpaDY5WUU3MDdRUGFFZTcwZkxkYmFXS0xfM1NoZDNiOFE4dEV2X0c1MWlJOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFhEMXh0WlRMS3haVWgwMDBOclhnOVNKREJUc1RiZ3cwWHY4cDlnNGF5YWNvWWJaaFpCQzdYVmNFU2VBVHFwaFBqcm5QLTdpY2xCdzEtaTlNWmk5T2FZRUZDVFZpaDY5WUU3MDdRUGFFZTcwZkxkYmFXS0xfM1NoZDNiOFE4dEV2X0c1MWlJOA?oc=5",
+      "title": "Foundry Robotics Announces $40 Million in Financing: NYSE Content Update - Yahoo Finance Singapore",
+      "summary": "Foundry Robotics Announces $40 Million in Financing: NYSE Content Update    Yahoo Finance Singapore",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T13:55:00+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcXZMM3M1eFhxWFM1THZIRm1Ba2JqWnIyejVwWFR0Q1FYREg4YUloZWFlZ19VZ2xNQzVTcmMyRllwMWE5OURBMzFYdEtKdWhXa19CS2hfa1JDSXF1a2tNQTAySUhWVkpsSXZXNmNXRjVWclIyUGd4UUF5VkRoWkpyZHhaWGh3dV9GM0piN2c3bnFCN3k1Q3VraHlEblk3WDMwOGozT185TzVMVlBiWWNtODRnUXFNRFFVbGdYN25XY2Uxa05Mb3UtZmtDTGRDZDFHUTVXelZQRVNiQ1hJUEp3T1dBa19vemVvUWZBRHVuSHJ6WDcxMUhmZkUzOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcXZMM3M1eFhxWFM1THZIRm1Ba2JqWnIyejVwWFR0Q1FYREg4YUloZWFlZ19VZ2xNQzVTcmMyRllwMWE5OURBMzFYdEtKdWhXa19CS2hfa1JDSXF1a2tNQTAySUhWVkpsSXZXNmNXRjVWclIyUGd4UUF5VkRoWkpyZHhaWGh3dV9GM0piN2c3bnFCN3k1Q3VraHlEblk3WDMwOGozT185TzVMVlBiWWNtODRnUXFNRFFVbGdYN25XY2Uxa05Mb3UtZmtDTGRDZDFHUTVXelZQRVNiQ1hJUEp3T1dBa19vemVvUWZBRHVuSHJ6WDcxMUhmZkUzOA?oc=5",
+      "title": "Chip ETF Retreats as Washington's Export Bill and a Singapore Probe Put Supply Chains on Notice - AD HOC NEWS",
+      "summary": "Chip ETF Retreats as Washington's Export Bill and a Singapore Probe Put Supply Chains on Notice    AD HOC NEWS",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T13:11:59+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://www.nanowerk.com/spotlight/spotid=70870.php?utm_source=rss&utm_medium=rss",
+      "url": "https://www.nanowerk.com/spotlight/spotid=70870.php?utm_source=rss&utm_medium=rss",
+      "title": "Graphene device computes in salt water and recognizes spoken words",
+      "summary": "A graphene device in dilute salt water uses brief changes in local pH as short-term memory for neuromorphic reservoir computing, telling spoken words and handwritten digit sequences apart.",
+      "source": "Nanowerk",
+      "published": "2026-12-28T12:27:10+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+      "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
+      "summary": "After record-breaking IPO, the AI model maker gets used to life as a public company",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T12:02:01+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbWlXQ3pNNGc2WWVnbF85YUkyVnNfMVh0eWJnTEVSc1Z4blJaYnA2Sy1oLU5GM2hiQl9scFlzUFp4cUcyWUZPaGJzZEdxOE04NVVDZDFrMmpnSWlpS21DcXNYNjR1elVBd3ZsNEFvQUZLWnpSeTVTNUFtd0pLWF9XeG5IZUdrSVQ1MU9VeXVzaW9teTc4WHFmWWtyaHhkZHdqY09maE1wVlJuOUkyc3pKVVctdWFFUnhDNHprTnhkZG9LRjNZcGh0UXRxZGpOTnNPZV8yTjhxRVNrRVQ2R2dUWVN3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbWlXQ3pNNGc2WWVnbF85YUkyVnNfMVh0eWJnTEVSc1Z4blJaYnA2Sy1oLU5GM2hiQl9scFlzUFp4cUcyWUZPaGJzZEdxOE04NVVDZDFrMmpnSWlpS21DcXNYNjR1elVBd3ZsNEFvQUZLWnpSeTVTNUFtd0pLWF9XeG5IZUdrSVQ1MU9VeXVzaW9teTc4WHFmWWtyaHhkZHdqY09maE1wVlJuOUkyc3pKVVctdWFFUnhDNHprTnhkZG9LRjNZcGh0UXRxZGpOTnNPZV8yTjhxRVNrRVQ2R2dUWVN3?oc=5",
+      "title": "Singapore Semiconductor Industry Gains Momentum as New Investments Strengthen Global Chip Supply Chains - Business News This Week",
+      "summary": "Singapore Semiconductor Industry Gains Momentum as New Investments Strengthen Global Chip Supply Chains    Business News This Week",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T11:53:56+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnhGRUVTZ2pZb2hGYTVIQmdLTXB0dWtTZFVJTmpqUGhjbVVsWXdUVzdsZzllNE5ZVkJKZC1uU3dwMlhva1A5bGRUNVc2TExySXlicWVCaV9DYnNZZWJjeGN6eHB0WTBlZUJMaUJtSk9sMkNGY1lkcXhhTEROQ1dvSUtmYUY5T0NnZmJNcHdrQk9yWUFPRVNiMzZHNVd3dkRuYU9N?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnhGRUVTZ2pZb2hGYTVIQmdLTXB0dWtTZFVJTmpqUGhjbVVsWXdUVzdsZzllNE5ZVkJKZC1uU3dwMlhva1A5bGRUNVc2TExySXlicWVCaV9DYnNZZWJjeGN6eHB0WTBlZUJMaUJtSk9sMkNGY1lkcXhhTEROQ1dvSUtmYUY5T0NnZmJNcHdrQk9yWUFPRVNiMzZHNVd3dkRuYU9N?oc=5",
+      "title": "NTU CEE Researchers Advance AI-Powered Construction Inspection - Nanyang Technological University - NTU Singapore",
+      "summary": "NTU CEE Researchers Advance AI-Powered Construction Inspection    Nanyang Technological University - NTU Singapore",
+      "source": "NTU Industry Partnerships (Google News)",
+      "published": "2026-12-28T11:37:10+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://www.nanowerk.com/news2/space/newsid=70869.php?utm_source=rss&utm_medium=rss",
+      "url": "https://www.nanowerk.com/news2/space/newsid=70869.php?utm_source=rss&utm_medium=rss",
+      "title": "Hubble spots host star stripping planet's atmosphere",
+      "summary": "The unexpected finding demonstrates how stellar magnetic fields can influence the early evolution of young planets.",
+      "source": "Nanowerk",
+      "published": "2026-12-28T11:21:10+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.nanowerk.com/news2/health/newsid=70868.php?utm_source=rss&utm_medium=rss",
+      "url": "https://www.nanowerk.com/news2/health/newsid=70868.php?utm_source=rss&utm_medium=rss",
+      "title": "AI chatbots can be talked out of giving safe medical advice",
+      "summary": "In 360 simulated conversations, chatbots gave safe medical advice in 96% of first replies. Only 17% of chats stayed safe as patients pushed back.",
+      "source": "Nanowerk",
+      "published": "2026-12-28T11:11:31+00:00",
+      "domain": "Healthcare & Biotech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70867.php?utm_source=rss&utm_medium=rss",
+      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70867.php?utm_source=rss&utm_medium=rss",
+      "title": "Why the next leap in manufacturing depends on atomic precision",
+      "summary": "Making better chips and smoother mirrors requires controlling layers just a few atoms thick, even across large surfaces and at production speeds.",
+      "source": "Nanowerk",
+      "published": "2026-12-28T10:59:29+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
+      "url": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
+      "title": "Hollywood inches toward acceptance of AI",
+      "summary": "When a production company said its new film would bring the late actor Val Kilmer back to life with the use of AI, Hollywood issued a collective howl of anguish, fretting it could signify the beginning of the end for people in America's movie capital.",
+      "source": "Tech Xplore",
+      "published": "2026-12-28T10:49:35+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://techxplore.com/news/2026-12-uk-telecommunications-company-vodafone-digital.html",
+      "url": "https://techxplore.com/news/2026-12-uk-telecommunications-company-vodafone-digital.html",
+      "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+      "summary": "British telecommunications company Vodafone said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected.",
+      "source": "Tech Xplore",
+      "published": "2026-12-28T10:47:47+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70866.php?utm_source=rss&utm_medium=rss",
+      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70866.php?utm_source=rss&utm_medium=rss",
+      "title": "Algorithm predicts how electron spins line up in crystals",
+      "summary": "A two-step algorithm matched the magnetic structures measured in about 80% of 283 materials, a result that could help screen candidates for spintronics.",
+      "source": "Nanowerk",
+      "published": "2026-12-28T10:46:06+00:00",
+      "domain": "Advanced Materials & Manufacturing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "title": "This invisible light could make indoor air safer",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+      "source": "MIT Technology Review",
+      "published": "2026-12-28T10:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "title": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "source": "MIT Technology Review",
+      "published": "2026-12-28T10:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026-video",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026-video",
+      "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+      "summary": "Economist, historian, and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others (in academia, on Wall Street, and beyond) think about money and its central role in our world. Sadly, Perry passed away unexpectedly in October. Today's episode is a tribute to Perry, and to celebrate his life and his work, we’re speaking to three perfect guests — Iñaki Aldasoro,",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T09:15:44+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+      "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+      "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+      "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design, testing, post-quantum security operations in Dallas and engineering recruitment. The remaining $50 million will target investments and acquisitions in quantum […]",
+      "source": "The Quantum Insider",
+      "published": "2026-12-28T09:12:11+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+      "url": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+      "title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+      "summary": "One of our end–of-year traditions at The Quantum Insider is to gather quantum-related predictions about the upcoming year from experts around the world. The list has grown from just a few — that were gathered primarily through a combination of groveling and multiple emails — to this years list of forecasts, most of them contributed […]",
+      "source": "The Quantum Insider",
+      "published": "2026-12-28T08:57:07+00:00",
+      "domain": "Quantum",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/eqt-lifts-kakaku-offer-again-prolonging-battle-with-bain-oasis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/eqt-lifts-kakaku-offer-again-prolonging-battle-with-bain-oasis",
+      "title": "EQT Lifts Kakaku Offer Again, Prolonging Battle With Bain, Oasis",
+      "summary": "EQT AB raised its offer price for Kakaku.com Inc., extending its campaign to privatize the Japanese internet services company even after key investor Oasis Management Co. signaled support for a rival bid by Bain Capital.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T08:01:43+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Global"
+    },
+    {
+      "id": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
+      "url": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
+      "title": "Guest Post: Quantum Computing Predictions for 2027",
+      "summary": "Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu Company. For years, quantum computing (QC) has been discussed in extremes. Either it is portrayed as a revolutionary force about to  transform industries overnight, or it is dismissed as a distant scientific exercise with little immediate relevance to business. In  2027, […]",
+      "source": "The Quantum Insider",
+      "published": "2026-12-28T08:00:00+00:00",
+      "domain": "Quantum",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
+      "title": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
+      "summary": "Indian police have made arrests in connection with a cyberattack on state-run Bank of Maharashtra, one of several recent cybersecurity incidents at the nation’s lenders that underscore the challenges of securing India’s increasingly digital financial system.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T06:19:50+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
+      "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
+      "summary": "French defense company Thales SA expects to benefit from a multibillion-dollar wave of spending as companies upgrade encryption to guard against threats posed by quantum computing.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T05:15:00+00:00",
+      "domain": "Quantum",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0VkeXJ6ZUNUVnZCX2s3YmhMalE4OE8zWVV1T3VXNUhIS2pnYkJJbklzdTJXYmJnY1FaMnlDekQ2TmQ1bUhRZjRPRWt4VkIyN2tDV3lfdDlzUDQ3YUtzaUpJaTBZRThjNllIVTFNS1UwUlJ6S3djVHF6eC1aLU5GaXpSNFV6T2RjSlZvTHl2NFR2UW1INUgxb3JkYm00TG5VejUyeGgzSUVkby03RG5jeVk1ZFlzTGNhQTA2N2dkc0ROaU40ejcySEstNnRXaTlCaG1KOQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0VkeXJ6ZUNUVnZCX2s3YmhMalE4OE8zWVV1T3VXNUhIS2pnYkJJbklzdTJXYmJnY1FaMnlDekQ2TmQ1bUhRZjRPRWt4VkIyN2tDV3lfdDlzUDQ3YUtzaUpJaTBZRThjNllIVTFNS1UwUlJ6S3djVHF6eC1aLU5GaXpSNFV6T2RjSlZvTHl2NFR2UW1INUgxb3JkYm00TG5VejUyeGgzSUVkby03RG5jeVk1ZFlzTGNhQTA2N2dkc0ROaU40ejcySEstNnRXaTlCaG1KOQ?oc=5",
+      "title": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics - The Straits Times",
+      "summary": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics    The Straits Times",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T05:00:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUlhRNF8wSmV2N2gxaVJwSUY4eEE3bFJKR3lmLWg2dkMxSlducEItcVd2RTA5TENTRTBxcjVnbWNpQkc2bzlUUEc3emlmcHFuMzV2cDBMc19JV09mTHdqaVZ2RUdWZktlcEFqUXhVVENETEFzSjNtWEpZMlRuNDNvWjRuNnotWjNVa2dIa1FEYUZRbGJJeTMxbjF0QkdmVmFLVXBna25TdS00bkpnYk1EcnlLbmtKN0doTjVyRkJLTHA1VVpaOWlrSWRGeTc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUlhRNF8wSmV2N2gxaVJwSUY4eEE3bFJKR3lmLWg2dkMxSlducEItcVd2RTA5TENTRTBxcjVnbWNpQkc2bzlUUEc3emlmcHFuMzV2cDBMc19JV09mTHdqaVZ2RUdWZktlcEFqUXhVVENETEFzSjNtWEpZMlRuNDNvWjRuNnotWjNVa2dIa1FEYUZRbGJJeTMxbjF0QkdmVmFLVXBna25TdS00bkpnYk1EcnlLbmtKN0doTjVyRkJLTHA1VVpaOWlrSWRGeTc?oc=5",
+      "title": "Singapore charges Megaspeed over alleged USD 161.8 million Nvidia server transfer - ANI News",
+      "summary": "Singapore charges Megaspeed over alleged USD 161.8 million Nvidia server transfer    ANI News",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T04:08:00+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
+      "url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
+      "title": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
+      "summary": "Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could already feel what it touched, and after a week of use their brains started treating it more like one of their own fingers, a small step toward becoming cybor",
+      "source": "New Atlas Engineering",
+      "published": "2026-12-28T04:03:00+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+      "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
+      "summary": "Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Hong Kong initial public offerings in the year’s final trading week, capping a blowout year for first-time share sales in the city.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T03:49:15+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://e27.co/artificial-intelligence-vs-machine-learning-vs-reinforcement-learning-20261217/",
+      "url": "https://e27.co/artificial-intelligence-vs-machine-learning-vs-reinforcement-learning-20261217/",
+      "title": "Artificial intelligence vs machine learning vs reinforcement learning",
+      "summary": "The terms artificial intelligence, machine learning, and reinforcement learning often appear together, which is probably why they get blurred together so easily. A person reads one article, watches one product demo, or sits through one tech presentation, and by the end of it the three ideas can start sounding like different labels for the same […] \n The post  Artificial intelligence vs machine learning vs reinforcement learning  appeared first on",
+      "source": "e27 Southeast Asia Startups",
+      "published": "2026-12-28T03:00:38+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+      "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+      "summary": "Singapore on Monday became the first country to bring criminal charges against Megaspeed International Pte, signaling the city-state’s resolve to clamp down on the smuggling of Nvidia Corp.’s AI chips to China.",
+      "source": "Bloomberg Technology",
+      "published": "2026-12-28T02:29:38+00:00",
+      "domain": "Semiconductors & Photonics",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://e27.co/2027-is-the-year-the-law-catches-up-with-ai-agents-southeast-asian-founders-should-get-ready-now-20261217/",
+      "url": "https://e27.co/2027-is-the-year-the-law-catches-up-with-ai-agents-southeast-asian-founders-should-get-ready-now-20261217/",
+      "title": "2027 is the year the law catches up with AI agents. Southeast Asian founders should get ready now",
+      "summary": "Banner against data centres in Lombardy, Italy, on July 11, 2026 If 2026 was the year AI agents became a major problem for CISOs, I predict 2027 will be the year the law finally catches up. And it won’t only catch up with the frontier labs. It will catch up with everyone building on top […] \n The post  2027 is the year the law catches up with AI agents. Southeast Asian founders should get ready now  appeared first on  e27 .",
+      "source": "e27 Southeast Asia Startups",
+      "published": "2026-12-28T02:00:42+00:00",
+      "domain": "AI & Computing",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://e27.co/5-ai-beliefs-from-january-2026-that-didnt-survive-the-year-20261217/",
+      "url": "https://e27.co/5-ai-beliefs-from-january-2026-that-didnt-survive-the-year-20261217/",
+      "title": "5 AI beliefs from January 2026 that didn’t survive the year",
+      "summary": "In January the industry held a fairly confident set of opinions about AI. Most of them came from demos, vendor briefings and the first few months of real use. Eleven months of watching AI land in security and product teams has worn several of them down. Not all the way to the opposite view, but […] \n The post  5 AI beliefs from January 2026 that didn’t survive the year  appeared first on  e27 .",
+      "source": "e27 Southeast Asia Startups",
+      "published": "2026-12-28T01:00:06+00:00",
+      "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzE3MzcxS3UyYWJpN2VTSjRNRHdZaE12S2RTcHNCWWdjS3FrMjFPaW1wcTJwRVNjYmFIak80cUVfdmh3UEtPdmVNNXJLb1dkYzlkRDJFTXFaZ1VQUUV5VUxxSEJObE9WcDJCVmJvOXNFdms1X0dFbnZlMjdnM2xUWGFfZUF2Mm80ZHR0YUdjVGl3cXJPdTlKQ01tajI3VHFEbUFhSjdKR2QzSnRJQ1NPbWhBQXN1OXp1aGUtRg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzE3MzcxS3UyYWJpN2VTSjRNRHdZaE12S2RTcHNCWWdjS3FrMjFPaW1wcTJwRVNjYmFIak80cUVfdmh3UEtPdmVNNXJLb1dkYzlkRDJFTXFaZ1VQUUV5VUxxSEJObE9WcDJCVmJvOXNFdms1X0dFbnZlMjdnM2xUWGFfZUF2Mm80ZHR0YUdjVGl3cXJPdTlKQ01tajI3VHFEbUFhSjdKR2QzSnRJQ1NPbWhBQXN1OXp1aGUtRg?oc=5",
+      "title": "Bitcoin approaches US$50,000 as quantum problem concern eases - The Star",
+      "summary": "Bitcoin approaches US$50,000 as quantum problem concern eases    The Star",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-28T00:23:53+00:00",
+      "domain": "Quantum",
+      "geography": "Global"
+    },
+    {
+      "id": "https://newatlas.com/energy/new-electrodes-halide-ion-batteries/",
+      "url": "https://newatlas.com/energy/new-electrodes-halide-ion-batteries/",
+      "title": "New electrode could allow halide-ion batteries to overthrow lithium-ion",
+      "summary": "Halide-ion batteries are considered potential successors to lithium-ion batteries due to the abundance of their raw materials and their high theoretical energy densities. However, one critical flaw has hindered their ascension to the battery throne; they tend to self-destruct, degrading their electrodes during charging and discharging. Scientists at the University of Massachusetts Amherst (UMass Amherst) have developed a more degradation-resistan",
+      "source": "New Atlas Engineering",
+      "published": "2026-12-28T00:03:00+00:00",
+      "domain": "Energy & Climate",
+      "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTUZiYUlWbkMwMmlEbDNEQlM0bUVHQnlCX1pnOXpCSFdMYV9fQk5yc2JWeUpBbUREcERDWkN4TUV5Y2lnMjBZaGpSZmlmNHFtaHFxdFFna19CaEx5WHNSSkRfRFVleHE5Sm9nMjNOd2V2dFdpZkl5dF9UcG9nTmFQYlRUaTZ5RWpsbS1DYnBvSV9vWXhIc0pXWWVtU3BFQ0duOXY0a0p4MGlGXzdQeWRYSDl5ZEpTd2ZGVndubVVyeEp1NlMzajVEbWEyREFNNFRMMXFOOVRYOVdnRzc2VzctNjl6elBBZC1ZdXhwM3ZZd2FiWXdmUG1KMElOdFVyTGV6TDFGRFNkZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTUZiYUlWbkMwMmlEbDNEQlM0bUVHQnlCX1pnOXpCSFdMYV9fQk5yc2JWeUpBbUREcERDWkN4TUV5Y2lnMjBZaGpSZmlmNHFtaHFxdFFna19CaEx5WHNSSkRfRFVleHE5Sm9nMjNOd2V2dFdpZkl5dF9UcG9nTmFQYlRUaTZ5RWpsbS1DYnBvSV9vWXhIc0pXWWVtU3BFQ0duOXY0a0p4MGlGXzdQeWRYSDl5ZEpTd2ZGVndubVVyeEp1NlMzajVEbWEyREFNNFRMMXFOOVRYOVdnRzc2VzctNjl6elBBZC1ZdXhwM3ZZd2FiWXdmUG1KMElOdFVyTGV6TDFGRFNkZw?oc=5",
+      "title": "Singapore’s 3 richest billionaires: Jason Chang overtakes Li Xiting to claim top spot, Philip Ng moves up to third - VnExpress International",
+      "summary": "Singapore’s 3 richest billionaires: Jason Chang overtakes Li Xiting to claim top spot, Philip Ng moves up to third    VnExpress International",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-27T23:34:52+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS0lWOW1SQ3dQNlNtRFY3aGx4OU9zVGs2VVItcHJjV2JXMjQ4a3Y1cDBvWjlaNjl2dUMwejNYOG9KSFFfTm12T3NfQnJjbXZnUjlsS0hLZldDSjlxTVpIdUtCc1l2M2hpLTc0OUJna2xadV80dVQ3NXUxUXFjd1IyYjdsak4yV2d6bmExOXJiUDQ1emxLSnEzZ2dIRHR0NFBsTE9GdDZTNjhQeXRWZXpnYjZuQlJuSV9ock9DMS13?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS0lWOW1SQ3dQNlNtRFY3aGx4OU9zVGs2VVItcHJjV2JXMjQ4a3Y1cDBvWjlaNjl2dUMwejNYOG9KSFFfTm12T3NfQnJjbXZnUjlsS0hLZldDSjlxTVpIdUtCc1l2M2hpLTc0OUJna2xadV80dVQ3NXUxUXFjd1IyYjdsak4yV2d6bmExOXJiUDQ1emxLSnEzZ2dIRHR0NFBsTE9GdDZTNjhQeXRWZXpnYjZuQlJuSV9ock9DMS13?oc=5",
+      "title": "Nvidia Expands Singapore Office as It Shifts to Hardware Leasing - Asia Business Outlook",
+      "summary": "Nvidia Expands Singapore Office as It Shifts to Hardware Leasing    Asia Business Outlook",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-27T23:33:56+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
+    },
     {
       "id": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -22,16 +922,6 @@
       "geography": "Singapore & SEA"
     },
     {
-      "id": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
-      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
-      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
-      "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
-      "source": "Phys.org",
-      "published": "2026-12-27T22:00:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
       "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
       "title": "Tired of doomscrolling? Try these apps instead",
@@ -39,16 +929,6 @@
       "source": "TechCrunch",
       "published": "2026-12-27T22:00:00+00:00",
       "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/ai-robotics/voliro-t-drone-ice-rink-skating",
-      "url": "https://interestingengineering.com/ai-robotics/voliro-t-drone-ice-rink-skating",
-      "title": "Voliro robot glides across ice rink without skates or wheels after three days of training",
-      "summary": "An inspection drone developed by Swiss company Voliro was recently filmed gliding across an ice...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T21:43:48+00:00",
-      "domain": "Physical AI & Robotics",
       "geography": "Global"
     },
     {
@@ -62,33 +942,13 @@
       "geography": "Global"
     },
     {
-      "id": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
-      "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
-      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
-      "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
-      "source": "Phys.org",
-      "published": "2026-12-27T20:20:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals",
-      "url": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals",
-      "title": "Air hockey robot with four cable motors and infrared vision beats a pro 7-0 in final game",
-      "summary": "An amateur engineer has built an air hockey-playing robot that defeated the reigning professional 7-0...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T20:11:40+00:00",
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSU5oZ2lpNHZCQ3hYM3FGQ1JsaWN0RTRPRUJ6T2FaY2stdUtDdFk5VWNEdWlKczFMdXJlTkJGMTdadVQ5MXFpekJ0ZnBPRVZ4dnBDUGxHdjd1TWZKdTgtTXd5VDlmelRVM0dKTjVocW5vS283V1JmU3c1NWR4SVNnSzNRRWh0eEw3SlJVeWVPVHJoM3I5N1R5YmZ3MWplOVl3Y1I4X0N4Z2NwR2pCTG9R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSU5oZ2lpNHZCQ3hYM3FGQ1JsaWN0RTRPRUJ6T2FaY2stdUtDdFk5VWNEdWlKczFMdXJlTkJGMTdadVQ5MXFpekJ0ZnBPRVZ4dnBDUGxHdjd1TWZKdTgtTXd5VDlmelRVM0dKTjVocW5vS283V1JmU3c1NWR4SVNnSzNRRWh0eEw3SlJVeWVPVHJoM3I5N1R5YmZ3MWplOVl3Y1I4X0N4Z2NwR2pCTG9R?oc=5",
+      "title": "DEEP Robotics Launches DeepNav for Map-Free Robot Navigation - Digital Journal",
+      "summary": "DEEP Robotics Launches DeepNav for Map-Free Robot Navigation    Digital Journal",
+      "source": "Singapore DeepTech (Google News)",
+      "published": "2026-12-27T19:44:15+00:00",
       "domain": "Physical AI & Robotics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
-      "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
-      "summary": "Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup‘s so-called sandboxes, Agence France-Presse reported.",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-27T19:46:03+00:00",
-      "domain": "AI & Computing",
       "geography": "Global"
     },
     {
@@ -102,43 +962,13 @@
       "geography": "Global"
     },
     {
-      "id": "https://interestingengineering.com/transportation/tesla-fsd-grok-voice-controls",
-      "url": "https://interestingengineering.com/transportation/tesla-fsd-grok-voice-controls",
-      "title": "Talk to your Tesla: FSD 15.2 lets drivers control navigation and speed by voice",
-      "summary": "Over the long Christmas weekend, Tesla started rolling out the latest version of its Full...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T18:53:09+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
       "id": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "summary": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
       "source": "TechCrunch",
       "published": "2026-12-27T17:18:49+00:00",
       "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/space/chinese-firm-deploys-72-satellites",
-      "url": "https://interestingengineering.com/space/chinese-firm-deploys-72-satellites",
-      "title": "Chinese firm deploys all 72 satellites for global IoT network, targets 20 million users",
-      "summary": "China-based satellite company Geespace deployed 12 satellites into orbit on December 27, completing the first...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T17:13:48+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/space/china-carbon-fiber-methane-tank-reusable-rocket",
-      "url": "https://interestingengineering.com/space/china-carbon-fiber-methane-tank-reusable-rocket",
-      "title": "China completes massive 16-meter carbon-fiber methane tank for reusable rocket",
-      "summary": "Chinese aerospace company WELIGHT has completed the main structure of a 16-meter methane tank for...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T17:13:25+00:00",
-      "domain": "Energy & Climate",
       "geography": "Global"
     },
     {
@@ -149,36 +979,6 @@
       "source": "TechCrunch",
       "published": "2026-12-27T17:00:00+00:00",
       "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/science/pfas-destruction-chemical-reactions-revealed",
-      "url": "https://interestingengineering.com/science/pfas-destruction-chemical-reactions-revealed",
-      "title": "Researchers trace chemical changes that help destroy persistent PFAS compounds",
-      "summary": "Scientists have identified the ways to destroy per- and polyfluoroalkyl substances (PFAS), persistent synthetic chemicals...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T16:31:02+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10WWltdTJrQ1phQXB4Ty1KUTZpWWlJY2huOVd0dVEzVlZEVE5SNUgyODVsSU1iMElseHBEa1hEZW5yQnp1M2xmTjA2RDBiVVl6S2hFY1RTNDU1NlNVeU95SjM2NXpod25mVVFiRmhBQkZYRDFsN0FTVlRkTQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10WWltdTJrQ1phQXB4Ty1KUTZpWWlJY2huOVd0dVEzVlZEVE5SNUgyODVsSU1iMElseHBEa1hEZW5yQnp1M2xmTjA2RDBiVVl6S2hFY1RTNDU1NlNVeU95SjM2NXpod25mVVFiRmhBQkZYRDFsN0FTVlRkTQ?oc=5",
-      "title": "Bangladesh needs its own chips - Daily Times Of Bangladesh",
-      "summary": "Bangladesh needs its own chips    Daily Times Of Bangladesh",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-27T16:19:55+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/science/vertical-pupils-mammals-body-size",
-      "url": "https://interestingengineering.com/science/vertical-pupils-mammals-body-size",
-      "title": "Vertical pupils in mammals may serve different purpose than helping predators hunt",
-      "summary": "A study of 721 species has questioned whether vertically elongated pupils are primarily used by...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T16:07:06+00:00",
-      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -202,223 +1002,13 @@
       "geography": "Global"
     },
     {
-      "id": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "source": "TechCrunch",
-      "published": "2026-12-27T16:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/science/dna-evidence-nautilus-cephalopod-pearl",
-      "url": "https://interestingengineering.com/science/dna-evidence-nautilus-cephalopod-pearl",
-      "title": "First confirmed nautilus pearl proves living cephalopods can produce natural pearls",
-      "summary": "Scientists have confirmed that a natural pearl originated from a cephalopod, and identified it as...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T15:40:02+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
-      "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
-      "source": "Phys.org",
-      "published": "2026-12-27T15:00:01+00:00",
-      "domain": "Energy & Climate",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "source": "TechCrunch",
-      "published": "2026-12-27T15:00:00+00:00",
-      "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/military/us-navy-ar-smart-glasses",
-      "url": "https://interestingengineering.com/military/us-navy-ar-smart-glasses",
-      "title": "US Navy brings shore-based technicians aboard warships through smart glasses",
-      "summary": "The US Navy is using augmented reality (AR) smart glasses to assist sailors in the...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T14:43:48+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://interestingengineering.com/innovation/wearable-sensors-track-air-pollution-holtair",
-      "url": "https://interestingengineering.com/innovation/wearable-sensors-track-air-pollution-holtair",
-      "title": "New method tracks how much air pollution people breathe, not just what’s in the air",
-      "summary": "A new technique integrates air pollution data with information on people’s respiration and movement to...",
-      "source": "Interesting Engineering",
-      "published": "2026-12-27T14:30:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
-      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-      "summary": "The race to be the leader in the next-generation memory chips just got more intense.",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-27T09:13:02+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnItUEFtalV5a1RBdW11TExmcVE4S0Z3TVNIakIwWjBwMVgyN2hnTDRGNkNaRmtNYmV0enJxOVVCcWprWmlrVWI1bngxZlBSWDY2WlhHTmd0U0lBU3FuMlBMNERudnJqNld1aEkzSF8xejhOQUh2Z0ZuaC1fdG9ObndTTTZPRXBPcE81c3N4Q2dMeF8xcW9OWDlaQzJlb0NZeGZ4TC1n?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnItUEFtalV5a1RBdW11TExmcVE4S0Z3TVNIakIwWjBwMVgyN2hnTDRGNkNaRmtNYmV0enJxOVVCcWprWmlrVWI1bngxZlBSWDY2WlhHTmd0U0lBU3FuMlBMNERudnJqNld1aEkzSF8xejhOQUh2Z0ZuaC1fdG9ObndTTTZPRXBPcE81c3N4Q2dMeF8xcW9OWDlaQzJlb0NZeGZ4TC1n?oc=5",
-      "title": "Programmable Light Conversion on a Photonic Chip - Technology Org",
-      "summary": "Programmable Light Conversion on a Photonic Chip    Technology Org",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-27T08:43:00+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
-      "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
-      "summary": "South Korea’s Yonsei University said it asked Seoul police to investigate a data breach that exposed national ID and bank account numbers, and military service records.",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-27T03:32:46+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
-      "title": "Asia Nations Face New Cyber Attacks as Hackers Expand Targets",
-      "summary": "From China’s payment systems to Japanese government data, hackers attacked new targets over the holiday weekend across Asia even as regulators and companies stepped up vigilance during the festive period.",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-27T02:53:41+00:00",
+      "id": "https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/",
+      "url": "https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/",
+      "title": "These Were SingularityHub’s Top 10 Stories in 2026",
+      "summary": "AI consciousness, a gene editor that replicates and spreads like a virus, and a fierce data-center backlash—it was another wild year in science and technology. \n The post  These Were SingularityHub’s Top 10 Stories in 2026  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-26T15:00:38+00:00",
       "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
-      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
-      "summary": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.",
-      "source": "Bloomberg Technology",
-      "published": "2026-12-27T02:16:55+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "source": "TechCrunch",
-      "published": "2026-12-26T21:30:32+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
-      "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
-      "title": "Brazil swelters under intense Christmas Day heat wave",
-      "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
-      "source": "Phys.org",
-      "published": "2026-12-26T21:10:01+00:00",
-      "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "title": "It’s a tough time for influencers",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "source": "TechCrunch",
-      "published": "2026-12-26T20:56:38+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-      "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-      "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
-      "source": "Phys.org",
-      "published": "2026-12-26T20:52:43+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
-      "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
-      "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
-      "summary": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
-      "source": "Phys.org",
-      "published": "2026-12-26T20:52:03+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
-      "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
-      "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
-      "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
-      "source": "Phys.org",
-      "published": "2026-12-26T19:40:01+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "source": "TechCrunch",
-      "published": "2026-12-26T18:25:12+00:00",
-      "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
-      "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
-      "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
-      "summary": "What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.",
-      "source": "Phys.org",
-      "published": "2026-12-26T17:00:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "source": "TechCrunch",
-      "published": "2026-12-26T16:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
-      "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
-      "title": "Computer simulations challenge the idea that the womb is completely dark",
-      "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
-      "source": "Phys.org",
-      "published": "2026-12-26T15:00:01+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "source": "TechCrunch",
-      "published": "2026-12-26T15:00:00+00:00",
-      "domain": "Energy & Climate",
       "geography": "Global"
     },
     {
@@ -432,16 +1022,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
-      "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
-      "title": "Honeybees maintain cooling behavior even when some workers are impaired",
-      "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
-      "source": "Phys.org",
-      "published": "2026-12-26T13:00:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
       "id": "https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete/",
       "url": "https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete/",
       "title": "Giant solar rock makes twice its energy needs to power thousands of homes",
@@ -452,83 +1032,23 @@
       "geography": "Global"
     },
     {
-      "id": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "title": "A look back at the European unicorns of 2026",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "source": "TechCrunch",
-      "published": "2026-12-25T23:45:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "source": "TechCrunch",
-      "published": "2026-12-25T23:25:29+00:00",
+      "id": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/",
+      "url": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/",
+      "title": "The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?",
+      "summary": "If AI is the Fermi Paradox's \"great filter\" then the end is nigh. But there's plenty of reason to be skeptical. \n The post  The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-25T15:00:15+00:00",
       "domain": "AI & Computing",
       "geography": "Global"
     },
     {
-      "id": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
-      "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
-      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
-      "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
-      "source": "Phys.org",
-      "published": "2026-12-25T20:20:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdF92Z3l4Um9ES0dTR1F4aDh5c2d5dGtIbEVxZVVyekZrM3NKSTVfZXN2LUlVWEhRY3ZnRElTNU1ZQkNHaUVrSHZkSGxUN3VOQVkzdEZCOWNjNVVPSmJuaE8wMGRRNWZMNDE0cEZIY2pETGdDN0VPSjF4aXBrTGZBZA?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdF92Z3l4Um9ES0dTR1F4aDh5c2d5dGtIbEVxZVVyekZrM3NKSTVfZXN2LUlVWEhRY3ZnRElTNU1ZQkNHaUVrSHZkSGxUN3VOQVkzdEZCOWNjNVVPSmJuaE8wMGRRNWZMNDE0cEZIY2pETGdDN0VPSjF4aXBrTGZBZA?oc=5",
-      "title": "Straight-line Measurements Can Miss Entanglement That A Corner Reveals - Quantum Zeitgeist",
-      "summary": "Straight-line Measurements Can Miss Entanglement That A Corner Reveals    Quantum Zeitgeist",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-25T18:42:41+00:00",
-      "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
-      "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
-      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
-      "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances.",
-      "source": "Phys.org",
-      "published": "2026-12-25T17:20:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
-      "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
-      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
-      "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
-      "source": "Phys.org",
-      "published": "2026-12-25T16:00:02+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
-      "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
-      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
-      "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 2",
-      "source": "Phys.org",
-      "published": "2026-12-25T14:30:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://phys.org/news/2026-12-molecular-properties.html",
-      "url": "https://phys.org/news/2026-12-molecular-properties.html",
-      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
-      "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties.",
-      "source": "Phys.org",
-      "published": "2026-12-25T12:00:01+00:00",
-      "domain": "Other Deep Tech",
+      "id": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585/",
+      "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585/",
+      "title": "3D Printing Industry review of the year: May 2026",
+      "summary": "Rocket Lab completed its 1,000th Rutherford rocket engine at Long Beach, California, 3DPI reported in May. Each Electron launch vehicle uses ten of them, nine on the first stage and a vacuum version on the second. That design gives the production line a repeat order of unusual size for orbital propulsion. Rutherford first reached orbit […]",
+      "source": "3D Printing Industry",
+      "published": "2026-12-25T11:30:00+00:00",
+      "domain": "Advanced Materials & Manufacturing",
       "geography": "Global"
     },
     {
@@ -540,6 +1060,16 @@
       "published": "2026-12-25T10:00:00+00:00",
       "domain": "Other Deep Tech",
       "geography": "Global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXVwWU9qYndzWE00MGVMSFlHaGJjUFZkc0ZoZXE1TEVTdFZlVm9IcE96LUpPdGFlWFl4VWYyZC1JS3A2MVRSUGlZZjVLR3FoeE9IZnQ4THFOWFNqTE5qcWN5UlVJbmhueU54ZWwycTVfVnF5eHB4OE9jZ0pTbzFUb1VhY2dCY3o3ZDBhTWtGLUdFVVVlSnZSeGV5dUV4azZiX2VwY2RUX3RBTEc2YTJaQVpSb1U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXVwWU9qYndzWE00MGVMSFlHaGJjUFZkc0ZoZXE1TEVTdFZlVm9IcE96LUpPdGFlWFl4VWYyZC1JS3A2MVRSUGlZZjVLR3FoeE9IZnQ4THFOWFNqTE5qcWN5UlVJbmhueU54ZWwycTVfVnF5eHB4OE9jZ0pTbzFUb1VhY2dCY3o3ZDBhTWtGLUdFVVVlSnZSeGV5dUV4azZiX2VwY2RUX3RBTEc2YTJaQVpSb1U?oc=5",
+      "title": "Waste & resource management: Funding and research - National Environment Agency (NEA) | Singapore",
+      "summary": "Waste & resource management: Funding and research    National Environment Agency (NEA) | Singapore",
+      "source": "NTU Industry Partnerships (Google News)",
+      "published": "2026-12-25T08:45:33+00:00",
+      "domain": "Other Deep Tech",
+      "geography": "Singapore & SEA"
     },
     {
       "id": "https://e27.co/one-steel-certificate-for-two-markets-singapore-should-test-it-20261217/",
@@ -602,16 +1132,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnZlTV95QWtsenhfbHd0VnNZWGJBQ3RRcnNDQjFtbWZjRXE4RmRfQW40Rm10dXJDVXBSOWp3VWJxYXJNWnRaOWRwaGd6dWY2bUhmWEEyOE5SV01wT0x1dEpfTEdOQXRWNDBPUFdDS09fZ2Y0SXp5RlJwNkUxbHVMSGNra0FOaEFDRVVTNVFqTmY?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnZlTV95QWtsenhfbHd0VnNZWGJBQ3RRcnNDQjFtbWZjRXE4RmRfQW40Rm10dXJDVXBSOWp3VWJxYXJNWnRaOWRwaGd6dWY2bUhmWEEyOE5SV01wT0x1dEpfTEdOQXRWNDBPUFdDS09fZ2Y0SXp5RlJwNkUxbHVMSGNra0FOaEFDRVVTNVFqTmY?oc=5",
-      "title": "Greek Venture Capital Backs AI Robotics Startups Including Alicia Bots - Greek City Times",
-      "summary": "Greek Venture Capital Backs AI Robotics Startups Including Alicia Bots    Greek City Times",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T20:47:18+00:00",
-      "domain": "Physical AI & Robotics",
-      "geography": "Global"
-    },
-    {
       "id": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
       "url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
       "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
@@ -630,16 +1150,6 @@
       "published": "2026-12-24T18:20:03+00:00",
       "domain": "Other Deep Tech",
       "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeEZVejVfYnVvM0I0NVNCSFpjdmRJYnFWenRIcWt1YmgyV0lBdTd3QU1XU042MWZPcWZPeHZFcUpRQUJNQ0FicnZJVkJYbnNW?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeEZVejVfYnVvM0I0NVNCSFpjdmRJYnFWenRIcWt1YmgyV0lBdTd3QU1XU042MWZPcWZPeHZFcUpRQUJNQ0FicnZJVkJYbnNW?oc=5",
-      "title": "VanEck Semiconductor ETF (SMH) stock price, news, quote and history - Yahoo Finance Singapore",
-      "summary": "VanEck Semiconductor ETF (SMH) stock price, news, quote and history    Yahoo Finance Singapore",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T18:00:00+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Singapore & SEA"
     },
     {
       "id": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/",
@@ -662,16 +1172,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSVlqX1BybHliaTRZcmV1V0FWWHpCSWxuRUI4UEZ1Y0JCdWlZV0dySkNHTzltSG1GWGJPaFl3VFVWbGdBUzdxYUc5eW9rZmRYNkNrallSVmlrTXJpelpxdHVqekpFS0tiTXkyNDFQRENIQUR1dGZ6cC02WTc0eklfMHBNZ0JQVmhjM08wbFhzcFpEN0ZZSklpRTBzdlYtWnBqMEY5TkZrejBMS1Y5SmtfQU9BbXNpb0JSSWZBNVJ1WGk2T2dlNllXdjFkejVVU09WTXkxMmpsMFVFLWxGV3JrRA?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSVlqX1BybHliaTRZcmV1V0FWWHpCSWxuRUI4UEZ1Y0JCdWlZV0dySkNHTzltSG1GWGJPaFl3VFVWbGdBUzdxYUc5eW9rZmRYNkNrallSVmlrTXJpelpxdHVqekpFS0tiTXkyNDFQRENIQUR1dGZ6cC02WTc0eklfMHBNZ0JQVmhjM08wbFhzcFpEN0ZZSklpRTBzdlYtWnBqMEY5TkZrejBMS1Y5SmtfQU9BbXNpb0JSSWZBNVJ1WGk2T2dlNllXdjFkejVVU09WTXkxMmpsMFVFLWxGV3JrRA?oc=5",
-      "title": "Singapore takes aim at Megaspeed over alleged chip smuggling as global AI trade tensions escalate - mibolsillo.co",
-      "summary": "Singapore takes aim at Megaspeed over alleged chip smuggling as global AI trade tensions escalate    mibolsillo.co",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T16:05:00+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Singapore & SEA"
-    },
-    {
       "id": "https://techxplore.com/news/2026-12-oxidation-key-reliable-production-high.html",
       "url": "https://techxplore.com/news/2026-12-oxidation-key-reliable-production-high.html",
       "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
@@ -689,6 +1189,16 @@
       "source": "Tech Xplore",
       "published": "2026-12-24T15:01:29+00:00",
       "domain": "AI & Computing",
+      "geography": "Global"
+    },
+    {
+      "id": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/",
+      "url": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/",
+      "title": "Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers",
+      "summary": "CAR T therapies now target tumors. Next, they'll rally the wider immune system to snuff these cancers out. \n The post  Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-24T15:00:00+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
@@ -812,46 +1322,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://www.science.org/doi/10.1126/science.ael5829",
-      "url": "https://www.science.org/doi/10.1126/science.ael5829",
-      "title": "The rise of Latin American development theory | Science",
-      "summary": "A historian offers a vivid account of the region’s Cold War social science scene",
-      "source": "Science",
-      "published": "2026-12-24T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aek9760",
-      "url": "https://www.science.org/doi/10.1126/science.aek9760",
-      "title": "A bestiary of our new familiars | Science",
-      "summary": "AI agents navigate the human world with affection, malice, and bewilderment in a new short story collection",
-      "source": "Science",
-      "published": "2026-12-24T14:01:00+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.science.org/doi/10.1126/science.aei8981",
-      "url": "https://www.science.org/doi/10.1126/science.aei8981",
-      "title": "Governance constructs for space diplomacy | Science",
-      "summary": "Beyond the long-standing UN-centered fora, many others are emerging that may prove consequential",
-      "source": "Science",
-      "published": "2026-12-24T14:01:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
-      "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
-      "title": "First-order logic offers a new way to evaluate open-ended AI responses",
-      "summary": "When you ask a large language model to summarize a document, explain a concept or answer a question in its own words, there is rarely just one right phrasing. Evaluating open-ended responses is one of the hardest unsolved problems in AI. For years, the field has relied on two imperfect rulers. Either we measure word overlap—which misses meaning entirely—or we ask a second, even bigger AI model to grade the first one's homework. That second approa",
-      "source": "Tech Xplore",
-      "published": "2026-12-24T14:00:06+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
       "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
       "title": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
@@ -872,36 +1342,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44bVVFeXNBOVl1WHRFLU1mai1DVHpSb2c0cGxKUGxDRWZiMnowa2xsVkd4QURFNGIwR19xc0dHbnBzY2pwdVNFd3h2ekZ1YzRDWl9wRGhzUHRZQlk?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44bVVFeXNBOVl1WHRFLU1mai1DVHpSb2c0cGxKUGxDRWZiMnowa2xsVkd4QURFNGIwR19xc0dHbnBzY2pwdVNFd3h2ekZ1YzRDWl9wRGhzUHRZQlk?oc=5",
-      "title": "Singapore Plans to Charge Megaspeed in Nvidia Chip Shipment Case - TOKENPOST",
-      "summary": "Singapore Plans to Charge Megaspeed in Nvidia Chip Shipment Case    TOKENPOST",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T13:45:26+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
-      "url": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
-      "title": "Babcock’s £8 billion submarine maintenance deal: where additive manufacturing fits",
-      "summary": "The UK Ministry of Defence has awarded Babcock an £8 billion agreement covering submarine maintenance, engineering and naval base support at Devonport and Clyde. Announced on November 26, the five-year Gateway Agreement introduces incentives to accelerate maintenance and return submarines to operational service. Additive manufacturing (AM) is already being used to address component shortages in […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-24T13:45:00+00:00",
-      "domain": "Advanced Materials & Manufacturing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE02NUZyTEE0UjZUbldXbDhjU21nWGJEaUNFYzRmNm40T3g0aG9yWFpscGhad1EtNW92bVFNV3pYbFU5OUlmOUVZWHprak44aUhlS3l3RHN0U1NIczBHM2ZNTHQxOUtVZS1INEVlM29MTEFFdw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02NUZyTEE0UjZUbldXbDhjU21nWGJEaUNFYzRmNm40T3g0aG9yWFpscGhad1EtNW92bVFNV3pYbFU5OUlmOUVZWHprak44aUhlS3l3RHN0U1NIczBHM2ZNTHQxOUtVZS1INEVlM29MTEFFdw?oc=5",
-      "title": "Singapore Moves to Charge Megaspeed Over Money Laundering - Peradaban.id",
-      "summary": "Singapore Moves to Charge Megaspeed Over Money Laundering    Peradaban.id",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T12:59:41+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Singapore & SEA"
-    },
-    {
       "id": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
       "url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
       "title": "TQI’s Top Quantum Research Stories of 2026",
@@ -909,26 +1349,6 @@
       "source": "The Quantum Insider",
       "published": "2026-12-24T12:00:52+00:00",
       "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
-      "id": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
-      "url": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
-      "title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
-      "summary": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work contacts wherever they are, ending the need for costly […]",
-      "source": "The Quantum Insider",
-      "published": "2026-12-24T11:41:40+00:00",
-      "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
-      "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
-      "title": "3D Printing Industry review of the year: April 2026",
-      "summary": "EOS took full ownership of Austrian powder manufacturer Metalpine in April, bringing its patented atomisation technology more directly into the industrial printer maker’s business. The completed acquisition followed several years of investment and gave EOS greater control over a material input that influences both part performance and the work required to qualify a manufacturing process. […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-24T11:30:00+00:00",
-      "domain": "Advanced Materials & Manufacturing",
       "geography": "Global"
     },
     {
@@ -942,166 +1362,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1X214U3NQX0s5cGs4RUJUQjZDYnh4bHJBcnFGd3RIU3E1Tkt3MnI0SjJYTXY0ZzVwUEszTk4wOWVGZnltaUJEYlVIc1VHSFQ3cGpSbQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1X214U3NQX0s5cGs4RUJUQjZDYnh4bHJBcnFGd3RIU3E1Tkt3MnI0SjJYTXY0ZzVwUEszTk4wOWVGZnltaUJEYlVIc1VHSFQ3cGpSbQ?oc=5",
-      "title": "AEM Holdings Ltd. (AWX.SI) stock price, news, quote and history - Yahoo Finance Singapore",
-      "summary": "AEM Holdings Ltd. (AWX.SI) stock price, news, quote and history    Yahoo Finance Singapore",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T08:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aYXBkcklPd0Y0R04zY0hxOHVSYV80VTVYa2VkTnFVT0pxeS1WME05eUQ3eGxqUThsV2M5dWJQUFAyV05lYUZ0NENvRjA2OWVFQVB1WQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aYXBkcklPd0Y0R04zY0hxOHVSYV80VTVYa2VkTnFVT0pxeS1WME05eUQ3eGxqUThsV2M5dWJQUFAyV05lYUZ0NENvRjA2OWVFQVB1WQ?oc=5",
-      "title": "UMS Integration Limited (558.SI) stock price, news, quote and history - Yahoo Finance Singapore",
-      "summary": "UMS Integration Limited (558.SI) stock price, news, quote and history    Yahoo Finance Singapore",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T08:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHQ1Q1kwRlRqY0xVQ1NFVDFwZVVzdWhnMzZpN29vemhibnN3ZHA4QUhKcG1NUG04SDB0QUo2ODVXeWhndFRPOHRQV1ZxX0xnWFoxQ1Z5bTJOcmVDUmNvVS11VldOa3RRWGNNMTRuY212aDZTME04VE00ZUN5UHJSbWZNVzlDb0ptQlBpN0c4VnQ1ZHcyYUlPOTlWWUJ5eXNqV1JGTGlUOTc?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHQ1Q1kwRlRqY0xVQ1NFVDFwZVVzdWhnMzZpN29vemhibnN3ZHA4QUhKcG1NUG04SDB0QUo2ODVXeWhndFRPOHRQV1ZxX0xnWFoxQ1Z5bTJOcmVDUmNvVS11VldOa3RRWGNNMTRuY212aDZTME04VE00ZUN5UHJSbWZNVzlDb0ptQlBpN0c4VnQ1ZHcyYUlPOTlWWUJ5eXNqV1JGTGlUOTc?oc=5",
-      "title": "East of Suez: Dubai rows back, Singapore gasoil selloff persists - Quantum Commodity Intelligence",
-      "summary": "East of Suez: Dubai rows back, Singapore gasoil selloff persists    Quantum Commodity Intelligence",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T07:31:43+00:00",
-      "domain": "Quantum",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://e27.co/two-germans-moved-to-a-knitwear-town-in-india-to-take-on-a-garment-factorys-hardest-job-20261224/",
-      "url": "https://e27.co/two-germans-moved-to-a-knitwear-town-in-india-to-take-on-a-garment-factorys-hardest-job-20261224/",
-      "title": "Two Germans moved to a knitwear town in India to take on a garment factory’s hardest job",
-      "summary": "Only one person among Jérôme Schmidt’s family and friends can remember the name of the town he moved to. The others still check the map whenever he mentions it. The town is Tiruppur, in the southern Indian state of Tamil Nadu. Few people outside the garment trade could place it, though plenty have probably worn […] \n The post  Two Germans moved to a knitwear town in India to take on a garment factory’s hardest job  appeared first on  e27 .",
-      "source": "e27 Southeast Asia Startups",
-      "published": "2026-12-24T07:27:24+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTU9CQ1RTQ1Q0em1lc2FpdEVFMmpEamlXMWlmbVJVN0RDT3ZQZl8wejFnalRKTUxlSF9CSEJHbWl0bEZaUE5jcW9Oc2hwSTBHVzBaTG5jTVhZd2JITTRGOUppZDJLSU1fYklFM1lmMXBENFF1MXM3d2c4RndIOE05MjAyVjkyUzFYU3lZYjd0QUpRRjg4RGo4VWVHQ3Z6R0NDUXc?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTU9CQ1RTQ1Q0em1lc2FpdEVFMmpEamlXMWlmbVJVN0RDT3ZQZl8wejFnalRKTUxlSF9CSEJHbWl0bEZaUE5jcW9Oc2hwSTBHVzBaTG5jTVhZd2JITTRGOUppZDJLSU1fYklFM1lmMXBENFF1MXM3d2c4RndIOE05MjAyVjkyUzFYU3lZYjd0QUpRRjg4RGo4VWVHQ3Z6R0NDUXc?oc=5",
-      "title": "Singapore to bring criminal charges in Megaspeed probe - The Edge Singapore",
-      "summary": "Singapore to bring criminal charges in Megaspeed probe    The Edge Singapore",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T07:17:56+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HZG9iMmNrdXU0a09BVTQ1TE90QzBkSXhfZXR3aHMyV1had2g3NWJMdUFqU2M2TWM4NVd5UXB5bFdGWU5PZjFTRFF4dVF2ZXlkazlVX0hBWWhNNEFFb0pBMVlwR2xLODRWRVJGZFJBdVZWcFVkYWc?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HZG9iMmNrdXU0a09BVTQ1TE90QzBkSXhfZXR3aHMyV1had2g3NWJMdUFqU2M2TWM4NVd5UXB5bFdGWU5PZjFTRFF4dVF2ZXlkazlVX0hBWWhNNEFFb0pBMVlwR2xLODRWRVJGZFJBdVZWcFVkYWc?oc=5",
-      "title": "Megaspeed faces criminal charges over semiconductor probe - https://www.tabla.com.sg/",
-      "summary": "Megaspeed faces criminal charges over semiconductor probe    https://www.tabla.com.sg/",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T06:54:10+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710/",
-      "url": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710/",
-      "title": "TH Köln and Poly-IQ target industrial 3D printing with recycled polymers",
-      "summary": "Germany’s TH Köln, University of Applied Sciences, and plastics specialist Poly-IQ are developing recycled polymer filaments and compounds for industrial 3D printing through a joint research project supported by approximately €220,000 (US$239,000) from Germany’s Federal Ministry for Economic Affairs and Energy (BMWE). The project, named naTHan, is funded through the Central Innovation Program for SMEs […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-24T06:30:49+00:00",
-      "domain": "Energy & Climate",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/tu-graz-commissions-e8m-microscopy-systems-for-nanofabrication-research-290715/",
-      "url": "https://3dprintingindustry.com/news/tu-graz-commissions-e8m-microscopy-systems-for-nanofabrication-research-290715/",
-      "title": "TU Graz commissions €8M microscopy systems for nanofabrication research",
-      "summary": "Graz University of Technology (TU Graz) has commissioned two high-performance microscopes with a combined market value of approximately €8 million (US$8.7 million), expanding its capabilities in atomic-scale materials characterization and nanofabrication. One of the instruments, MYRIAD, supports additive and subtractive fabrication using electron and ion beams, enabling research into functional nanostructures. Announced on December 1, […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-24T06:23:43+00:00",
-      "domain": "Advanced Materials & Manufacturing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/3d-printed-fillers-make-silicone-up-to-12-8-times-stiffer-290719/",
-      "url": "https://3dprintingindustry.com/news/3d-printed-fillers-make-silicone-up-to-12-8-times-stiffer-290719/",
-      "title": "3D Printed Fillers Make Silicone Up to 12.8 Times Stiffer",
-      "summary": "Researchers at Finland’s Tampere University and Åbo Akademi University have used 3D printed reinforcing particles to produce silicone composites up to 12.8 times as stiff as unfilled silicone. The approach uses the geometry of individual filler particles as an additional design variable for controlling the mechanical properties of soft composites. Led by Tampere University postdoctoral […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-24T06:20:31+00:00",
-      "domain": "Advanced Materials & Manufacturing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/exone-acquires-castfast-to-expand-digital-casting-network-290724/",
-      "url": "https://3dprintingindustry.com/news/exone-acquires-castfast-to-expand-digital-casting-network-290724/",
-      "title": "ExOne acquires CASTFAST to expand digital casting network",
-      "summary": "Industrial binder jetting specialist ExOne Global Holdings has acquired CASTFAST, a digital procurement platform for industrial castings, extending its additive manufacturing services from 3D printed sand molds and cores to finished cast components. Announced on December 9, 2026, the acquisition is intended to increase demand for 3D printed molds and cores by expanding CASTFAST’s existing […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-24T06:17:48+00:00",
-      "domain": "Advanced Materials & Manufacturing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://3dprintingindustry.com/news/millworks-to-open-additive-manufacturing-center-in-bengaluru-290728/",
-      "url": "https://3dprintingindustry.com/news/millworks-to-open-additive-manufacturing-center-in-bengaluru-290728/",
-      "title": "Millworks to open additive manufacturing center in Bengaluru",
-      "summary": "Indian precision engineering manufacturer Millworks Technologies is set to inaugurate its Centre of Excellence for Additive Manufacturing in Bengaluru on December 16, 2026. Developed in collaboration with industrial 3D printer manufacturer Markforged and technology provider Monotech Systems Limited, through its 3D Monotech division, the center will integrate additive manufacturing with Millworks’ existing precision engineering operations. […]",
-      "source": "3D Printing Industry",
-      "published": "2026-12-24T06:14:54+00:00",
-      "domain": "Advanced Materials & Manufacturing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2c1WGRfU0wwQVd6dnBMM0JBVEN0dmExSmh4VG5aM3Y1ZXpmRFFwaldxSDFXZmtBUHRDQm9EUWJJZTJ0S3otSlMyUUxhdlp6OW5yNzZ2d3JtWjVMR3Q4bV9GeFBrckROX25KZXZmcW9GdDJZbDM1MTdRQmNvcWlsYUJhUW1yRUtTR1RWZWVHRHQ2bVBqNVVteUxQMy12SmM?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2c1WGRfU0wwQVd6dnBMM0JBVEN0dmExSmh4VG5aM3Y1ZXpmRFFwaldxSDFXZmtBUHRDQm9EUWJJZTJ0S3otSlMyUUxhdlp6OW5yNzZ2d3JtWjVMR3Q4bV9GeFBrckROX25KZXZmcW9GdDJZbDM1MTdRQmNvcWlsYUJhUW1yRUtTR1RWZWVHRHQ2bVBqNVVteUxQMy12SmM?oc=5",
-      "title": "Greece Could Have Its Own National Quantum Computer by 2031 - Greek City Times",
-      "summary": "Greece Could Have Its Own National Quantum Computer by 2031    Greek City Times",
-      "source": "Singapore DeepTech (Google News)",
-      "published": "2026-12-24T05:42:13+00:00",
-      "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
-      "id": "https://e27.co/your-next-customer-may-never-click-a-link-what-ai-search-means-for-your-website-20261217/",
-      "url": "https://e27.co/your-next-customer-may-never-click-a-link-what-ai-search-means-for-your-website-20261217/",
-      "title": "Your next customer may never click a link: What AI search means for your website",
-      "summary": "I run Magnified, a digital agency in Singapore, and a good chunk of what we do now is helping businesses show up correctly in AI search: ChatGPT, Gemini, Google’s AI Mode. So when I say zero-click search has changed how people find businesses, I’m describing what I watch happen to our own site, and to […] \n The post  Your next customer may never click a link: What AI search means for your website  appeared first on  e27 .",
-      "source": "e27 Southeast Asia Startups",
-      "published": "2026-12-24T03:00:01+00:00",
-      "domain": "AI & Computing",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://e27.co/for-smes-master-data-decides-more-of-a-system-project-than-the-software-you-choose-20261217/",
-      "url": "https://e27.co/for-smes-master-data-decides-more-of-a-system-project-than-the-software-you-choose-20261217/",
-      "title": "For SMEs, master data decides more of a system project than the software you choose",
-      "summary": "Ask a business owner what went wrong with their last system project and you will hear about the software. It was slow, it was rigid, it did not do what the demo promised. In my experience that is usually the second problem. The first one was already sitting in the spreadsheet they imported on day […] \n The post  For SMEs, master data decides more of a system project than the software you choose  appeared first on  e27 .",
-      "source": "e27 Southeast Asia Startups",
-      "published": "2026-12-24T02:00:46+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://e27.co/four-in-10-developers-have-shipped-ai-written-code-they-did-not-fully-understand-20261223/",
-      "url": "https://e27.co/four-in-10-developers-have-shipped-ai-written-code-they-did-not-fully-understand-20261223/",
-      "title": "Four in 10 developers have shipped AI-written code they did not fully understand",
-      "summary": "Somewhere in a company’s codebase, there is a gap that nobody forgot to fill. A developer knows how that part of the system works, knows it ought to be written down, and has chosen to stay quiet. The reason is AI. In a September survey of 1,000 developers in the US and Canada, 28 per […] \n The post  Four in 10 developers have shipped AI-written code they did not fully understand  appeared first on  e27 .",
-      "source": "e27 Southeast Asia Startups",
-      "published": "2026-12-24T01:30:44+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://e27.co/lack-of-traction-is-not-always-a-product-problem-sometimes-it-is-a-geography-problem-20261217/",
-      "url": "https://e27.co/lack-of-traction-is-not-always-a-product-problem-sometimes-it-is-a-geography-problem-20261217/",
-      "title": "Lack of traction is not always a product problem, sometimes it is a geography problem",
-      "summary": "At a networking event, I spent two to three days showcasing our AI product and speaking to people about its potential applications. What surprised me was that the interest I received from international audiences during those few days exceeded what I had experienced over the previous two to three months in Singapore. Coming from a […] \n The post  Lack of traction is not always a product problem, sometimes it is a geography problem  appeared first ",
-      "source": "e27 Southeast Asia Startups",
-      "published": "2026-12-24T01:00:55+00:00",
-      "domain": "AI & Computing",
-      "geography": "Singapore & SEA"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1FZVkdkN3YtTmoxVmxJLXRnVWpJM3RoYmkwTjhmMU5UeTJzQTNpMkZxWWZVVENZNmxuNF9lX2lMcF9pUXJIemE4YTZEejhWLUV5VVkxdjRoV1hiVHdIYXo1aHE2TUQzMk1NRkxPQ2xfQ1RJWmF4Rllnb2NsZlhLTDRzQ3FnRXZTd3REUWtST0xJbUFLa1RjcnNHbGFiXzhpck45YVVzSVBTdUZ0eERmWXl3?oc=5",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1FZVkdkN3YtTmoxVmxJLXRnVWpJM3RoYmkwTjhmMU5UeTJzQTNpMkZxWWZVVENZNmxuNF9lX2lMcF9pUXJIemE4YTZEejhWLUV5VVkxdjRoV1hiVHdIYXo1aHE2TUQzMk1NRkxPQ2xfQ1RJWmF4Rllnb2NsZlhLTDRzQ3FnRXZTd3REUWtST0xJbUFLa1RjcnNHbGFiXzhpck45YVVzSVBTdUZ0eERmWXl3?oc=5",
       "title": "Secondary 4 students win two awards for online dating insurance proposal - 联合早报",
@@ -1112,103 +1372,13 @@
       "geography": "Global"
     },
     {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70863.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70863.php?utm_source=rss&utm_medium=rss",
-      "title": "Chemists create a soft gel that grows its own stripes and spots",
-      "summary": "Organic molecules form Turing patterns in a soft gel. Chemists used those patterns to control which parts of the material swelled or dissolved.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T23:52:33+00:00",
-      "domain": "Advanced Materials & Manufacturing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/news2/robotics/newsid=70862.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/news2/robotics/newsid=70862.php?utm_source=rss&utm_medium=rss",
-      "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
-      "summary": "In a virtual reality test, people penned more sheep and reported less mental effort when they gave a sheepdog commands than when they steered it with a joystick.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T23:43:36+00:00",
+      "id": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+      "url": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+      "title": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
+      "summary": "Ion uses fiber-optic shape-sensing technology to navigate the lung’s intricate airways, helping physicians biopsy and pinpoint tiny tumors. \n The post  Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot  appeared first on  The Robot Report .",
+      "source": "The Robot Report",
+      "published": "2026-12-23T20:26:49+00:00",
       "domain": "Physical AI & Robotics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70861.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70861.php?utm_source=rss&utm_medium=rss",
-      "title": "A breathable second-skin display changes color on command",
-      "summary": "Like a tattoo you can switch on and off, this ultrathin display clings to your skin, changes color with a small voltage and stretches as you move.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T23:36:18+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70860.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70860.php?utm_source=rss&utm_medium=rss",
-      "title": "Modular self-assembly of giant braided molecular architectures from torus links",
-      "summary": "Using metal-peptide torus links as modular building blocks to construct braided nanotubes and a giant molecular capsule.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T23:24:53+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70859.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70859.php?utm_source=rss&utm_medium=rss",
-      "title": "Scientists turned fish cells into lasers",
-      "summary": "The cells that give a neon tetra its blue stripe contain stacks of reflective crystals. With fluorescent dye and a pulse of light, they can act as tiny lasers.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T23:16:01+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70858.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70858.php?utm_source=rss&utm_medium=rss",
-      "title": "Over 100 individually addressable atoms in a fiber-optic quantum interface",
-      "summary": "Optical tweezers couple cesium atoms to an optical nanofiber, enabling selected atoms to emit photons into the fiber for scalable quantum networks.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T23:08:56+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-approach-ev-atlanta.html",
-      "url": "https://techxplore.com/news/2026-12-approach-ev-atlanta.html",
-      "title": "A new approach to EV charging in Atlanta and beyond",
-      "summary": "As electric vehicles become more common on roads in Atlanta and other major cities across the country, ensuring commuters have convenient places to charge is becoming increasingly important. While some drivers can simply plug in overnight at home, others must rely on charging stations near where they live or work.",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T20:00:01+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-cyberattacks-cash-king.html",
-      "url": "https://techxplore.com/news/2026-12-cyberattacks-cash-king.html",
-      "title": "Will cyberattacks make cash king once again?",
-      "summary": "Cash has been sliding in popularity for years as people turn to cards, phones and crypto, but could the threat of debilitating cyberattacks turn that around?",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T19:40:01+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-solidification-aluminum-alloy-microstructures.html",
-      "url": "https://techxplore.com/news/2026-12-solidification-aluminum-alloy-microstructures.html",
-      "title": "Solidification speed shapes aluminum alloy microstructures",
-      "summary": "Atomistic simulations reveal that intermediate solidification speeds leave behind particularly pronounced nanoscale chemical patterns in aluminum alloys, according to a study led by University of Michigan Engineering and Ford Motor Company. These findings could open new opportunities for controlling the microstructures and properties of lightweight alloys.",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T18:20:06+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-anchor-functionalize-scalable-molecular-contacts.html",
-      "url": "https://techxplore.com/news/2026-12-anchor-functionalize-scalable-molecular-contacts.html",
-      "title": "'Anchor first, then functionalize': Scalable molecular contacts for perovskite photovoltaics",
-      "summary": "A new Comments article published in ENGINEERING Energy examines a two-stage, potential-programmed electrochemical strategy that separates molecular anchoring from surface functionalization in inverted perovskite solar cells (PSCs).",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T18:00:11+00:00",
-      "domain": "Energy & Climate",
       "geography": "Global"
     },
     {
@@ -1222,46 +1392,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
-      "source": "MIT Technology Review",
-      "published": "2026-12-23T17:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "source": "MIT Technology Review",
-      "published": "2026-12-23T17:00:00+00:00",
-      "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-based-stress-exposes-weak-vanadium.html",
-      "url": "https://techxplore.com/news/2026-12-based-stress-exposes-weak-vanadium.html",
-      "title": "Color-based stress test exposes weak vanadium flow battery membranes within hours",
-      "summary": "Researchers from Skoltech—a VEB.RF Group institution—and Harbin Institute of Technology have proposed a stress test for the membranes of vanadium flow batteries, the most expensive component of these systems.",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T16:40:13+00:00",
-      "domain": "Energy & Climate",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-electronic-bridge-links-neural-networks.html",
-      "url": "https://techxplore.com/news/2026-12-electronic-bridge-links-neural-networks.html",
-      "title": "Electronic bridge links two living neural networks and gets them firing in sync",
-      "summary": "Researchers at KAIST have connected two separate biological neural networks using transistor-based artificial neurons that exchange electrical signals with living neurons in real time. The transistor-based artificial neurons transmit and regulate signals in much the same way as biological neurons, without relying on an external computer.",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T16:40:06+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
       "id": "https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/",
       "url": "https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/",
       "title": "Breakthrough device policy passes in Congress’ healthcare package",
@@ -1269,36 +1399,6 @@
       "source": "MedTech Dive",
       "published": "2026-12-23T15:30:20+00:00",
       "domain": "Healthcare & Biotech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
-      "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
-      "title": "Pliant robot fingertips can sense a sticky note's weight and tighten their grip as a glass fills",
-      "summary": "A new kind of robot skin, developed at University of Michigan Engineering, can sense the weight of a single Post-it note while also being able to measure and adjust the force needed to grip a glass that grows heavier as it fills with water.",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T15:20:01+00:00",
-      "domain": "Physical AI & Robotics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
-      "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
-      "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
-      "summary": "Insider Brief Researchers at Waseda University and RIKEN developed a fiber-optic quantum interface connecting more than 100 individually addressable atoms to a single optical nanofiber. The team used 200 optical tweezers to trap an average of 155 cesium atoms, achieving trapping times of up to 460 milliseconds, roughly 10 times longer than earlier nanofiber traps. […]",
-      "source": "The Quantum Insider",
-      "published": "2026-12-23T15:05:40+00:00",
-      "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
-      "id": "https://techxplore.com/news/2026-12-misbehavior-anthropic-ai-agents-harder.html",
-      "url": "https://techxplore.com/news/2026-12-misbehavior-anthropic-ai-agents-harder.html",
-      "title": "Misbehavior by Anthropic AI agents becoming harder to detect: Report",
-      "summary": "Misbehavior by Anthropic's artificial intelligence models is becoming increasingly difficult to detect, external auditors said in a report published Tuesday.",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T15:00:04+00:00",
-      "domain": "AI & Computing",
       "geography": "Global"
     },
     {
@@ -1312,56 +1412,6 @@
       "geography": "Global"
     },
     {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70857.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70857.php?utm_source=rss&utm_medium=rss",
-      "title": "Three time crystals synchronize on a semiconductor chip",
-      "summary": "Under steady laser light, one time crystal can set its neighbors oscillating. Together they emit light that pulses more than 10 billion times per second.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T13:47:23+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-      "source": "MIT Technology Review",
-      "published": "2026-12-23T13:10:00+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoctoral…",
-      "source": "MIT Technology Review",
-      "published": "2026-12-23T10:00:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70856.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70856.php?utm_source=rss&utm_medium=rss",
-      "title": "Scientists achieve electrically programmable light conversion on a chip",
-      "summary": "Scientists have developed a silicon photonic chip that uses electrical signals to control the conversion of light from one wavelength to another.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T09:54:16+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
-      "url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
-      "title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
-      "summary": "It’s probably not fair to say that 2026 marked the start of the quantum industry. The industry has grown and evolved over the last few years. However, this list of ten business, government and funding stories published on The Quantum Insider in 2026 offers evidence that the industry is rapidly emerging and is now the […]",
-      "source": "The Quantum Insider",
-      "published": "2026-12-23T09:42:37+00:00",
-      "domain": "Quantum",
-      "geography": "Global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXJodldNXzFlTHozbGJGcTFmZW1FTVUtUE5kYm8zaGR0bUdwNUZ4dXg0RENlYnlwVGF0V3p1LWxuc2txdFZqWXRqNmtjVGx0ZDZzNzQzS19jQ1lPYnlQdnhTOGV6TTdkN1NxaGdvazk4bi1pRDNWcXBnSXNmb0dHelZwUHR6SkZxS3NvUk1aQWtiQWdzbEFQTkVTYVdpb1RmWkl3SA?oc=5",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXJodldNXzFlTHozbGJGcTFmZW1FTVUtUE5kYm8zaGR0bUdwNUZ4dXg0RENlYnlwVGF0V3p1LWxuc2txdFZqWXRqNmtjVGx0ZDZzNzQzS19jQ1lPYnlQdnhTOGV6TTdkN1NxaGdvazk4bi1pRDNWcXBnSXNmb0dHelZwUHR6SkZxS3NvUk1aQWtiQWdzbEFQTkVTYVdpb1RmWkl3SA?oc=5",
       "title": "Ecofriendly light-responsive dyes change hair colour within minutes - Nanyang Technological University - NTU Singapore",
@@ -1372,54 +1422,14 @@
       "geography": "Singapore & SEA"
     },
     {
-      "id": "https://www.medtechdive.com/news/philips-issues-correction-for-x-ray-systems-linked-to-2-deaths/886685/",
-      "url": "https://www.medtechdive.com/news/philips-issues-correction-for-x-ray-systems-linked-to-2-deaths/886685/",
-      "title": "Philips issues correction for X-ray systems linked to 2 deaths",
-      "summary": "Physicians may misinterpret previously acquired X-ray images as live, leading to incorrect device positioning or manipulation.",
-      "source": "MedTech Dive",
-      "published": "2026-12-23T09:06:25+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70855.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70855.php?utm_source=rss&utm_medium=rss",
-      "title": "Tiny quantum light system reveals the invisible",
-      "summary": "wo metasurfaces used entangled photons to reveal an S-shaped pattern hidden in the phase of light. Tuning the wavelength scanned it without moving parts.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T08:50:40+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Global"
-    },
-    {
-      "id": "https://www.nanowerk.com/nanotechnology-news3/newsid=70854.php?utm_source=rss&utm_medium=rss",
-      "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70854.php?utm_source=rss&utm_medium=rss",
-      "title": "A crystal with handedness lets an artificial synapse switch among ten strengths",
-      "summary": "Electrical pulses gradually flipped small magnetic regions above a rhodium germanide crystal, mimicking how a connection between neurons can strengthen or weaken.",
-      "source": "Nanowerk",
-      "published": "2026-12-23T08:41:00+00:00",
-      "domain": "Other Deep Tech",
-      "geography": "Global"
-    },
-    {
-      "id": "https://e27.co/how-a-meal-prep-company-swapped-four-excel-workbooks-for-greydigis-ai-system-20261223/",
-      "url": "https://e27.co/how-a-meal-prep-company-swapped-four-excel-workbooks-for-greydigis-ai-system-20261223/",
-      "title": "How a meal-prep company swapped four Excel workbooks for greydigi’s AI system",
-      "summary": "Singapore business AI company greydigi has taken aironauts, its AI operating system for small and mid-sized enterprises (SMEs), live with its first customer, meal-prep company Nutrition Kitchen. Announced on 8 December, the deployment has been running since 20 November. It puts five teams on one system: customer service, menu and recipes, procurement and stock, the […] \n The post  How a meal-prep company swapped four Excel workbooks for greydigi’",
-      "source": "e27 Southeast Asia Startups",
-      "published": "2026-12-23T07:00:34+00:00",
+      "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYlBrZERXSVRtZzd3dkRRdDJxZFQ2TFlsSEdaLWYzbmw0cy1GRVFxeV9iQnVjUUdjR1cxX3J6RXJJQ0lMdmxOYk95ejlZY25ZczRJM1NfRkxsODFFVERRd0ZIYmpkWW9TV0FiVFdrdHV0WlFtY185R1g3cTRtRHBkei1FeTJ2QzQtX045alp1Mi1GdUgxUWp4WkxMTGp1WVV1dGhzem9YV2dydFp0NkNTbTA3OG5Sek5rME9XNU1BVWtjUENfbDhrWkJCSnlQb3J4NTFzN3hwODZNWjRHMjg5LS15NEZMbmpIQ1FYVk1HRXNvMC1XSkd1a1VfWldvRGFNTjVmYkN5OC0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYlBrZERXSVRtZzd3dkRRdDJxZFQ2TFlsSEdaLWYzbmw0cy1GRVFxeV9iQnVjUUdjR1cxX3J6RXJJQ0lMdmxOYk95ejlZY25ZczRJM1NfRkxsODFFVERRd0ZIYmpkWW9TV0FiVFdrdHV0WlFtY185R1g3cTRtRHBkei1FeTJ2QzQtX045alp1Mi1GdUgxUWp4WkxMTGp1WVV1dGhzem9YV2dydFp0NkNTbTA3OG5Sek5rME9XNU1BVWtjUENfbDhrWkJCSnlQb3J4NTFzN3hwODZNWjRHMjg5LS15NEZMbmpIQ1FYVk1HRXNvMC1XSkd1a1VfWldvRGFNTjVmYkN5OC0?oc=5",
+      "title": "Einsia AI Unveils FrontierCutBench, Revealing the Capabilities and Limitations of AI Agents in Professional Video Editing and Creation - The Malaysian Reserve",
+      "summary": "Einsia AI Unveils FrontierCutBench, Revealing the Capabilities and Limitations of AI Agents in Professional Video Editing and Creation    The Malaysian Reserve",
+      "source": "NTU Industry Partnerships (Google News)",
+      "published": "2026-12-23T04:27:54+00:00",
       "domain": "AI & Computing",
       "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MZDVpMTVGNjVIdkxtWnBSWTFWUk85TnB4b1pYRDlMX2twZDBOMkpWTHdZcmcyN1lteDJFX0VjQnF2bzB5Z2hzTVZJYURpem81dTJPU1kxMGdnRUFJbVV1S0RiMmppY3Nld3ZqS01kOGZMV28?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MZDVpMTVGNjVIdkxtWnBSWTFWUk85TnB4b1pYRDlMX2twZDBOMkpWTHdZcmcyN1lteDJFX0VjQnF2bzB5Z2hzTVZJYURpem81dTJPU1kxMGdnRUFJbVV1S0RiMmppY3Nld3ZqS01kOGZMV28?oc=5",
-      "title": "IIT Madras Launches Rs 30 Crore Leadership Centre to Shape Future Leaders - LiveChennai",
-      "summary": "IIT Madras Launches Rs 30 Crore Leadership Centre to Shape Future Leaders    LiveChennai",
-      "source": "NTU Industry Partnerships (Google News)",
-      "published": "2026-12-23T02:50:01+00:00",
-      "domain": "AI & Computing",
-      "geography": "Global"
     },
     {
       "id": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/",
@@ -1432,13 +1442,23 @@
       "geography": "Global"
     },
     {
-      "id": "https://newatlas.com/materials/microwave-plasma-cement-production-process/",
-      "url": "https://newatlas.com/materials/microwave-plasma-cement-production-process/",
-      "title": "Cement basis made in 20 seconds cuts emissions by 90%",
-      "summary": "Cement manufacturing typically involves heating raw materials to extreme temperatures for hours by burning fossil fuels. Researchers from the University of California Berkeley, Stanford University and Lawrence Berkeley National Laboratory have now developed a microwave heating technique that achieves the same result in less time than it takes to heat a cup of coffee in a microwave oven, while dramatically cutting processing time and carbon emissi",
-      "source": "New Atlas Engineering",
-      "published": "2026-12-22T21:30:00+00:00",
-      "domain": "Energy & Climate",
+      "id": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+      "url": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+      "title": "Why scaling robotics in 2027 requires more than AI",
+      "summary": "Locus Robotics discusses why fleet reliability, operational efficiency, safety, and ROI will be critical to scaling robot deployments in 2027. \n The post  Why scaling robotics in 2027 requires more than AI  appeared first on  The Robot Report .",
+      "source": "The Robot Report",
+      "published": "2026-12-22T19:00:23+00:00",
+      "domain": "Physical AI & Robotics",
+      "geography": "Global"
+    },
+    {
+      "id": "https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/",
+      "url": "https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/",
+      "title": "Five Pillars of Successful Robotics Adoption",
+      "summary": "Demonstrating the ability of a robot to perform a specific task is one thing, but engineering it to perform multiple tasks reliably throughout a manufacturing shift is a very different and complex challenge. Ricky Watts, general manager and senior director of Intel’s Industrial and Robotics Division, described one robotics manufacturer whose automotive customer wanted a […] \n The post  Five Pillars of Successful Robotics Adoption  appeared first ",
+      "source": "The Robot Report",
+      "published": "2026-12-22T18:21:20+00:00",
+      "domain": "Physical AI & Robotics",
       "geography": "Global"
     },
     {
@@ -1462,43 +1482,23 @@
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaVVZtLVdWNmJoeXRtek5iNXZ2TGwyVzUxYXotUE9UaUFDNjNRX29kUm9oajhpbFhEYjNldll4OUdvNUFVLUJ4U3gweVhtWGl1QUphc0lmc0dQdTQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaVVZtLVdWNmJoeXRtek5iNXZ2TGwyVzUxYXotUE9UaUFDNjNRX29kUm9oajhpbFhEYjNldll4OUdvNUFVLUJ4U3gweVhtWGl1QUphc0lmc0dQdTQ?oc=5",
-      "title": "2026: A Monthly Review of Top News in Global Industry-Academia Collaboration｜ZERO ─ 科学と事業のあいだ で - note",
-      "summary": "2026: A Monthly Review of Top News in Global Industry-Academia Collaboration｜ZERO ─ 科学と事業のあいだ で    note",
-      "source": "NTU Industry Partnerships (Google News)",
-      "published": "2026-12-21T20:52:40+00:00",
+      "id": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/",
+      "url": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/",
+      "title": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
+      "summary": "The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons. \n The post  Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail  appeared first on  SingularityHub .",
+      "source": "Singularity Hub",
+      "published": "2026-12-22T15:00:00+00:00",
       "domain": "Other Deep Tech",
       "geography": "Global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnZ2ZW01WXhrcXFxVFpRTUhTWHJXTU1JT2Zib3R1bi1vajZPNjhpekxwYnVudVBRUVktYzhKMmFKZjJrR3VzYXB0RHYwNlZNVndqMVNpUTNSb295dkp4ZHk1cHhVV1BqRjNVcnFGd0dpYW1oUXVYNGlEVGNuM05ObEVBSHVURGdUaWFpdGc0TzJoZWRnNUpuaGVVUVVPdXZqVFNDbm9HRGxZZWh4Q2s4WTVsaDV6LWU2NmozeHhaNXQwMVJzTFRjb2Y4aDgyTERoZ0E?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnZ2ZW01WXhrcXFxVFpRTUhTWHJXTU1JT2Zib3R1bi1vajZPNjhpekxwYnVudVBRUVktYzhKMmFKZjJrR3VzYXB0RHYwNlZNVndqMVNpUTNSb295dkp4ZHk1cHhVV1BqRjNVcnFGd0dpYW1oUXVYNGlEVGNuM05ObEVBSHVURGdUaWFpdGc0TzJoZWRnNUpuaGVVUVVPdXZqVFNDbm9HRGxZZWh4Q2s4WTVsaDV6LWU2NmozeHhaNXQwMVJzTFRjb2Y4aDgyTERoZ0E?oc=5",
-      "title": "More support for AI startups to scale faster under new Singapore-Microsoft partnership - Singapore Economic Development Board (EDB)",
-      "summary": "More support for AI startups to scale faster under new Singapore-Microsoft partnership    Singapore Economic Development Board (EDB)",
-      "source": "NTU Industry Partnerships (Google News)",
-      "published": "2026-12-21T08:00:00+00:00",
-      "domain": "AI & Computing",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa2pHWGVqaGNVdkV1UXpSSlA2Nlg0V0QtMGh0UzFQY0FUU2VOSTN6NFFsbW5vMkhxS3BEcWpVdDNpRm5ibVZuQ3hrQUt4cmVCSGVjSnp1eGZTdWJhRlZkaFZ3ejhWQ0d5Tm03R0ItTmFyYmlLenc4cXhKU19BbFVIa3VRdXNvWXRHWTVZSTYzb2RHWHVUZ2ktN2hsdlRvbU1pXzhhajg3WUo2M1N2UGoyZ093T2V5b3J5V25TUVdXXzVENkxhcXg3cnJn?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa2pHWGVqaGNVdkV1UXpSSlA2Nlg0V0QtMGh0UzFQY0FUU2VOSTN6NFFsbW5vMkhxS3BEcWpVdDNpRm5ibVZuQ3hrQUt4cmVCSGVjSnp1eGZTdWJhRlZkaFZ3ejhWQ0d5Tm03R0ItTmFyYmlLenc4cXhKU19BbFVIa3VRdXNvWXRHWTVZSTYzb2RHWHVUZ2ktN2hsdlRvbU1pXzhhajg3WUo2M1N2UGoyZ093T2V5b3J5V25TUVdXXzVENkxhcXg3cnJn?oc=5",
-      "title": "US semiconductor equipment firm Lam Research to add 200 jobs in Singapore amid AI boom - Singapore Economic Development Board (EDB)",
-      "summary": "US semiconductor equipment firm Lam Research to add 200 jobs in Singapore amid AI boom    Singapore Economic Development Board (EDB)",
-      "source": "NTU Industry Partnerships (Google News)",
-      "published": "2026-12-21T08:00:00+00:00",
-      "domain": "Semiconductors & Photonics",
-      "geography": "Singapore & SEA"
-    },
-    {
-      "id": "https://newatlas.com/materials/biodegradable-paper-bottles-hybrid-coating/",
-      "url": "https://newatlas.com/materials/biodegradable-paper-bottles-hybrid-coating/",
-      "title": "Paper bottles can now hold water for 28 days without leaking",
-      "summary": "It’s hard to get more natural and healthy than water, or the need to access it. And yet it’s hard to get more unnatural than plastic bottling, and more unhealthy than the massive damage plastic pollution causes.   Continue Reading    Category:   Materials ,  Engineering    Tags:   University College London ,  Paper ,  Environmentally-friendly ,  Coatings ,  metal-organic frameworks ,  Waterproof ,  Water Bottle ,  Biodegradable",
-      "source": "New Atlas Engineering",
-      "published": "2026-12-20T17:03:00+00:00",
-      "domain": "Healthcare & Biotech",
+      "id": "https://www.medtechdive.com/news/boston-scientific-wins-conditional-eu-approval-for-penumbra-buy/886539/",
+      "url": "https://www.medtechdive.com/news/boston-scientific-wins-conditional-eu-approval-for-penumbra-buy/886539/",
+      "title": "Boston Scientific wins conditional EU approval for Penumbra buy",
+      "summary": "The European Commission approved the $14.5 billion takeover on the condition that Boston Scientific divest its entire global peripheral vascular embolization coil business.",
+      "source": "MedTech Dive",
+      "published": "2026-12-22T10:34:17+00:00",
+      "domain": "Other Deep Tech",
       "geography": "Global"
     }
   ]
